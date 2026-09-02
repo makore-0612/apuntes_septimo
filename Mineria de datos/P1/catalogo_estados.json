@@ -1,0 +1,170 @@
+{
+  "version": "2024.1",
+  "descripcion": "Catálogo oficial de estados y su región comercial asignada",
+  "vigencia_desde": "2024-01-01",
+  "responsable": "Dirección de Planeación Comercial",
+  "nota": "La región comercial es la jerarquía oficial para efectos de reporte y planeación. Ésta es la única versión vigente del catálogo.",
+  "total_estados": 32,
+  "estados": [
+    {
+      "clave": "AGU",
+      "nombre": "Aguascalientes",
+      "region": "Norte"
+    },
+    {
+      "clave": "BCN",
+      "nombre": "Baja California",
+      "region": "Norte"
+    },
+    {
+      "clave": "BCS",
+      "nombre": "Baja California Sur",
+      "region": "Norte"
+    },
+    {
+      "clave": "CAM",
+      "nombre": "Campeche",
+      "region": "Sur"
+    },
+    {
+      "clave": "CHH",
+      "nombre": "Chihuahua",
+      "region": "Norte"
+    },
+    {
+      "clave": "CHP",
+      "nombre": "Chiapas",
+      "region": "Sur"
+    },
+    {
+      "clave": "CMX",
+      "nombre": "Ciudad de México",
+      "region": "Sur"
+    },
+    {
+      "clave": "COA",
+      "nombre": "Coahuila",
+      "region": "Norte"
+    },
+    {
+      "clave": "COL",
+      "nombre": "Colima",
+      "region": "Sur"
+    },
+    {
+      "clave": "DUR",
+      "nombre": "Durango",
+      "region": "Norte"
+    },
+    {
+      "clave": "GRO",
+      "nombre": "Guerrero",
+      "region": "Sur"
+    },
+    {
+      "clave": "GUA",
+      "nombre": "Guanajuato",
+      "region": "Norte"
+    },
+    {
+      "clave": "HID",
+      "nombre": "Hidalgo",
+      "region": "Sur"
+    },
+    {
+      "clave": "JAL",
+      "nombre": "Jalisco",
+      "region": "Norte"
+    },
+    {
+      "clave": "MEX",
+      "nombre": "Estado de México",
+      "region": "Sur"
+    },
+    {
+      "clave": "MIC",
+      "nombre": "Michoacán",
+      "region": "Sur"
+    },
+    {
+      "clave": "MOR",
+      "nombre": "Morelos",
+      "region": "Sur"
+    },
+    {
+      "clave": "NAY",
+      "nombre": "Nayarit",
+      "region": "Norte"
+    },
+    {
+      "clave": "NLE",
+      "nombre": "Nuevo León",
+      "region": "Norte"
+    },
+    {
+      "clave": "OAX",
+      "nombre": "Oaxaca",
+      "region": "Sur"
+    },
+    {
+      "clave": "PUE",
+      "nombre": "Puebla",
+      "region": "Sur"
+    },
+    {
+      "clave": "QUE",
+      "nombre": "Querétaro",
+      "region": "Norte"
+    },
+    {
+      "clave": "ROO",
+      "nombre": "Quintana Roo",
+      "region": "Sur"
+    },
+    {
+      "clave": "SIN",
+      "nombre": "Sinaloa",
+      "region": "Norte"
+    },
+    {
+      "clave": "SLP",
+      "nombre": "San Luis Potosí",
+      "region": "Norte"
+    },
+    {
+      "clave": "SON",
+      "nombre": "Sonora",
+      "region": "Norte"
+    },
+    {
+      "clave": "TAB",
+      "nombre": "Tabasco",
+      "region": "Sur"
+    },
+    {
+      "clave": "TAM",
+      "nombre": "Tamaulipas",
+      "region": "Norte"
+    },
+    {
+      "clave": "TLA",
+      "nombre": "Tlaxcala",
+      "region": "Sur"
+    },
+    {
+      "clave": "VER",
+      "nombre": "Veracruz",
+      "region": "Sur"
+    },
+    {
+      "clave": "YUC",
+      "nombre": "Yucatán",
+      "region": "Sur"
+    },
+    {
+      "clave": "ZAC",
+      "nombre": "Zacatecas",
+      "region": "Norte"
+    }
+  ]
+}

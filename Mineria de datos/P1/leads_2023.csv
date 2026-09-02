@@ -1,0 +1,1563 @@
+id_lead,fecha_contacto,estado,region,canal,segmento,producto_interes,monto_estimado,id_vendedor,convertido
+L01639,2023-04-21,Puebla,Sur,Distribuidor,PyME,Plan Básico,39500,V033,1
+L02220,25/07/2023,Sonora,Norte,Telemarketing,PyME,Plan Básico,54000,V202,No
+L02120,05/07/2023,Oaxaca,Sur,Online,Corporativo,Plan Premium,661000,V019,Sí
+L01376,2023-03-08,Durango,Sur,Telemarketing,PyME,Plan Básico,56500,V203,Sí
+L01587,2023-04-12,Tlaxcala,Sur,Distribuidor,PyME,Plan Plus,65000,V029,1
+L02280,2023-08-03,Aguascalientes,Norte,Distribuidor,Corporativo,Plan Premium,351500,V028,1
+L01023,2023-01-10,Chiapas,Norte,Distribuidor,Corporativo,Plan Plus,239000,V035,Sí
+L02816,01/11/2023,Jalisco,Norte,Distribuidor,Gobierno,Plan Premium,569000,V024,1
+L01328,2023-03-01,Chiapas,Norte,Distribuidor,PyME,Plan Básico,26500,V030,1
+L02384,16/08/2023,Puebla,Sur,Online,PyME,Plan Plus,88000,V014,No
+L01581,10/04/2023,Sonora,Norte,Telemarketing,PyME,Plan Básico,42000,V202,0
+L02138,09/07/2023,Quintana Roo,Sur,Distribuidor,Corporativo,Plan Plus,135500,V030,1
+L02432,24/08/2023,Tamaulipas,Norte,Telemarketing,Corporativo,Plan Plus,205000,V202,No
+L01222,2023-02-13,Guanajuato,Norte,Telemarketing,PyME,Plan Básico,29000,V203,No
+L02140,10/07/2023,Guerrero,Sur,Distribuidor,PyME,Plan Plus,136000,V036,1
+L02047,23/06/2023,Chiapas,Norte,Distribuidor,PyME,Plan Básico,29500,V037,1
+L01648,2023-04-21,Jalisco,Norte,Online,PyME,Plan Premium,76000,V011,No
+L01512,29/03/2023,Quintana Roo,Sur,Distribuidor,Corporativo,Plan Plus,254000,V030,0
+L02562,2023-09-20,Tlaxcala,Sur,Telemarketing,Gobierno,Plan Premium,568000,V204,1
+L02113,2023-07-04,Tamaulipas,Norte,Distribuidor,PyME,Plan Básico,26500,V021,1
+L02133,2023-07-07,Ciudad de México,Sur,Online,Corporativo,Plan Básico,127500,V017,1
+L02477,2023-09-05,Nuevo León,Norte,Online,Corporativo,Plan Plus,221500,V012,No
+L01294,2023-02-23,Puebla,Sur,Online,PyME,Plan Básico,34500,V017,0
+L02991,2023-12-01,Chiapas,Norte,Telemarketing,PyME,Plan Básico,36500,V204,No
+L02060,27/06/2023,Puebla,Sur,Distribuidor,Gobierno,Plan Premium,793000,V029,1
+L03079,2023-12-14,Tlaxcala,Sur,Telemarketing,Corporativo,Plan Básico,101000,V202,1
+L01810,2023-05-22,Chihuahua,Norte,Telemarketing,Corporativo,Plan Básico,113000,V204,1
+L02704,2023-10-12,Puebla,Sur,Online,PyME,Plan Básico,67000,V019,1
+L01229,2023-02-14,Veracruz,Sur,Distribuidor,PyME,Plan Básico,65000,V038,No
+L02152,12/07/2023,Quintana Roo,Sur,Online,Corporativo,Plan Premium,765000,V016,Sí
+L02425,2023-08-23,Estado de México,Sur,Distribuidor,Gobierno,Plan Premium,715000,V035,0
+L01993,15/06/2023,Tamaulipas,Norte,Online,PyME,Plan Básico,50500,V003,No
+L02463,2023-08-31,Durango,Sur,Online,Corporativo,Plan Plus,222500,V008,Sí
+L01387,2023-03-09,Tlaxcala,Sur,Telemarketing,Gobierno,Plan Plus,520000,V202,0
+L02922,2023-11-20,Chiapas,Norte,Distribuidor,PyME,Plan Plus,59000,V037,1
+L01151,30/01/2023,Quintana Roo,Sur,Online,Corporativo,Plan Plus,98000,V020,1
+L03013,2023-12-05,Baja California,Norte,Online,Corporativo,Plan Plus,533000,V010,1
+L01651,2023-04-22,Zacatecas,Norte,Online,PyME,Plan Plus,55500,V012,1
+L01920,05/06/2023,Jalisco,Norte,Telemarketing,PyME,Plan Premium,74500000,V204,1
+L02040,2023-06-22,Chiapas,Norte,Distribuidor,PyME,Plan Plus,91000,V036,Sí
+L02042,2023-06-22,Chiapas,Norte,Online,PyME,Plan Básico,32500,V015,Sí
+L03075,13/12/2023,Durango,Sur,Telemarketing,PyME,Plan Básico,52500,V204,No
+L02400,2023-08-18,Durango,Sur,Online,PyME,Plan Básico,29000,V005,No
+L02325,2023-08-08,Hidalgo,Sur,Telemarketing,PyME,Plan Premium,114500,V201,1
+L02980,29/11/2023,Sinaloa,Norte,Telemarketing,PyME,Plan Plus,64000,V203,0
+L03034,2023-12-11,Campeche,Sur,Online,PyME,Plan Plus,126000,V013,0
+L02071,28/06/2023,Durango,Sur,Online,Corporativo,Plan Plus,242500,V001,Sí
+L02643,02/10/2023,Jalisco,Norte,Online,Gobierno,Plan Plus,120000,V004,No
+L02395,2023-08-17,Quintana Roo,Sur,Online,PyME,Plan Básico,40500,V015,No
+L01595,2023-04-13,Hidalgo,Sur,Online,PyME,Plan Básico,16500,V019,Sí
+L02075,2023-06-28,Tamaulipas,Norte,Distribuidor,PyME,Plan Plus,61000,V023,Sí
+L02408,21/08/2023,Morelos,Sur,Telemarketing,PyME,Plan Básico,32500,V201,0
+L01451,20/03/2023,Puebla,Sur,Distribuidor,Corporativo,Plan Plus,166500,V034,0
+L01003,03/01/2023,Tamaulipas,Norte,Distribuidor,Corporativo,Plan Plus,320500,V021,1
+L01603,14/04/2023,Puebla,Sur,Distribuidor,PyME,Plan Básico,19500,V037,Sí
+L02355,2023-08-11,Tamaulipas,Norte,Telemarketing,Corporativo,Plan Premium,985000,V204,0
+L01543,04/04/2023,Nuevo León,Norte,Distribuidor,Corporativo,Plan Premium,340000,V022,1
+L01053,2023-01-12,Morelos,Sur,Distribuidor,PyME,Plan Plus,68000,V036,No
+L02894,16/11/2023,Puebla,Sur,Online,PyME,Plan Plus,85500,V014,0
+L02153,2023-07-12,Ciudad de México,Sur,Telemarketing,PyME,Plan Básico,38000,V203,0
+L01250,17/02/2023,Nayarit,Norte,Online,PyME,Plan Plus,163500,V011,0
+L01339,02/03/2023,Colima,Sur,Distribuidor,Corporativo,Plan Plus,163000,V030,0
+L01592,13/04/2023,Coahuila,Norte,Telemarketing,Corporativo,Plan Básico,78500,V203,1
+L02323,2023-08-08,Zacatecas,Norte,Distribuidor,Gobierno,Plan Premium,1166500,V021,Sí
+L02732,18/10/2023,Jalisco,Norte,Online,PyME,Plan Básico,39500,V007,1
+L02727,2023-10-17,Chihuahua,Norte,Telemarketing,PyME,Plan Básico,51500,V201,No
+L01202,08/02/2023,Estado de México,Sur,Distribuidor,PyME,Plan Básico,19000,V038,1
+L01412,14/03/2023,Jalisco,Norte,Online,PyME,Plan Básico,34000,V006,0
+L01030,2023-01-11,Puebla,Sur,Telemarketing,PyME,Plan Plus,41500,V202,0
+L02943,2023-11-22,Puebla,Sur,Distribuidor,Corporativo,Plan Plus,513000,V037,0
+L01746,2023-05-10,Guerrero,Sur,Telemarketing,PyME,Plan Básico,27500,V201,No
+L02779,2023-10-26,Sinaloa,Norte,Online,PyME,Plan Premium,121500,V010,1
+L03074,13/12/2023,Durango,Sur,Online,Corporativo,Plan Premium,882000,V006,0
+L01188,07/02/2023,Jalisco,Norte,Online,Corporativo,Plan Premium,237000,V009,No
+L01041,12/01/2023,Nuevo León,Norte,Online,Gobierno,Plan Básico,98000,V004,1
+L02475,04/09/2023,Tlaxcala,Sur,Online,PyME,Plan Plus,43500,V015,No
+L02422,2023-08-22,Aguascalientes,Norte,Telemarketing,Corporativo,Plan Básico,118500,V202,0
+L01597,13/04/2023,Tlaxcala,Sur,Online,PyME,Plan Plus,68500,V020,1
+L03007,2023-12-04,Puebla,Sur,Online,PyME,Plan Básico,32500,V017,No
+L02538,14/09/2023,Baja California,Norte,Online,Corporativo,Plan Premium,513000,V005,1
+L02397,17/08/2023,Guanajuato,Norte,Distribuidor,PyME,Plan Básico,30500,V024,0
+L02279,2023-08-02,Nayarit,Norte,Online,PyME,Plan Plus,130500,V004,Sí
+L02793,30/10/2023,Yucatán,Sur,Distribuidor,Corporativo,Plan Plus,336500,V031,0
+L02128,07/07/2023,Estado de México,Sur,Telemarketing,PyME,Plan Premium,47500,V201,0
+L03056,2023-12-13,Nuevo León,Norte,Distribuidor,Corporativo,Plan Básico,193000,V022,1
+L01166,2023-02-02,Tabasco,Sur,Online,Corporativo,Plan Básico,91000,V017,0
+L02965,27/11/2023,Durango,Sur,Online,PyME,Plan Básico,23000,V010,No
+L02368,14/08/2023,San Luis Potosí,Norte,Telemarketing,PyME,Plan Básico,56500,V204,No
+L02725,16/10/2023,Puebla,Sur,Online,PyME,Plan Básico,31000,V015,1
+L01485,24/03/2023,Tamaulipas,Norte,Distribuidor,PyME,Plan Básico,46000,V025,1
+L02387,16/08/2023,Puebla,Sur,Distribuidor,Corporativo,Plan Plus,291500,V034,No
+L01200,08/02/2023,Aguascalientes,Norte,Online,PyME,Plan Básico,21500,V010,1
+L01590,12/04/2023,Estado de México,Sur,Online,PyME,Plan Básico,24000,V013,No
+L01911,02/06/2023,Aguascalientes,Norte,Online,PyME,Plan Premium,127000,V007,Sí
+L02788,2023-10-27,Ciudad de México,Sur,Telemarketing,Gobierno,Plan Premium,522000,V204,0
+L02106,03/07/2023,San Luis Potosí,Norte,Online,PyME,Plan Plus,70500,V006,0
+L02601,26/09/2023,Jalisco,Norte,Online,Corporativo,Plan Plus,99500,V002,0
+L02865,2023-11-10,Oaxaca,Sur,Distribuidor,PyME,Plan Básico,31500,V033,No
+L02675,2023-10-05,Jalisco,Norte,Telemarketing,PyME,Plan Básico,41500,V204,0
+L01838,2023-05-24,Sinaloa,Norte,Online,PyME,Plan Básico,24500,V002,0
+L01136,2023-01-26,Guanajuato,Norte,Online,Gobierno,Plan Básico,215500,V001,No
+L02837,2023-11-06,Sinaloa,Norte,Online,PyME,Plan Premium,70500,V003,Sí
+L02901,17/11/2023,Chihuahua,Norte,Telemarketing,PyME,Plan Básico,31500,V204,Sí
+L02895,16/11/2023,Puebla,Sur,Telemarketing,PyME,Plan Básico,20000,V203,No
+L02974,2023-11-28,Campeche,Sur,Telemarketing,Corporativo,Plan Premium,610500,V202,No
+L02001,2023-06-17,Tamaulipas,Norte,Online,Corporativo,Plan Plus,267500,V001,1
+L02708,13/10/2023,Puebla,Sur,Telemarketing,Corporativo,Plan Plus,164500,V204,No
+L02077,2023-06-28,Puebla,Sur,Online,Corporativo,Plan Plus,415500,V020,0
+L02037,22/06/2023,Tlaxcala,Sur,Online,PyME,Plan Básico,38500,V017,Sí
+L02516,2023-09-12,Nuevo León,Norte,Online,PyME,Plan Plus,47500,V006,Sí
+L01788,2023-05-17,Yucatán,Sur,Distribuidor,PyME,Plan Básico,26000,V029,0
+L02504,08/09/2023,Tamaulipas,Norte,Online,PyME,Plan Plus,41500,V004,0
+L01757,2023-05-10,Puebla,Sur,Distribuidor,Corporativo,Plan Premium,739000,V035,0
+L01600,2023-04-13,Guanajuato,Norte,Online,Gobierno,Plan Plus,221500,V012,1
+L01738,2023-05-09,Puebla,Sur,Telemarketing,PyME,Plan Premium,216500,V201,1
+L01417,2023-03-14,Jalisco,Norte,Telemarketing,Corporativo,Plan Plus,211500,V201,No
+L02950,24/11/2023,Durango,Sur,Distribuidor,Corporativo,Plan Plus,212000,V024,0
+L02639,02/10/2023,Puebla,Sur,Online,Corporativo,Plan Plus,225500,V018,1
+L03051,12/12/2023,Tlaxcala,Sur,Distribuidor,PyME,Plan Plus,91500,V030,No
+L01298,2023-02-24,Veracruz,Sur,Online,Gobierno,Plan Plus,323500,V017,0
+L02839,06/11/2023,Sonora,Norte,Online,Gobierno,Plan Plus,294000,V010,0
+L01613,2023-04-17,Morelos,Sur,Online,PyME,Plan Básico,23000,V017,0
+L03025,07/12/2023,Tlaxcala,Sur,Online,PyME,Plan Básico,37500,V019,1
+L02227,26/07/2023,Chihuahua,Norte,Online,Corporativo,Plan Básico,116500,V002,0
+L01367,07/03/2023,Tamaulipas,Norte,Distribuidor,PyME,Plan Premium,104000,V022,0
+L01992,2023-06-15,Querétaro,Norte,Telemarketing,PyME,Plan Premium,87000,V203,No
+L03120,2023-12-19,Aguascalientes,Norte,Distribuidor,PyME,Plan Plus,24500,V024,Sí
+L01137,26/01/2023,Puebla,Sur,Telemarketing,Corporativo,Plan Plus,217000,V203,0
+L02398,2023-08-17,Puebla,Sur,Telemarketing,PyME,Plan Premium,52000,V202,Sí
+L02782,27/10/2023,Chiapas,Norte,Online,Corporativo,Plan Premium,449500,V017,0
+L02898,17/11/2023,Durango,Sur,Distribuidor,PyME,Plan Básico,34000,V022,0
+L02756,23/10/2023,Jalisco,Norte,Distribuidor,Gobierno,Plan Plus,407000,V023,Sí
+L01388,09/03/2023,Durango,Sur,Online,Corporativo,Plan Plus,122500,V001,Sí
+L02013,2023-06-19,Quintana Roo,Sur,Online,PyME,Plan Básico,27000,V016,0
+L02223,2023-07-25,Michoacán,Sur,Telemarketing,Corporativo,Plan Plus,136000,V202,0
+L02586,25/09/2023,Coahuila,Norte,Distribuidor,PyME,Plan Básico,46500,V022,1
+L02541,2023-09-15,Ciudad de México,Sur,Distribuidor,PyME,Plan Plus,60500,V037,0
+L01858,2023-05-26,Tamaulipas,Norte,Online,PyME,Plan Plus,144500,V006,1
+L02647,2023-10-03,Puebla,Sur,Distribuidor,PyME,Plan Plus,27000,V038,No
+L02009,19/06/2023,Puebla,Sur,Online,Corporativo,Plan Premium,262000,V017,No
+L02579,2023-09-22,Jalisco,Norte,Telemarketing,PyME,Plan Básico,31000,V201,1
+L01474,2023-03-22,Campeche,Sur,Online,Corporativo,Plan Plus,227500,V017,1
+L01158,2023-02-01,Nuevo León,Norte,Telemarketing,PyME,Plan Básico,21000,V203,0
+L02099,03/07/2023,Oaxaca,Sur,Online,Corporativo,Plan Premium,624000,V018,No
+L01211,2023-02-09,Tlaxcala,Sur,Telemarketing,Corporativo,Plan Básico,65500,V204,Sí
+L01302,2023-02-24,Tlaxcala,Sur,Telemarketing,PyME,Plan Básico,39500,V201,No
+L02833,2023-11-06,Nuevo León,Norte,Online,PyME,Plan Básico,24500,V007,1
+L01585,12/04/2023,Nuevo León,Norte,Distribuidor,Corporativo,Plan Plus,169500,V026,Sí
+L02868,13/11/2023,Jalisco,Norte,Telemarketing,PyME,Plan Básico,41500,V203,1
+L02479,05/09/2023,Jalisco,Norte,Distribuidor,Gobierno,Plan Premium,657000,V025,0
+L02226,26/07/2023,Morelos,Sur,Online,Corporativo,Plan Plus,183500,V014,0
+L02862,2023-11-10,Baja California,Norte,Online,PyME,Plan Básico,20000,V005,1
+L01272,21/02/2023,Jalisco,Norte,Online,PyME,Plan Básico,45500,V007,1
+L01599,13/04/2023,Tamaulipas,Norte,Online,Gobierno,Plan Premium,558000,V001,1
+L02306,04/08/2023,Estado de México,Sur,Online,PyME,Plan Básico,85500,V014,0
+L01391,2023-03-10,Jalisco,Norte,Distribuidor,Corporativo,Plan Plus,323000,V028,0
+L02175,2023-07-17,Puebla,Sur,Online,Corporativo,Plan Plus,250000,V015,0
+L02379,2023-08-15,Querétaro,Norte,Distribuidor,PyME,Plan Básico,38500,V021,1
+L01676,27/04/2023,Puebla,Sur,Distribuidor,PyME,Plan Plus,79500,V036,1
+L02529,13/09/2023,Nayarit,Norte,Online,Corporativo,Plan Premium,339000,V001,1
+L01885,2023-05-30,Jalisco,Norte,Distribuidor,PyME,Plan Básico,17500,V024,1
+L02315,2023-08-07,Querétaro,Norte,Distribuidor,PyME,Plan Premium,86500,V024,Sí
+L01148,2023-01-30,Tamaulipas,Norte,Telemarketing,Gobierno,Plan Premium,418500,V203,1
+L02947,23/11/2023,Morelos,Sur,Distribuidor,Corporativo,Plan Plus,174000,V038,0
+L01477,22/03/2023,Campeche,Sur,Telemarketing,PyME,Plan Plus,68000,V203,No
+L02637,30/09/2023,Morelos,Sur,Online,Corporativo,Plan Plus,166500,V015,0
+L01252,2023-02-17,Puebla,Sur,Distribuidor,Corporativo,Plan Plus,279000,V038,0
+L01836,2023-05-24,Tamaulipas,Norte,Online,Corporativo,Plan Básico,220000,V007,0
+L02344,2023-08-10,Sinaloa,Norte,Distribuidor,PyME,Plan Básico,34000,V024,Sí
+L02272,01/08/2023,Ciudad de México,Sur,Distribuidor,PyME,Plan Plus,59000,V034,No
+L02696,12/10/2023,San Luis Potosí,Norte,Telemarketing,PyME,Plan Plus,23500,V201,0
+L01177,06/02/2023,Estado de México,Sur,Telemarketing,PyME,Plan Plus,87000,V202,No
+L02810,2023-11-01,Jalisco,Norte,Online,PyME,Plan Plus,81000,V007,Sí
+L02745,20/10/2023,Hidalgo,Sur,Online,PyME,Plan Plus,50000,V020,1
+L01368,07/03/2023,Chiapas,Norte,Online,Gobierno,Plan Básico,283500,V019,No
+L01126,2023-01-24,Guanajuato,Norte,Telemarketing,Corporativo,Plan Básico,122000,V204,1
+L02719,16/10/2023,Nayarit,Norte,Online,PyME,Plan Básico,14500,V010,0
+L02968,28/11/2023,Guanajuato,Norte,Distribuidor,Corporativo,Plan Plus,244500,V023,1
+L01631,2023-04-19,Chiapas,Norte,Online,PyME,Plan Básico,41000,V020,Sí
+L03046,2023-12-11,Coahuila,Norte,Telemarketing,PyME,Plan Plus,76500,V203,No
+L01994,15/06/2023,Puebla,Sur,Telemarketing,PyME,Plan Básico,16000,V201,0
+L01986,2023-06-14,Campeche,Sur,Telemarketing,Corporativo,Plan Premium,432000,V201,No
+L01054,2023-01-13,Sinaloa,Norte,Distribuidor,Corporativo,Plan Plus,87500,V024,1
+L01650,22/04/2023,Oaxaca,Sur,Online,Corporativo,Plan Plus,433500,V016,0
+L02764,2023-10-24,Tlaxcala,Sur,Telemarketing,PyME,Plan Plus,44000,V203,No
+L01678,27/04/2023,Oaxaca,Sur,Telemarketing,PyME,Plan Plus,71000,V201,0
+L01933,2023-06-07,Chiapas,Norte,Distribuidor,Corporativo,Plan Plus,281500,V032,Sí
+L02846,2023-11-07,Zacatecas,Norte,Distribuidor,PyME,Plan Básico,40000,V023,0
+L02489,06/09/2023,Tabasco,Sur,Distribuidor,Gobierno,Plan Premium,585500,V038,0
+L02311,07/08/2023,Sonora,Norte,Online,Corporativo,Plan Básico,152000,V012,0
+L01975,14/06/2023,Durango,Sur,Online,PyME,Plan Plus,72000,V002,Sí
+L01972,2023-06-13,Durango,Sur,Distribuidor,Corporativo,Plan Básico,222000,V021,1
+L01762,2023-05-11,Sinaloa,Norte,Online,PyME,Plan Plus,62000,V007,No
+L01012,2023-01-05,Puebla,Sur,Telemarketing,PyME,Plan Plus,106000,V203,0
+L01374,2023-03-08,Michoacán,Sur,Distribuidor,PyME,Plan Básico,30500,V034,Sí
+L02755,23/10/2023,Puebla,Sur,Distribuidor,Corporativo,Plan Plus,253000,V031,1
+L01598,13/04/2023,Jalisco,Norte,Telemarketing,Corporativo,Plan Plus,340500,V204,0
+L02896,16/11/2023,Guanajuato,Norte,Telemarketing,PyME,Plan Premium,66000,V201,Sí
+L01706,02/05/2023,Tamaulipas,Norte,Online,PyME,Plan Básico,44500,V005,1
+L02829,02/11/2023,Chiapas,Norte,Online,Gobierno,Plan Básico,187000,V017,1
+L02098,03/07/2023,Chiapas,Norte,Telemarketing,PyME,Plan Plus,73000,V202,No
+L02492,2023-09-06,Coahuila,Norte,Distribuidor,PyME,Plan Básico,17500,V021,1
+L01193,08/02/2023,Campeche,Sur,Distribuidor,Gobierno,Plan Básico,270000,V034,0
+L01338,02/03/2023,Colima,Sur,Online,PyME,Plan Plus,73000,V018,0
+L03081,2023-12-14,Sonora,Norte,Distribuidor,PyME,Plan Básico,40500,V022,Sí
+L02428,23/08/2023,Quintana Roo,Sur,Distribuidor,Corporativo,Plan Plus,352500,V029,1
+L02122,06/07/2023,Tamaulipas,Norte,Distribuidor,Corporativo,Plan Premium,552500,V021,1
+L02855,2023-11-09,Durango,Sur,Distribuidor,Corporativo,Plan Plus,117500,V024,1
+L02885,2023-11-14,Yucatán,Sur,Distribuidor,Corporativo,Plan Plus,130000,V038,0
+L02346,10/08/2023,Sinaloa,Norte,Online,PyME,Plan Básico,29500,V010,1
+L01115,24/01/2023,Guanajuato,Norte,Distribuidor,Corporativo,Plan Plus,154000,V026,0
+L02930,2023-11-21,Nayarit,Norte,Telemarketing,Gobierno,Plan Plus,575000,V201,0
+L01881,30/05/2023,Campeche,Sur,Distribuidor,PyME,Plan Plus,84000,V038,No
+L02062,27/06/2023,Querétaro,Norte,Online,PyME,Plan Plus,59500,V008,0
+L01658,25/04/2023,Aguascalientes,Norte,Telemarketing,PyME,Plan Básico,23500,V202,0
+L02161,14/07/2023,Tabasco,Sur,Telemarketing,Corporativo,Plan Plus,557000,V201,No
+L02803,2023-10-31,Coahuila,Norte,Distribuidor,PyME,Plan Básico,26500,V022,0
+L02890,15/11/2023,Oaxaca,Sur,Telemarketing,PyME,Plan Premium,104500,V203,0
+L01974,2023-06-13,Sonora,Norte,Distribuidor,PyME,Plan Básico,19000,V027,1
+L02110,04/07/2023,Durango,Sur,Telemarketing,PyME,Plan Premium,94500,V201,1
+L02609,27/09/2023,Coahuila,Norte,Telemarketing,Corporativo,Plan Plus,146500,V202,1
+L02490,06/09/2023,Campeche,Sur,Distribuidor,PyME,Plan Plus,169500,V036,No
+L01071,17/01/2023,Tabasco,Sur,Online,PyME,Plan Básico,0,V018,0
+L02530,13/09/2023,Querétaro,Norte,Online,PyME,Plan Básico,38000,V005,1
+L02667,05/10/2023,Tlaxcala,Sur,Distribuidor,PyME,Plan Básico,55500,V034,Sí
+L01640,21/04/2023,Guanajuato,Norte,Online,Corporativo,Plan Premium,364000,V002,0
+L01867,2023-05-29,Ciudad de México,Sur,Online,Gobierno,Plan Plus,496500,V020,No
+L02535,14/09/2023,Durango,Sur,Online,PyME,Plan Plus,88500,V012,0
+L02239,2023-07-27,Quintana Roo,Sur,Online,PyME,Plan Plus,58000,V014,No
+L01501,28/03/2023,Colima,Sur,Distribuidor,Gobierno,Plan Plus,428500,V032,1
+L01343,03/03/2023,Zacatecas,Norte,Online,PyME,Plan Plus,66500,V003,1
+L02613,2023-09-27,Guanajuato,Norte,Online,Corporativo,Plan Premium,242000,V003,1
+L02778,2023-10-26,Zacatecas,Norte,Online,Corporativo,Plan Premium,440000,V004,No
+L01779,2023-05-16,Tabasco,Sur,Distribuidor,PyME,Plan Plus,42500,V037,No
+L01668,2023-04-25,Sonora,Norte,Distribuidor,Corporativo,Plan Básico,106000,V021,0
+L02462,2023-08-31,Guanajuato,Norte,Online,PyME,Plan Básico,29000,V010,No
+L01497,2023-03-28,Guanajuato,Norte,Online,Corporativo,Plan Premium,317000,V005,0
+L02543,15/09/2023,Ciudad de México,Sur,Telemarketing,PyME,Plan Básico,50500,V202,0
+L01705,2023-05-02,Puebla,Sur,Distribuidor,Gobierno,Plan Plus,203500,V032,Sí
+L01245,16/02/2023,Zacatecas,Norte,Online,Gobierno,Plan Plus,508500,V012,0
+L01553,06/04/2023,Querétaro,Norte,Telemarketing,Corporativo,Plan Básico,83500,V203,No
+L02882,2023-11-14,Jalisco,Norte,Distribuidor,Corporativo,Plan Plus,180500,V028,Sí
+L02431,2023-08-24,Morelos,Sur,Distribuidor,PyME,Plan Básico,22000,V034,0
+L02345,10/08/2023,Tamaulipas,Norte,Online,Gobierno,Plan Premium,755500,V009,0
+L02386,2023-08-16,Estado de México,Sur,Online,Corporativo,Plan Plus,235500,V013,No
+L03117,2023-12-19,Guerrero,Sur,Distribuidor,PyME,Plan Plus,84000,V032,No
+L01297,24/02/2023,Tamaulipas,Norte,Online,Corporativo,Plan Básico,120000,V007,0
+L02143,10/07/2023,Tamaulipas,Norte,Online,Corporativo,Plan Premium,919500,V011,1
+L03085,15/12/2023,Coahuila,Norte,Distribuidor,Corporativo,Plan Plus,213500,V022,1
+L02873,2023-11-13,Coahuila,Norte,Online,Corporativo,Plan Plus,112500,V010,1
+L01570,07/04/2023,Oaxaca,Sur,Telemarketing,PyME,Plan Plus,60500,V203,0
+L02842,2023-11-07,Ciudad de México,Sur,Distribuidor,PyME,Plan Básico,41000,V034,1
+L01579,2023-04-10,Chiapas,Norte,Telemarketing,Corporativo,Plan Premium,582000,V204,No
+L02700,12/10/2023,Querétaro,Norte,Telemarketing,PyME,Plan Básico,40000,V203,0
+L02821,2023-11-02,Aguascalientes,Norte,Distribuidor,PyME,Plan Plus,41000,V025,0
+L02963,27/11/2023,Tamaulipas,Norte,Telemarketing,Corporativo,Plan Premium,575500,V202,1
+L01796,17/05/2023,Puebla,Sur,Online,Gobierno,Plan Premium,680500,V014,No
+L02383,2023-08-16,Quintana Roo,Sur,Distribuidor,Corporativo,Plan Plus,145500,V035,No
+L01284,22/02/2023,Guanajuato,Norte,Online,Corporativo,Plan Básico,126000,V009,Sí
+L02129,2023-07-07,Guerrero,Sur,Distribuidor,Corporativo,Plan Premium,476500,V030,Sí
+L02749,20/10/2023,Chiapas,Norte,Distribuidor,Gobierno,Plan Premium,1309000,V030,Sí
+L01260,2023-02-18,Aguascalientes,Norte,Online,PyME,Plan Premium,158000,V011,1
+L02992,01/12/2023,Chiapas,Norte,Distribuidor,Corporativo,Plan Premium,564500,V037,Sí
+L02254,31/07/2023,Colima,Sur,Online,PyME,Plan Básico,30000,V020,No
+L03113,19/12/2023,Campeche,Sur,Telemarketing,Corporativo,Plan Premium,631500,V201,No
+L02680,09/10/2023,Durango,Sur,Distribuidor,PyME,Plan Básico,44000,V021,No
+L02218,24/07/2023,Tabasco,Sur,Online,Corporativo,Plan Plus,138000,V017,0
+L03027,08/12/2023,Tamaulipas,Norte,Telemarketing,Gobierno,Plan Plus,527000,V201,0
+L02155,2023-07-12,Baja California Sur,Norte,Telemarketing,Gobierno,Plan Plus,553500,V202,No
+L01208,2023-02-09,Jalisco,Norte,Telemarketing,PyME,Plan Premium,53000,V203,0
+L01016,2023-01-06,Zacatecas,Norte,Distribuidor,Corporativo,Plan Básico,351500,V021,1
+L02219,2023-07-25,Chiapas,Norte,Online,Corporativo,Plan Plus,115000,V017,0
+L03077,2023-12-14,Durango,Sur,Online,Corporativo,Plan Básico,56000,V012,0
+L02844,07/11/2023,Morelos,Sur,Telemarketing,PyME,Plan Básico,40000,V202,No
+L02136,2023-07-07,Chiapas,Norte,Distribuidor,PyME,Plan Plus,110500,V030,0
+L02464,2023-08-31,Puebla,Sur,Telemarketing,Corporativo,Plan Premium,337500,V201,1
+L01441,17/03/2023,Puebla,Sur,Distribuidor,PyME,Plan Plus,61500,V030,1
+L01045,2023-01-12,Jalisco,Norte,Online,PyME,Plan Básico,69500,V008,0
+L01132,26/01/2023,Chiapas,Norte,Online,PyME,Plan Básico,20500,V018,0
+L01495,2023-03-27,Tlaxcala,Sur,Distribuidor,Corporativo,Plan Premium,331000,V034,1
+L02754,2023-10-23,Campeche,Sur,Online,PyME,Plan Básico,24500,V016,1
+L02434,25/08/2023,Tabasco,Sur,Distribuidor,PyME,Plan Básico,32500,V035,0
+L01363,2023-03-07,Morelos,Sur,Online,Gobierno,Plan Premium,253000,V013,1
+L01773,2023-05-15,Campeche,Sur,Distribuidor,PyME,Plan Básico,29000,V030,1
+L01447,2023-03-20,Sinaloa,Norte,Telemarketing,Corporativo,Plan Premium,303000,V203,0
+L02851,08/11/2023,Puebla,Sur,Online,Corporativo,Plan Básico,99500,V016,Sí
+L01786,16/05/2023,Tabasco,Sur,Distribuidor,PyME,Plan Básico,31500,V029,0
+L02831,2023-11-06,Campeche,Sur,Online,Gobierno,Plan Básico,214000,V019,1
+L01179,06/02/2023,Sinaloa,Norte,Online,PyME,Plan Básico,95500,V002,0
+L01622,2023-04-18,Colima,Sur,Telemarketing,Corporativo,Plan Plus,317500,V201,1
+L01427,2023-03-15,Yucatán,Sur,Telemarketing,Corporativo,Plan Plus,54000,V203,0
+L02356,11/08/2023,Jalisco,Norte,Online,Gobierno,Plan Básico,555500,V006,0
+L02130,07/07/2023,Sonora,Norte,Distribuidor,Corporativo,Plan Básico,94000,V021,1
+L01341,2023-03-02,Jalisco,Norte,Telemarketing,PyME,Plan Premium,184500,V204,0
+L01555,06/04/2023,Colima,Sur,Distribuidor,Corporativo,Plan Plus,733000,V029,Sí
+L02864,10/11/2023,Coahuila,Norte,Telemarketing,PyME,Plan Básico,16500,V201,No
+L02861,10/11/2023,Quintana Roo,Sur,Distribuidor,PyME,Plan Plus,69000,V038,Sí
+L01694,2023-05-01,Jalisco,Norte,Telemarketing,Corporativo,Plan Plus,266500,V204,No
+L01487,2023-03-27,Baja California Sur,Norte,Telemarketing,Gobierno,Plan Premium,565000,V203,1
+L01124,24/01/2023,Chihuahua,Norte,Telemarketing,Corporativo,Plan Premium,383500,V202,No
+L02424,2023-08-22,Guerrero,Sur,Online,PyME,Plan Plus,75500,V014,No
+L02357,11/08/2023,Zacatecas,Norte,Online,PyME,Plan Básico,29500,V004,0
+L01155,2023-01-31,Tlaxcala,Sur,Distribuidor,Corporativo,Plan Básico,141500,V030,1
+L02107,03/07/2023,Tamaulipas,Norte,Telemarketing,PyME,Plan Plus,65000,V201,No
+L02776,2023-10-25,Veracruz,Sur,Distribuidor,PyME,Plan Básico,73000,V032,Sí
+L01735,08/05/2023,San Luis Potosí,Norte,Telemarketing,Gobierno,Plan Premium,687000,V203,0
+L03092,2023-12-16,Oaxaca,Sur,Distribuidor,Corporativo,Plan Básico,93000,V035,Sí
+L01275,22/02/2023,Chiapas,Norte,Online,PyME,Plan Básico,20500,V014,0
+L01565,2023-04-06,Tamaulipas,Norte,Telemarketing,Corporativo,Plan Plus,118500,V202,0
+L02628,28/09/2023,Oaxaca,Sur,Telemarketing,Corporativo,Plan Básico,103500,V203,No
+L01690,29/04/2023,Hidalgo,Sur,Distribuidor,Corporativo,Plan Premium,260500,V038,No
+L02134,2023-07-07,Morelos,Sur,Telemarketing,PyME,Plan Básico,16500,V202,0
+L02347,10/08/2023,Morelos,Sur,Online,PyME,Plan Plus,67000,V014,No
+L01938,07/06/2023,Michoacán,Sur,Telemarketing,PyME,Plan Plus,57000,V203,1
+L03049,12/12/2023,Tabasco,Sur,Distribuidor,Corporativo,Plan Premium,937000,V029,0
+L02975,28/11/2023,Tamaulipas,Norte,Telemarketing,PyME,Plan Básico,67000,V202,0
+L01628,2023-04-19,Tlaxcala,Sur,Online,PyME,Plan Básico,22500,V018,1
+L01515,30/03/2023,Baja California Sur,Norte,Telemarketing,PyME,Plan Plus,51000,V201,0
+L01028,2023-01-10,Sonora,Norte,Telemarketing,Gobierno,Plan Premium,565000,V204,0
+L02712,13/10/2023,Puebla,Sur,Online,PyME,Plan Básico,52000,V018,Sí
+L02308,2023-08-07,Hidalgo,Sur,Online,Corporativo,Plan Premium,640500,V016,1
+L01754,2023-05-10,Estado de México,Sur,Telemarketing,PyME,Plan Básico,32500,V203,1
+L01190,07/02/2023,Hidalgo,Sur,Telemarketing,PyME,Plan Básico,15000,V203,No
+L01960,12/06/2023,Jalisco,Norte,Distribuidor,PyME,Plan Plus,103500,V028,1
+L01693,2023-05-01,Tabasco,Sur,Distribuidor,Corporativo,Plan Premium,822000,V036,Sí
+L02527,2023-09-13,Estado de México,Sur,Telemarketing,PyME,Plan Básico,46500,V204,Sí
+L01526,2023-03-31,Baja California,Norte,Online,Corporativo,Plan Premium,271500,V012,0
+L01729,2023-05-08,Tabasco,Sur,Online,Corporativo,Plan Básico,113000,V014,1
+L01879,2023-05-30,Chihuahua,Norte,Online,Corporativo,Plan Plus,242500,V010,1
+L01072,17/01/2023,Zacatecas,Norte,Online,PyME,Plan Plus,102500,V008,Sí
+L01346,2023-03-06,San Luis Potosí,Norte,Telemarketing,PyME,Plan Básico,19000,V202,1
+L01336,02/03/2023,Veracruz,Sur,Telemarketing,Corporativo,Plan Plus,188000,V202,0
+L01112,23/01/2023,Tlaxcala,Sur,Distribuidor,PyME,Plan Básico,32500,V032,1
+L01205,2023-02-09,Quintana Roo,Sur,Distribuidor,Corporativo,Plan Básico,79500,V038,1
+L02074,2023-06-28,Quintana Roo,Sur,Telemarketing,Corporativo,Plan Básico,212500,V201,Sí
+L01851,26/05/2023,Morelos,Sur,Telemarketing,PyME,Plan Básico,14500,V202,No
+L01720,04/05/2023,Baja California,Norte,Online,PyME,Plan Plus,23000,V010,1
+L01726,2023-05-06,Chihuahua,Norte,Distribuidor,Corporativo,Plan Plus,183500,V022,1
+L01022,2023-01-10,Zacatecas,Norte,Online,Gobierno,Plan Premium,535000,V001,Sí
+L02747,2023-10-20,Coahuila,Norte,Telemarketing,PyME,Plan Básico,55000,V201,No
+L02883,2023-11-14,Chiapas,Norte,Telemarketing,Corporativo,Plan Plus,137500,V201,1
+L02330,2023-08-09,Nayarit,Norte,Online,PyME,Plan Básico,20000,V011,No
+L03111,19/12/2023,Guerrero,Sur,Online,PyME,Plan Plus,82500,V014,Sí
+L02705,2023-10-13,Durango,Sur,Distribuidor,Corporativo,Plan Plus,62500,V025,1
+L02382,16/08/2023,Veracruz,Sur,Distribuidor,Gobierno,Plan Premium,460000,V037,0
+L01890,2023-05-31,Quintana Roo,Sur,Distribuidor,PyME,Plan Plus,49000,V029,0
+L01357,2023-03-07,Colima,Sur,Online,Corporativo,Plan Básico,40500,V017,Sí
+L03129,21/12/2023,Guanajuato,Norte,Telemarketing,Corporativo,Plan Premium,436000,V202,No
+L02459,2023-08-29,Oaxaca,Sur,Telemarketing,PyME,Plan Básico,43000,V201,No
+L01950,2023-06-08,Guanajuato,Norte,Online,PyME,Plan Plus,48000,V004,Sí
+L02165,2023-07-14,Estado de México,Sur,Distribuidor,PyME,Plan Básico,31000,V032,No
+L02649,03/10/2023,Baja California,Norte,Telemarketing,PyME,Plan Básico,47500,V204,Sí
+L01649,2023-04-21,Quintana Roo,Sur,Online,PyME,Plan Plus,87500,V015,0
+L02786,27/10/2023,Durango,Sur,Distribuidor,Corporativo,Plan Básico,52500,V023,1
+L01745,09/05/2023,Oaxaca,Sur,Distribuidor,Gobierno,Plan Plus,351500,V032,1
+L02956,24/11/2023,Querétaro,Norte,Telemarketing,PyME,Plan Premium,68500,V203,0
+L02044,2023-06-23,Chihuahua,Norte,Distribuidor,PyME,Plan Plus,78000,V024,0
+L02255,31/07/2023,Sonora,Norte,Distribuidor,Gobierno,Plan Plus,517000,V028,1
+L02580,22/09/2023,Tlaxcala,Sur,Distribuidor,Corporativo,Plan Plus,146500,V029,0
+L01043,12/01/2023,Guanajuato,Norte,Distribuidor,Gobierno,Plan Premium,331500,V026,1
+L01309,27/02/2023,Baja California,Norte,Telemarketing,Corporativo,Plan Plus,113500,V203,Sí
+L03009,04/12/2023,Campeche,Sur,Distribuidor,Gobierno,Plan Plus,171000,V031,0
+L01149,30/01/2023,Puebla,Sur,Distribuidor,PyME,Plan Básico,21500,V036,1
+L01183,07/02/2023,Veracruz,Sur,Online,PyME,Plan Básico,53000,V015,0
+L02064,2023-06-27,Zacatecas,Norte,Telemarketing,Corporativo,Plan Plus,157500,V201,0
+L01063,16/01/2023,San Luis Potosí,Norte,Online,PyME,Plan Plus,78500,V010,0
+L01679,2023-04-27,Estado de México,Sur,Distribuidor,Corporativo,Plan Básico,105500,V029,1
+L01098,2023-01-23,Baja California,Norte,Telemarketing,PyME,Plan Básico,15500,V203,0
+L02742,2023-10-19,Tamaulipas,Norte,Telemarketing,Corporativo,Plan Plus,217500,V204,No
+L02775,2023-10-25,Durango,Sur,Online,,Plan Plus,335500,V004,1
+L01227,13/02/2023,Querétaro,Norte,Distribuidor,PyME,Plan Plus,180000,V028,0
+L02391,2023-08-16,Tamaulipas,Norte,Telemarketing,Corporativo,Plan Premium,347000,V203,No
+L01682,2023-04-28,Jalisco,Norte,Online,Corporativo,Plan Premium,233500,V012,1
+L02248,2023-07-29,Quintana Roo,Sur,Telemarketing,PyME,Plan Básico,37000,V203,No
+L02867,2023-11-11,Guanajuato,Norte,Online,PyME,Plan Básico,84500,V009,Sí
+L02149,2023-07-11,Sinaloa,Norte,Telemarketing,Corporativo,Plan Premium,232500,V203,0
+L01524,2023-03-31,Veracruz,Sur,Distribuidor,PyME,Plan Básico,40000,V030,1
+L01141,2023-01-27,Colima,Sur,Telemarketing,PyME,Plan Básico,13000,V204,0
+L01521,31/03/2023,Guanajuato,Norte,Telemarketing,PyME,Plan Básico,88500,V204,No
+L02716,16/10/2023,Puebla,Sur,Online,PyME,Plan Básico,45000,V017,No
+L01494,2023-03-27,Zacatecas,Norte,Online,PyME,Plan Básico,21500,V003,Sí
+L01990,15/06/2023,Chiapas,Norte,Telemarketing,PyME,Plan Plus,52500,V204,0
+L01826,2023-05-23,Yucatán,Sur,Online,Gobierno,Plan Premium,1112500,V015,1
+L01156,2023-01-31,Michoacán,Sur,Telemarketing,Gobierno,Plan Plus,162500,V204,No
+L02421,22/08/2023,Puebla,Sur,Online,PyME,Plan Plus,121500,V016,No
+L01383,08/03/2023,Tlaxcala,Sur,Distribuidor,PyME,Plan Plus,61500,V030,1
+L01070,17/01/2023,Estado de México,Sur,Distribuidor,Corporativo,Plan Básico,50000,V031,1
+L02360,2023-08-13,Chihuahua,Norte,Online,PyME,Plan Básico,39500,V008,1
+L01235,2023-02-15,Baja California,Norte,Online,Corporativo,Plan Premium,809000,V008,No
+L02841,2023-11-06,Tlaxcala,Sur,Telemarketing,PyME,Plan Plus,34000,V204,0
+L01940,2023-06-07,Jalisco,Norte,Distribuidor,PyME,Plan Básico,17000,V024,Sí
+L01172,03/02/2023,Guanajuato,Norte,Telemarketing,PyME,Plan Básico,32500,V202,No
+L01299,24/02/2023,Nuevo León,Norte,Online,PyME,Plan Básico,29500,V004,0
+L01835,24/05/2023,Tlaxcala,Sur,Distribuidor,PyME,Plan Básico,11000,V037,0
+L02859,10/11/2023,Guanajuato,Norte,Online,PyME,Plan Básico,17500,V004,Sí
+L01820,22/05/2023,Sonora,Norte,Distribuidor,PyME,Plan Básico,37500,V024,No
+L01489,27/03/2023,San Luis Potosí,Norte,Distribuidor,PyME,Plan Plus,54000,V024,1
+L01402,13/03/2023,Morelos,Sur,Distribuidor,Corporativo,Plan Plus,180500,V037,1
+L02147,2023-07-11,Durango,Sur,Distribuidor,PyME,Plan Básico,14000,V024,Sí
+L01265,20/02/2023,Sonora,Norte,Online,PyME,Plan Básico,33500,V002,0
+L02411,2023-08-21,Chiapas,Norte,Online,PyME,Plan Plus,57500,V018,Sí
+L02805,31/10/2023,Chiapas,Norte,Online,PyME,Plan Premium,83500,V013,0
+L01755,2023-05-10,Tlaxcala,Sur,Distribuidor,Gobierno,Plan Premium,877000,V034,0
+L01458,21/03/2023,Tlaxcala,Sur,Online,PyME,Plan Plus,76000,V017,0
+L01185,07/02/2023,Tabasco,Sur,Telemarketing,Corporativo,Plan Premium,657000,V201,0
+L01393,2023-03-10,Querétaro,Norte,Telemarketing,PyME,Plan Plus,72500,V202,1
+L02539,2023-09-14,Jalisco,Norte,Online,Corporativo,Plan Básico,80000,V011,0
+L02146,11/07/2023,Tlaxcala,Sur,Distribuidor,Gobierno,Plan Premium,1017000,V038,1
+L03111,19/12/2023,Guerrero,Sur,Online,PyME,Plan Plus,82500,V014,Sí
+L03084,15/12/2023,Jalisco,Norte,Telemarketing,Corporativo,Plan Premium,320500,V203,0
+L02249,31/07/2023,Jalisco,Norte,Distribuidor,PyME,Plan Premium,115500,V021,1
+L01695,01/05/2023,Sinaloa,Norte,Distribuidor,Corporativo,Plan Básico,288500,V028,0
+L01277,22/02/2023,Baja California Sur,Norte,Distribuidor,PyME,Plan Básico,54500,V024,1
+L02949,23/11/2023,Zacatecas,Norte,Telemarketing,PyME,Plan Básico,55000,V203,No
+L02665,2023-10-04,Michoacán,Sur,Online,PyME,Plan Premium,94500,V018,0
+L02139,2023-07-10,Puebla,Sur,Online,PyME,Plan Plus,79000,V020,0
+L01538,2023-04-03,Aguascalientes,Norte,Distribuidor,Corporativo,Plan Premium,678500,V025,1
+L02358,11/08/2023,Campeche,Sur,Online,Corporativo,Plan Premium,245000,V017,1
+L02761,24/10/2023,Jalisco,Norte,Online,Corporativo,Plan Plus,270500,V005,0
+L01145,2023-01-27,Querétaro,Norte,Online,Corporativo,Plan Plus,102000,V006,No
+L02769,25/10/2023,Ciudad de México,Sur,Distribuidor,PyME,Plan Básico,20500,V034,Sí
+L02925,2023-11-20,Baja California,Norte,Telemarketing,PyME,Plan Plus,49000,V202,1
+L01637,20/04/2023,Guanajuato,Norte,Distribuidor,Corporativo,Plan Premium,443000,V025,1
+L01439,2023-03-16,Puebla,Sur,Online,Corporativo,Plan Premium,337500,V014,1
+L01828,23/05/2023,Jalisco,Norte,Telemarketing,Corporativo,Plan Básico,163500,V203,0
+L03005,2023-12-04,Tlaxcala,Sur,Distribuidor,PyME,Plan Básico,24500,V034,0
+L01502,2023-03-28,Tlaxcala,Sur,Distribuidor,Corporativo,Plan Plus,236500,V029,1
+L01084,2023-01-19,Tamaulipas,Norte,Distribuidor,PyME,Plan Plus,59500,V023,1
+L01169,2023-02-02,Quintana Roo,Sur,Telemarketing,PyME,Plan Básico,51000,V203,Sí
+L02468,2023-09-01,Chiapas,Norte,Distribuidor,PyME,Plan Plus,46500,V031,Sí
+L03036,2023-12-11,Querétaro,Norte,Online,Gobierno,Plan Plus,187000,V011,1
+L01470,22/03/2023,Tabasco,Sur,Distribuidor,PyME,Plan Básico,20500,V031,1
+L02304,04/08/2023,Chihuahua,Norte,Online,PyME,Plan Básico,46500,V010,No
+L01371,08/03/2023,Tamaulipas,Norte,Distribuidor,Gobierno,Plan Premium,626500,V026,1
+L02095,30/06/2023,Puebla,Sur,Online,PyME,Plan Básico,50500,V015,1
+L02951,24/11/2023,Durango,Sur,Telemarketing,Gobierno,Plan Plus,214000,V204,1
+L02689,2023-10-11,Durango,Sur,Telemarketing,PyME,Plan Básico,16000,V204,0
+L02000,17/06/2023,Chiapas,Norte,Distribuidor,Gobierno,Plan Premium,474000,V033,No
+L01032,11/01/2023,Sinaloa,Norte,Distribuidor,PyME,Plan Plus,104500,V022,1
+L02415,2023-08-21,Coahuila,Norte,Telemarketing,PyME,Plan Plus,92500,V203,0
+L02612,27/09/2023,Quintana Roo,Sur,Online,PyME,Plan Básico,35000,V017,Sí
+L02856,2023-11-09,Nayarit,Norte,Online,PyME,Plan Plus,142500,V004,1
+L01052,2023-01-12,Yucatán,Sur,Telemarketing,Corporativo,Plan Básico,103000,V201,Sí
+L03086,15/12/2023,Puebla,Sur,Online,PyME,Plan Básico,25000,V017,Sí
+L03124,2023-12-20,Guanajuato,Norte,Telemarketing,Corporativo,Plan Premium,353000,V204,0
+L01361,2023-03-07,Morelos,Sur,Online,Corporativo,Plan Premium,380000,V020,0
+L02928,2023-11-21,Quintana Roo,Sur,Online,PyME,Plan Básico,33500,V017,Sí
+L02084,29/06/2023,Tlaxcala,Sur,Telemarketing,Corporativo,Plan Básico,312500,V204,0
+L02520,2023-09-12,Jalisco,Norte,Distribuidor,PyME,Plan Premium,117500,V023,0
+L02955,24/11/2023,Jalisco,Norte,Distribuidor,PyME,Plan Básico,22000,V023,1
+L01930,06/06/2023,Tlaxcala,Sur,Distribuidor,Gobierno,Plan Premium,536500,V037,Sí
+L03030,08/12/2023,Guanajuato,Norte,Telemarketing,Gobierno,Plan Plus,541000,V203,1
+L02442,2023-08-28,Puebla,Sur,Online,Corporativo,Plan Básico,97500,V016,No
+L01021,2023-01-09,Tamaulipas,Norte,Online,PyME,Plan Básico,54000,V006,1
+L01164,02/02/2023,San Luis Potosí,Norte,Telemarketing,Corporativo,Plan Premium,186000,V201,Sí
+L02519,2023-09-12,Chihuahua,Norte,Distribuidor,Corporativo,Plan Básico,121500,V025,1
+L02658,2023-10-04,Nayarit,Norte,Telemarketing,PyME,Plan Premium,65000,V201,0
+L02552,2023-09-16,Puebla,Sur,Online,Corporativo,Plan Básico,201000,V017,0
+L01616,2023-04-17,Michoacán,Sur,Distribuidor,PyME,Plan Básico,39000,V035,1
+L01969,2023-06-13,Nayarit,Norte,Telemarketing,Gobierno,Plan Plus,276500,V203,No
+L02942,22/11/2023,Puebla,Sur,Online,PyME,Plan Básico,15500,V017,0
+L02826,2023-11-02,Zacatecas,Norte,Distribuidor,Gobierno,Plan Básico,209000,V027,1
+L01632,2023-04-19,Puebla,Sur,Online,PyME,Plan Premium,97000,V016,1
+L02544,2023-09-15,Tamaulipas,Norte,Telemarketing,Corporativo,Plan Básico,74000,V201,0
+L01793,17/05/2023,Jalisco,Norte,Distribuidor,PyME,Plan Premium,87500,V025,Sí
+L02481,2023-09-05,Baja California,Norte,Telemarketing,PyME,Plan Plus,46000,V201,0
+L02338,2023-08-09,Sinaloa,Norte,Online,PyME,Plan Básico,20500,V003,0
+L01397,2023-03-10,Tlaxcala,Sur,Online,Gobierno,Plan Plus,158000,V020,Sí
+L02807,2023-10-31,Tamaulipas,Norte,Online,PyME,Plan Plus,68500,V009,No
+L03003,2023-12-04,Jalisco,Norte,Online,PyME,Plan Básico,54500,V010,0
+L03023,06/12/2023,Tabasco,Sur,Online,Gobierno,Plan Plus,269000,V017,Sí
+L01935,07/06/2023,Veracruz,Sur,Telemarketing,Corporativo,Plan Plus,216500,V204,0
+L02328,09/08/2023,Michoacán,Sur,Online,Corporativo,Plan Básico,80000,V016,1
+L02402,2023-08-18,Quintana Roo,Sur,Telemarketing,PyME,Plan Plus,47500,V203,No
+L02321,08/08/2023,Tamaulipas,Norte,Distribuidor,PyME,Plan Básico,23500,V025,Sí
+L01804,2023-05-19,Chihuahua,Norte,Online,Gobierno,Plan Plus,194000,V007,No
+L01636,2023-04-20,Campeche,Sur,Distribuidor,PyME,Plan Básico,25500,V033,Sí
+L01060,16/01/2023,Baja California Sur,Norte,Telemarketing,PyME,Plan Premium,89500,V201,0
+L01154,31/01/2023,Jalisco,Norte,Online,Corporativo,Plan Básico,115000,V007,1
+L02055,2023-06-26,Puebla,Sur,Online,PyME,Plan Básico,20000,V013,1
+L02388,2023-08-16,Tamaulipas,Norte,Online,Corporativo,Plan Plus,117000,V012,Sí
+L01492,2023-03-27,Durango,Sur,Online,Corporativo,Plan Básico,109500,V012,0
+L02480,2023-09-05,Aguascalientes,Norte,Distribuidor,PyME,Plan Básico,24000,V023,1
+L01717,2023-05-03,Jalisco,Norte,Distribuidor,PyME,Plan Plus,42500,V026,0
+L02271,2023-08-01,Oaxaca,Sur,Online,Corporativo,Plan Básico,136000,V013,No
+L02558,18/09/2023,Baja California,Norte,Distribuidor,Corporativo,Plan Plus,134500,V028,1
+L02750,21/10/2023,Chiapas,Norte,Telemarketing,PyME,Plan Básico,28000,V202,No
+L01568,2023-04-07,Tlaxcala,Sur,Distribuidor,PyME,Plan Básico,36000,V029,Sí
+L03052,2023-12-12,Guanajuato,Norte,Online,PyME,Plan Premium,129000,V006,No
+L02736,18/10/2023,Hidalgo,Sur,Online,Corporativo,Plan Premium,361500,V016,No
+L02336,2023-08-09,Guerrero,Sur,Distribuidor,PyME,Plan Plus,74000,V033,No
+L02493,06/09/2023,Tamaulipas,Norte,Online,Corporativo,Plan Premium,208000,V012,0
+L02341,2023-08-09,Tlaxcala,Sur,Distribuidor,Corporativo,Plan Plus,119500,V037,1
+L01825,23/05/2023,Coahuila,Norte,Online,PyME,Plan Básico,24500,V010,No
+L02354,2023-08-11,Baja California Sur,Norte,Online,PyME,Plan Plus,68500,V003,0
+L02674,2023-10-05,Ciudad de México,Sur,Online,Gobierno,Plan Plus,447500,V015,No
+L01335,01/03/2023,Guanajuato,Norte,Online,PyME,Plan Básico,66000,V010,1
+L02944,22/11/2023,Tamaulipas,Norte,Online,Corporativo,Plan Plus,71500,V006,Sí
+L02638,2023-10-02,Guanajuato,Norte,Telemarketing,PyME,Plan Plus,55000,V204,No
+L03006,2023-12-04,Puebla,Sur,Distribuidor,Corporativo,Plan Plus,105500,V035,Sí
+L01876,2023-05-30,Chiapas,Norte,Telemarketing,PyME,Plan Plus,74000,V203,No
+L02036,22/06/2023,Nayarit,Norte,Distribuidor,PyME,Plan Plus,75500,V021,0
+L01989,15/06/2023,Sonora,Norte,Telemarketing,PyME,Plan Básico,28500,V202,1
+L01865,2023-05-27,Yucatán,Sur,Distribuidor,Corporativo,Plan Básico,217500,V034,Sí
+L01525,2023-03-31,Tlaxcala,Sur,Online,PyME,Plan Básico,33000,V013,1
+L01548,2023-04-05,Colima,Sur,Online,Gobierno,Plan Básico,335000,V019,Sí
+L02277,2023-08-01,Tabasco,Sur,Online,Corporativo,Plan Plus,195500,V017,0
+L02916,2023-11-20,Estado de México,Sur,Online,Corporativo,Plan Plus,142500,V016,1
+L01530,31/03/2023,Estado de México,Sur,Online,Gobierno,Plan Premium,853000,V016,1
+L01988,14/06/2023,Querétaro,Norte,Telemarketing,Corporativo,Plan Plus,171500,V204,0
+L02556,18/09/2023,Oaxaca,Sur,Telemarketing,PyME,Plan Premium,85000,V201,1
+L01171,03/02/2023,Baja California Sur,Norte,Telemarketing,PyME,Plan Básico,30500,V204,No
+L01233,15/02/2023,Chiapas,Norte,Online,PyME,Plan Básico,25500,V019,1
+L01382,08/03/2023,Colima,Sur,Distribuidor,Corporativo,Plan Plus,348500,V030,1
+L01861,2023-05-26,Veracruz,Sur,Online,Corporativo,Plan Premium,819500,V017,0
+L02105,03/07/2023,Durango,Sur,Online,PyME,Plan Básico,22500,V009,0
+L01732,08/05/2023,Puebla,Sur,Telemarketing,PyME,Plan Básico,20500,V204,1
+L01818,22/05/2023,Colima,Sur,Online,PyME,Plan Básico,27000,V018,No
+L02423,22/08/2023,Nuevo León,Norte,Distribuidor,PyME,Plan Básico,37000,V025,0
+L01113,24/01/2023,Michoacán,Sur,Distribuidor,PyME,Plan Plus,79500,V034,0
+L02811,2023-11-01,Sonora,Norte,Telemarketing,PyME,Plan Plus,90000,V201,No
+L02819,01/11/2023,Guerrero,Sur,Online,Corporativo,Plan Premium,365500,V018,Sí
+L01727,08/05/2023,Puebla,Sur,Distribuidor,PyME,Plan Básico,57000,V029,1
+L02691,2023-10-11,Coahuila,Norte,Online,Corporativo,Plan Básico,140000,V003,1
+L01759,10/05/2023,Ciudad de México,Sur,Telemarketing,PyME,Plan Plus,100500,V204,0
+L02652,04/10/2023,Baja California Sur,Norte,Distribuidor,PyME,Plan Plus,42500,V027,1
+L02097,2023-07-03,Guanajuato,Norte,Online,PyME,Plan Básico,41500,V004,Sí
+L02455,2023-08-29,Colima,Sur,Telemarketing,PyME,Plan Básico,19500,V201,No
+L02953,24/11/2023,Tamaulipas,Norte,Telemarketing,PyME,Plan Plus,26500,V203,0
+L01482,2023-03-24,Guerrero,Sur,Distribuidor,PyME,Plan Plus,37000,V034,1
+L02923,20/11/2023,Tlaxcala,Sur,Distribuidor,PyME,Plan Básico,20500,V038,0
+L01221,13/02/2023,Campeche,Sur,Telemarketing,PyME,Plan Básico,49500,V204,0
+L02187,18/07/2023,Jalisco,Norte,Telemarketing,Corporativo,Plan Premium,272000,V203,0
+L02121,2023-07-06,Tlaxcala,Sur,Distribuidor,Corporativo,Plan Plus,361500,V031,1
+L01531,03/04/2023,Chiapas,Norte,Telemarketing,PyME,Plan Plus,60000,V202,0
+L03107,18/12/2023,Hidalgo,Sur,Distribuidor,PyME,Plan Básico,42000,V038,No
+L01471,22/03/2023,Morelos,Sur,Distribuidor,Gobierno,Plan Plus,371500,V036,Sí
+L03099,2023-12-18,Colima,Sur,Online,PyME,Plan Plus,127500,V018,0
+L01768,12/05/2023,Colima,Sur,Distribuidor,Corporativo,Plan Premium,332500,V030,1
+L02440,2023-08-26,Chiapas,Norte,Distribuidor,Gobierno,Plan Plus,633500,V038,1
+L01476,2023-03-22,Jalisco,Norte,Telemarketing,PyME,Plan Básico,16500,V201,1
+L02566,2023-09-20,Veracruz,Sur,Online,Corporativo,Plan Premium,536500,V016,0
+L01675,2023-04-26,Chiapas,Norte,Online,PyME,Plan Plus,36500,V019,1
+L02546,15/09/2023,Yucatán,Sur,Online,Corporativo,Plan Premium,334000,V014,1
+L01591,2023-04-13,Baja California Sur,Norte,Distribuidor,Gobierno,Plan Premium,415500,V024,1
+L02169,14/07/2023,Guanajuato,Norte,Distribuidor,Gobierno,Plan Premium,502000,V023,0
+L02884,14/11/2023,Sonora,Norte,Online,PyME,Plan Premium,130500,V002,Sí
+L02267,01/08/2023,Nuevo León,Norte,Online,Gobierno,Plan Premium,1107500,V004,0
+L01173,2023-02-03,Nuevo León,Norte,Telemarketing,PyME,Plan Premium,57000,V203,0
+L01892,01/06/2023,Chiapas,Norte,Distribuidor,Corporativo,Plan Plus,206000,V035,0
+L02361,2023-08-14,Zacatecas,Norte,Telemarketing,PyME,Plan Premium,107000,V201,1
+L02210,2023-07-21,Colima,Sur,Telemarketing,Gobierno,Plan Premium,784500,V204,No
+L01499,2023-03-28,Yucatán,Sur,Online,Corporativo,Plan Plus,346000,V018,0
+L01468,21/03/2023,Aguascalientes,Norte,Telemarketing,PyME,Plan Plus,85000,V201,0
+L01710,2023-05-02,Nayarit,Norte,Online,PyME,Plan Básico,44500,V008,1
+L02854,2023-11-09,Ciudad de México,Sur,Online,PyME,Plan Básico,33000,V020,0
+L02503,08/09/2023,Sinaloa,Norte,Distribuidor,Gobierno,Plan Premium,472500,V024,Sí
+L01672,2023-04-26,Jalisco,Norte,Distribuidor,PyME,Plan Premium,119000,V023,1
+L01201,08/02/2023,Quintana Roo,Sur,Online,Gobierno,Plan Premium,586000,V016,1
+L02654,2023-10-04,Quintana Roo,Sur,Telemarketing,PyME,Plan Básico,35000,V204,0
+L03020,06/12/2023,Hidalgo,Sur,Telemarketing,Corporativo,Plan Premium,432000,V204,1
+L02185,18/07/2023,Jalisco,Norte,Telemarketing,Corporativo,Plan Plus,316000,V201,No
+L02011,19/06/2023,Chiapas,Norte,Distribuidor,Corporativo,Plan Básico,106500,V032,1
+L01239,2023-02-15,Puebla,Sur,Online,Gobierno,Plan Plus,477500,V013,0
+L02420,22/08/2023,Coahuila,Norte,Online,Gobierno,Plan Plus,301500,V012,No
+L01150,30/01/2023,Coahuila,Norte,Telemarketing,PyME,Plan Básico,22500,V203,No
+L02376,15/08/2023,Tamaulipas,Norte,Distribuidor,PyME,Plan Básico,31000,V023,0
+L02773,25/10/2023,Tabasco,Sur,Online,PyME,Plan Básico,20500,V014,No
+L01985,14/06/2023,Zacatecas,Norte,Online,PyME,Plan Básico,71500,V002,Sí
+L03039,2023-12-11,Estado de México,Sur,Telemarketing,Corporativo,Plan Básico,166500,V203,0
+L01224,2023-02-13,Durango,Sur,Telemarketing,PyME,Plan Premium,99500,V204,0
+L01761,2023-05-10,Tabasco,Sur,Distribuidor,Gobierno,Plan Plus,628000,V037,Sí
+L02688,2023-10-11,Baja California Sur,Norte,Online,Corporativo,Plan Plus,256500,V009,Sí
+L02065,2023-06-27,Guerrero,Sur,Telemarketing,PyME,Plan Básico,50000,V204,Sí
+L01811,2023-05-22,Hidalgo,Sur,Online,PyME,Plan Plus,59000,V020,No
+L02137,2023-07-08,Sonora,Norte,Telemarketing,PyME,Plan Básico,16000,V203,0
+L01550,05/04/2023,Puebla,Sur,Online,Corporativo,Plan Plus,235000,V017,No
+L01580,10/04/2023,Puebla,Sur,Distribuidor,PyME,Plan Básico,20500,V030,1
+L01415,14/03/2023,Hidalgo,Sur,Online,Corporativo,Plan Premium,371000,V020,0
+L03029,2023-12-08,Coahuila,Norte,Online,Gobierno,Plan Premium,516500,V012,0
+L01176,2023-02-06,Chihuahua,Norte,Telemarketing,PyME,Plan Plus,126500,V203,0
+L02969,28/11/2023,Quintana Roo,Sur,Telemarketing,Corporativo,Plan Plus,72000,V203,0
+L02404,2023-08-18,Zacatecas,Norte,Online,Corporativo,Plan Premium,318500,V010,1
+L02103,03/07/2023,Baja California,Norte,Online,PyME,Plan Básico,25500,V002,No
+L01484,24/03/2023,Chiapas,Norte,Distribuidor,PyME,Plan Básico,44000,V035,Sí
+L03125,2023-12-20,Jalisco,Norte,Telemarketing,PyME,Plan Plus,57500,V204,0
+L01026,10/01/2023,Tlaxcala,Sur,Telemarketing,Corporativo,Plan Plus,149000,V203,No
+L02809,2023-11-01,Puebla,Sur,Online,PyME,Plan Básico,25500,V019,1
+L01624,2023-04-19,Zacatecas,Norte,Online,Gobierno,Plan Plus,289500,V011,Sí
+L01801,18/05/2023,Coahuila,Norte,Telemarketing,Corporativo,Plan Básico,130500,V203,1
+L01799,18/05/2023,Sinaloa,Norte,Online,PyME,Plan Plus,61500,V012,0
+L02935,2023-11-22,Tabasco,Sur,Online,Corporativo,Plan Plus,361000,V019,1
+L01721,04/05/2023,Jalisco,Norte,Telemarketing,Corporativo,Plan Plus,181000,V201,1
+L01646,21/04/2023,Coahuila,Norte,Distribuidor,Gobierno,Plan Básico,177500,V024,No
+L02412,2023-08-21,Nayarit,Norte,Online,Gobierno,Plan Premium,838500,V008,Sí
+L01215,2023-02-10,Querétaro,Norte,Telemarketing,PyME,Plan Básico,26500,V201,0
+L02847,2023-11-08,Tamaulipas,Norte,Telemarketing,PyME,Plan Plus,63500,V202,1
+L02733,2023-10-18,Tamaulipas,Norte,Online,PyME,Plan Plus,86500,V003,No
+L02632,2023-09-29,Durango,Sur,Telemarketing,PyME,Plan Plus,38000,V201,0
+L02631,2023-09-28,Guanajuato,Norte,Telemarketing,Corporativo,Plan Plus,141000,V204,1
+L01358,07/03/2023,Durango,Sur,Online,PyME,Plan Premium,49500,V006,0
+L02567,2023-09-20,Querétaro,Norte,Distribuidor,PyME,Plan Premium,337500,V025,0
+L01945,08/06/2023,San Luis Potosí,Norte,Telemarketing,PyME,Plan Plus,65000,V202,No
+L01884,30/05/2023,San Luis Potosí,Norte,Distribuidor,Gobierno,Plan Plus,195000,V022,0
+L02977,29/11/2023,Tlaxcala,Sur,Online,Gobierno,Plan Básico,198500,V013,No
+L03018,2023-12-06,Tamaulipas,Norte,Distribuidor,Gobierno,Plan Plus,173500,V021,0
+L02545,15/09/2023,Sinaloa,Norte,Telemarketing,Corporativo,Plan Plus,191000,V201,No
+L02126,2023-07-06,Baja California,Norte,Telemarketing,Corporativo,Plan Plus,267500,V204,0
+L01486,24/03/2023,Zacatecas,Norte,Telemarketing,PyME,Plan Plus,45000,V203,0
+L02467,2023-09-01,Estado de México,Sur,Online,PyME,Plan Básico,41500,V018,No
+L02587,2023-09-25,Sonora,Norte,Online,PyME,Plan Plus,53000,V004,No
+L02971,2023-11-28,Tamaulipas,Norte,Online,Corporativo,Plan Premium,464500,V011,Sí
+L02902,18/11/2023,Coahuila,Norte,Distribuidor,PyME,Plan Básico,23500,V025,No
+L01872,29/05/2023,Baja California,Norte,Online,Corporativo,Plan Premium,299000,V009,Sí
+L01948,2023-06-08,Campeche,Sur,Distribuidor,PyME,Plan Básico,36000,V038,No
+L03115,2023-12-19,Quintana Roo,Sur,Telemarketing,PyME,Plan Plus,73000,V202,0
+L02692,11/10/2023,Jalisco,Norte,Distribuidor,PyME,Plan Plus,43500,V025,No
+L02403,2023-08-18,Baja California,Norte,Telemarketing,Gobierno,Plan Premium,331500,V202,0
+L02617,2023-09-27,Jalisco,Norte,Online,PyME,Plan Básico,34000,V007,0
+L02324,2023-08-08,Coahuila,Norte,Online,Gobierno,Plan Plus,840500,V002,1
+L02815,2023-11-01,Yucatán,Sur,Distribuidor,Corporativo,Plan Básico,79500,V036,0
+L01827,23/05/2023,Durango,Sur,Distribuidor,PyME,Plan Plus,59500,V024,1
+L02871,2023-11-13,Quintana Roo,Sur,Telemarketing,PyME,Plan Plus,116000,V202,No
+L01348,06/03/2023,Jalisco,Norte,Online,PyME,Plan Básico,70000,V005,0
+L02228,26/07/2023,Tabasco,Sur,Distribuidor,PyME,Plan Plus,32500,V038,0
+L02553,2023-09-18,Hidalgo,Sur,Online,Corporativo,Plan Plus,242000,V020,0
+L01290,23/02/2023,Quintana Roo,Sur,Online,PyME,Plan Plus,111500,V014,No
+L01394,10/03/2023,Oaxaca,Sur,Distribuidor,Gobierno,Plan Premium,1085000,V033,No
+L02709,2023-10-13,Puebla,Sur,Distribuidor,Corporativo,Plan Plus,269500,V037,1
+L01766,11/05/2023,Puebla,Sur,Telemarketing,Corporativo,Plan Premium,325500,V201,0
+L01377,08/03/2023,San Luis Potosí,Norte,Online,Corporativo,Plan Premium,444000,V011,1
+L01925,2023-06-06,Michoacán,Sur,Telemarketing,Corporativo,Plan Plus,281000,V202,1
+L01957,10/06/2023,Jalisco,Norte,Online,Gobierno,Plan Premium,562000,V008,Sí
+L02250,2023-07-31,Zacatecas,Norte,Distribuidor,Corporativo,Plan Premium,1325500,V028,1
+L01633,19/04/2023,Tabasco,Sur,Distribuidor,Corporativo,Plan Básico,141000,V032,1
+L02333,2023-08-09,Sinaloa,Norte,Telemarketing,Corporativo,Plan Plus,433000,V202,Sí
+L03123,2023-12-20,Chihuahua,Norte,Online,Gobierno,Plan Premium,1086000,V006,Sí
+L01901,2023-06-01,Quintana Roo,Sur,Online,Corporativo,Plan Plus,221000,V019,0
+L01718,04/05/2023,Durango,Sur,Online,Gobierno,Plan Premium,523000,V003,0
+L01322,28/02/2023,Estado de México,Sur,Telemarketing,PyME,Plan Plus,54000,V203,0
+L01539,04/04/2023,Nuevo León,Norte,Telemarketing,PyME,Plan Plus,75500,V202,1
+L02926,2023-11-20,Jalisco,Norte,Distribuidor,PyME,Plan Plus,36500,V025,0
+L01228,2023-02-14,San Luis Potosí,Norte,Telemarketing,Corporativo,Plan Plus,175500,V201,0
+L02499,07/09/2023,Yucatán,Sur,Distribuidor,PyME,Plan Básico,27000,V034,0
+L02695,12/10/2023,Guerrero,Sur,Distribuidor,PyME,Plan Básico,43500,V029,0
+L01279,22/02/2023,Jalisco,Norte,Online,PyME,Plan Básico,67500,V012,1
+L01815,22/05/2023,Chihuahua,Norte,Distribuidor,Corporativo,Plan Básico,136000,V022,No
+L02813,01/11/2023,Baja California,Norte,Telemarketing,Gobierno,Plan Premium,838000,V202,0
+L02259,31/07/2023,Durango,Sur,Online,Corporativo,Plan Premium,392000,V006,1
+L02375,2023-08-15,Coahuila,Norte,Online,Corporativo,Plan Premium,293000,V001,0
+L01355,2023-03-06,Hidalgo,Sur,Distribuidor,Gobierno,Plan Premium,548500,V033,Sí
+L02063,2023-06-27,Nayarit,Norte,Telemarketing,Corporativo,Plan Plus,307000,V202,0
+L01135,2023-01-26,Tamaulipas,Norte,Telemarketing,PyME,Plan Plus,70500,V203,Sí
+L02874,14/11/2023,Zacatecas,Norte,Distribuidor,Gobierno,Plan Plus,214000,V021,1
+L02737,18/10/2023,Chiapas,Norte,Telemarketing,Corporativo,Plan Premium,533000,V201,Sí
+L02791,30/10/2023,Puebla,Sur,Telemarketing,PyME,Plan Básico,41500,V201,Sí
+L01955,2023-06-09,Jalisco,Norte,Telemarketing,PyME,Plan Básico,13500,V202,No
+L01830,23/05/2023,Tabasco,Sur,Distribuidor,Corporativo,Plan Plus,252000,V032,1
+L01097,20/01/2023,Chihuahua,Norte,Distribuidor,PyME,Plan Básico,50000,V026,1
+L01300,24/02/2023,Campeche,Sur,Distribuidor,PyME,Plan Plus,32000,V035,0
+L02439,26/08/2023,Ciudad de México,Sur,Telemarketing,Gobierno,Plan Premium,1391000,V204,0
+L02509,2023-09-11,Durango,Sur,Online,PyME,Plan Básico,15000,V004,0
+L01547,05/04/2023,Tlaxcala,Sur,Telemarketing,Gobierno,Plan Premium,701000,V201,0
+L02651,03/10/2023,Estado de México,Sur,Online,PyME,Plan Plus,44000,V015,Sí
+L02641,2023-10-02,Durango,Sur,Online,PyME,Plan Plus,68500,V003,No
+L02843,2023-11-07,Estado de México,Sur,Distribuidor,Corporativo,Plan Básico,163500,V029,No
+L02116,05/07/2023,Chihuahua,Norte,Distribuidor,Corporativo,Plan Plus,320500,V025,Sí
+L02451,2023-08-28,San Luis Potosí,Norte,Online,PyME,Plan Plus,83500,V008,Sí
+L01308,2023-02-27,Estado de México,Sur,Telemarketing,PyME,Plan Básico,54500,V203,Sí
+L01100,23/01/2023,Jalisco,Norte,Distribuidor,PyME,Plan Básico,23000,V024,1
+L02634,2023-09-29,Veracruz,Sur,Telemarketing,Gobierno,Plan Plus,377500,V204,0
+L02184,2023-07-18,Chiapas,Norte,Telemarketing,PyME,Plan Básico,54000,V204,0
+L01418,14/03/2023,San Luis Potosí,Norte,Telemarketing,PyME,Plan Básico,33000,V204,0
+L03071,2023-12-13,Michoacán,Sur,Telemarketing,Corporativo,Plan Básico,78500,V201,0
+L01404,13/03/2023,Tabasco,Sur,Telemarketing,Corporativo,Plan Plus,66500,V203,1
+L03112,2023-12-19,Durango,Sur,Distribuidor,Corporativo,Plan Premium,319500,V024,Sí
+L02767,25/10/2023,Guanajuato,Norte,Distribuidor,PyME,Plan Básico,33000,V023,Sí
+L01724,05/05/2023,Tabasco,Sur,Online,Gobierno,Plan Premium,591000,V017,Sí
+L03110,19/12/2023,Chiapas,Norte,Distribuidor,PyME,Plan Básico,26000,V038,Sí
+L01594,2023-04-13,Estado de México,Sur,Online,PyME,Plan Básico,33000,V016,Sí
+L02835,2023-11-06,Guanajuato,Norte,Online,Gobierno,Plan Premium,826500,V009,Sí
+L01206,09/02/2023,Puebla,Sur,Distribuidor,PyME,Plan Básico,25000,V031,No
+L02268,2023-08-01,Estado de México,Sur,Telemarketing,Corporativo,Plan Premium,233500,V202,Sí
+L01523,31/03/2023,Tabasco,Sur,Distribuidor,PyME,Plan Plus,32000,V032,0
+L02973,2023-11-28,Durango,Sur,Distribuidor,PyME,Plan Básico,36500,V023,Sí
+L01321,28/02/2023,Hidalgo,Sur,Distribuidor,Corporativo,Plan Básico,134000,V029,No
+L02209,2023-07-21,Chihuahua,Norte,Online,Gobierno,Plan Premium,1346500,V003,No
+L01537,03/04/2023,Tabasco,Sur,Telemarketing,PyME,Plan Premium,72000,V201,0
+L02236,27/07/2023,Chihuahua,Norte,Distribuidor,Gobierno,Plan Plus,288000,V021,Sí
+L02510,11/09/2023,Colima,Sur,Online,Corporativo,Plan Plus,199500,V014,Sí
+L01704,2023-05-02,Yucatán,Sur,Telemarketing,PyME,Plan Básico,47000,V204,1
+L01192,07/02/2023,Chiapas,Norte,Online,PyME,Plan Plus,28500,V020,1
+L01551,06/04/2023,Yucatán,Sur,Distribuidor,Corporativo,Plan Plus,153000,V034,0
+L02057,26/06/2023,Tamaulipas,Norte,Distribuidor,Corporativo,Plan Premium,443000,V024,No
+L01730,2023-05-08,Coahuila,Norte,Online,Corporativo,Plan Plus,141000,V002,Sí
+L02253,31/07/2023,Morelos,Sur,Distribuidor,Corporativo,Plan Premium,551000,V036,No
+L02777,25/10/2023,Zacatecas,Norte,Online,Corporativo,Plan Plus,200500,V007,Sí
+L01327,2023-03-01,Jalisco,Norte,Distribuidor,Corporativo,Plan Plus,113000,V023,Sí
+L01180,06/02/2023,Durango,Sur,Distribuidor,Corporativo,Plan Premium,367500,V028,0
+L01207,09/02/2023,Estado de México,Sur,Distribuidor,PyME,Plan Básico,15500,V034,1
+L02200,20/07/2023,Coahuila,Norte,Telemarketing,Gobierno,Plan Premium,272000,V201,No
+L01015,2023-01-06,Nuevo León,Norte,Online,PyME,Plan Básico,49500,V003,1
+L01273,2023-02-21,Chihuahua,Norte,Telemarketing,Gobierno,Plan Premium,410500,V202,No
+L01921,05/06/2023,Tamaulipas,Norte,Telemarketing,Corporativo,Plan Plus,253500,V204,No
+L01674,2023-04-26,Quintana Roo,Sur,Distribuidor,PyME,Plan Plus,27500,V030,Sí
+L02584,25/09/2023,Jalisco,Norte,Telemarketing,PyME,Plan Premium,225500,V203,0
+L01787,16/05/2023,Yucatán,Sur,Telemarketing,Corporativo,Plan Premium,805000,V204,0
+L01712,2023-05-03,Jalisco,Norte,Distribuidor,PyME,Plan Plus,81000,V023,0
+L01401,2023-03-13,Nayarit,Norte,Online,Corporativo,Plan Plus,295000,V002,1
+L01661,2023-04-25,Guerrero,Sur,Online,Corporativo,Plan Plus,237500,V013,Sí
+L01949,08/06/2023,Tabasco,Sur,Distribuidor,PyME,Plan Básico,40500,V038,1
+L01261,20/02/2023,Nayarit,Norte,Distribuidor,PyME,Plan Premium,75500,V028,1
+L02635,29/09/2023,Puebla,Sur,Distribuidor,Corporativo,Plan Premium,346000,V034,1
+L03134,21/12/2023,Veracruz,Sur,Telemarketing,PyME,Plan Básico,36500,V203,0
+L02653,2023-10-04,Jalisco,Norte,Distribuidor,PyME,Plan Básico,18000,V027,No
+L02575,21/09/2023,Tabasco,Sur,Online,PyME,Plan Plus,32000,V013,1
+L01508,2023-03-29,Chiapas,Norte,Online,Gobierno,Plan Premium,1091500,V018,1
+L02452,2023-08-28,Guanajuato,Norte,Online,PyME,Plan Premium,272500,V011,1
+L01912,2023-06-05,Chiapas,Norte,Online,Corporativo,Plan Básico,178500,V018,1
+L01588,2023-04-12,Puebla,Sur,Distribuidor,Corporativo,Plan Plus,237000,V030,1
+L01025,10/01/2023,Ciudad de México,Sur,Distribuidor,PyME,Plan Básico,38000,V033,No
+L02648,2023-10-03,Colima,Sur,Distribuidor,PyME,Plan Básico,33000,V036,1
+L01709,2023-05-02,Nuevo León,Norte,Telemarketing,Corporativo,Plan Plus,508500,V202,0
+L01760,10/05/2023,Durango,Sur,Distribuidor,PyME,Plan Plus,56000,V022,No
+L01540,2023-04-04,Durango,Sur,Telemarketing,Corporativo,Plan Premium,562000,V202,No
+L02109,03/07/2023,Baja California,Norte,Distribuidor,Gobierno,Plan Premium,827000,V022,1
+L01237,2023-02-15,Aguascalientes,Norte,Online,PyME,Plan Básico,22000,V004,1
+L03000,2023-12-04,Hidalgo,Sur,Online,PyME,Plan Plus,58500,V019,Sí
+L01079,2023-01-18,Quintana Roo,Sur,Online,PyME,Plan Básico,23000,V018,0
+L01035,2023-01-11,Zacatecas,Norte,Online,PyME,Plan Básico,57000,V007,Sí
+L02202,21/07/2023,Chiapas,Norte,Online,Gobierno,Plan Premium,335000,V014,1
+L01701,2023-05-01,Chihuahua,Norte,Distribuidor,Gobierno,Plan Básico,218000,V026,1
+L01010,04/01/2023,Coahuila,Norte,Telemarketing,PyME,Plan Plus,91000,V201,Sí
+L01886,30/05/2023,Puebla,Sur,Online,Gobierno,Plan Premium,704000,V015,0
+L02644,2023-10-02,Guerrero,Sur,Online,PyME,Plan Básico,26000,V013,0
+L02792,30/10/2023,Jalisco,Norte,Online,Corporativo,Plan Plus,161000,V012,No
+L02962,2023-11-27,Estado de México,Sur,Telemarketing,PyME,Plan Básico,44000,V203,Sí
+L01106,23/01/2023,Estado de México,Sur,Distribuidor,PyME,Plan Básico,30000,V038,0
+L01490,27/03/2023,Chiapas,Norte,Online,PyME,Plan Básico,20500,V015,Sí
+L01307,2023-02-27,Hidalgo,Sur,Telemarketing,PyME,Plan Plus,34000,V204,No
+L02989,01/12/2023,Puebla,Sur,Online,Corporativo,Plan Plus,142000,V018,0
+L02061,2023-06-27,Puebla,Sur,Distribuidor,PyME,Plan Básico,45500,V031,Sí
+L02832,06/11/2023,Tlaxcala,Sur,Distribuidor,PyME,Plan Básico,26500,V037,No
+L02472,2023-09-04,Jalisco,Norte,Online,Corporativo,Plan Premium,839500,V012,No
+L01204,09/02/2023,Puebla,Sur,Distribuidor,PyME,Plan Premium,60500,V029,1
+L01478,23/03/2023,Tlaxcala,Sur,Telemarketing,PyME,Plan Plus,70500,V201,No
+L01274,2023-02-21,Puebla,Sur,Telemarketing,Corporativo,Plan Plus,330000,V201,No
+L01831,2023-05-24,Durango,Sur,Telemarketing,PyME,Plan Plus,55500,V203,0
+L01770,2023-05-12,Jalisco,Norte,Online,PyME,Plan Plus,108500,V001,Sí
+L01340,2023-03-02,Chiapas,Norte,Telemarketing,PyME,Plan Básico,40000,V203,0
+L02225,26/07/2023,Quintana Roo,Sur,Distribuidor,Gobierno,Plan Básico,147500,V034,1
+L01875,2023-05-29,Chihuahua,Norte,Online,PyME,Plan Básico,50000,V008,No
+L01040,2023-01-12,Jalisco,Norte,Telemarketing,Corporativo,Plan Plus,552000,V204,1
+L01440,2023-03-16,Veracruz,Sur,Online,PyME,Plan Básico,32000,V018,No
+L02025,2023-06-21,Coahuila,Norte,Online,PyME,Plan Plus,68500,V005,Sí
+L02454,2023-08-29,Guanajuato,Norte,Telemarketing,Corporativo,Plan Plus,297500,V203,No
+L02561,2023-09-20,Guanajuato,Norte,Distribuidor,PyME,Plan Básico,59500,V022,No
+L01093,2023-01-20,Tamaulipas,Norte,Telemarketing,PyME,Plan Básico,38000,V204,0
+L01623,2023-04-18,Tamaulipas,Norte,Online,Corporativo,Plan Básico,105500,V008,0
+L02494,07/09/2023,Jalisco,Norte,Telemarketing,,Plan Premium,404000,V203,No
+L02673,05/10/2023,Jalisco,Norte,Online,PyME,Plan Plus,75500,V008,Sí
+L02318,2023-08-08,Coahuila,Norte,Online,Gobierno,Plan Premium,766000,V006,No
+L02158,2023-07-13,Puebla,Sur,Online,PyME,Plan Plus,29500,V014,1
+L02049,24/06/2023,Quintana Roo,Sur,Online,PyME,Plan Plus,46500,V013,1
+L01870,29/05/2023,Jalisco,Norte,Online,Corporativo,Plan Plus,188000,V008,Sí
+L01947,08/06/2023,Quintana Roo,Sur,Distribuidor,PyME,Plan Básico,25000,V038,No
+L01353,2023-03-06,Morelos,Sur,Online,Gobierno,Plan Básico,304000,V018,0
+L01703,01/05/2023,Zacatecas,Norte,Online,Gobierno,Plan Plus,295000,V007,1
+L03089,2023-12-15,Estado de México,Sur,Telemarketing,PyME,Plan Básico,18000,V202,No
+L01174,2023-02-03,Zacatecas,Norte,Distribuidor,Gobierno,Plan Plus,362000,V021,Sí
+L02984,2023-11-29,Guanajuato,Norte,Distribuidor,PyME,Plan Premium,80000,V028,No
+L02123,06/07/2023,Estado de México,Sur,Telemarketing,Corporativo,Plan Premium,580000,V203,Sí
+L02326,2023-08-08,Chihuahua,Norte,Online,Corporativo,Plan Básico,233500,V002,1
+L02046,23/06/2023,Jalisco,Norte,Telemarketing,Gobierno,Plan Plus,376000,V201,0
+L03010,04/12/2023,Nuevo León,Norte,Online,PyME,Plan Básico,34500,V001,0
+L02762,2023-10-24,Querétaro,Norte,Telemarketing,Corporativo,Plan Premium,333000,V203,0
+L01542,2023-04-04,Chihuahua,Norte,Online,Corporativo,Plan Básico,138000,V012,No
+L03058,2023-12-13,Tamaulipas,Norte,Distribuidor,PyME,Plan Básico,14000,V026,No
+L03135,2023-12-21,Chiapas,Norte,Online,PyME,Plan Premium,105500,V018,1
+L02881,14/11/2023,Guanajuato,Norte,Telemarketing,PyME,Plan Plus,45500,V202,0
+L03022,06/12/2023,Jalisco,Norte,Distribuidor,PyME,Plan Plus,44500,V024,No
+L02598,2023-09-26,Puebla,Sur,Online,PyME,Plan Plus,78500,V017,0
+L01944,2023-06-08,Guerrero,Sur,Online,PyME,Plan Plus,74500,V017,1
+L03033,2023-12-09,Chihuahua,Norte,Distribuidor,PyME,Plan Básico,33000,V026,1
+L02684,2023-10-10,Sonora,Norte,Distribuidor,PyME,Plan Básico,21500,V024,Sí
+L02278,01/08/2023,Tamaulipas,Norte,Online,PyME,Plan Básico,30500,V001,Sí
+L03040,2023-12-11,Tamaulipas,Norte,Online,PyME,Plan Plus,55500,V010,Sí
+L01094,20/01/2023,Morelos,Sur,Online,Gobierno,Plan Premium,506500,V016,Sí
+L02265,2023-08-01,Chiapas,Norte,Telemarketing,Gobierno,Plan Premium,757000,V204,Sí
+L01480,2023-03-24,Puebla,Sur,Distribuidor,Corporativo,Plan Premium,281500,V036,0
+L02886,2023-11-15,Quintana Roo,Sur,Telemarketing,Corporativo,Plan Plus,93500,V203,No
+L02276,2023-08-01,Aguascalientes,Norte,Online,PyME,Plan Básico,42000,V012,1
+L02195,2023-07-19,Puebla,Sur,Distribuidor,Corporativo,Plan Plus,84500,V036,Sí
+L02307,2023-08-05,Chiapas,Norte,Online,PyME,Plan Básico,45000,V019,1
+L03043,2023-12-11,Puebla,Sur,Distribuidor,Gobierno,Plan Plus,395000,V031,1
+L01854,26/05/2023,Guanajuato,Norte,Distribuidor,Gobierno,Plan Premium,508000,V022,1
+L02230,26/07/2023,Puebla,Sur,Online,Gobierno,Plan Premium,364500,V016,1
+L01157,2023-01-31,Chiapas,Norte,Online,Gobierno,Plan Premium,489500,V020,Sí
+L01419,15/03/2023,Morelos,Sur,Online,Corporativo,Plan Plus,478000,V017,No
+L01331,01/03/2023,Michoacán,Sur,Online,PyME,Plan Plus,60500,V014,No
+L01614,2023-04-17,Coahuila,Norte,Distribuidor,PyME,Plan Básico,27500,V026,1
+L01459,21/03/2023,Tamaulipas,Norte,Distribuidor,Corporativo,Plan Premium,255500,V024,1
+L03064,13/12/2023,Campeche,Sur,Online,Corporativo,Plan Plus,153000,V016,1
+L02986,2023-11-30,Puebla,Sur,Telemarketing,Corporativo,Plan Plus,195500,V204,1
+L01187,07/02/2023,Sonora,Norte,Telemarketing,PyME,Plan Básico,39000,V202,1
+L02610,2023-09-27,Sinaloa,Norte,Distribuidor,PyME,Plan Básico,31500,V024,1
+L02233,2023-07-27,Nuevo León,Norte,Telemarketing,PyME,Plan Básico,61500,V204,Sí
+L01995,2023-06-16,Coahuila,Norte,Online,PyME,Plan Básico,30500,V006,No
+L02112,2023-07-04,Tlaxcala,Sur,Telemarketing,PyME,Plan Básico,41500,V204,0
+L02967,28/11/2023,Puebla,Sur,Online,Corporativo,Plan Básico,162000,V016,Sí
+L02863,10/11/2023,Guanajuato,Norte,Distribuidor,Corporativo,Plan Básico,132000,V028,1
+L01362,2023-03-07,San Luis Potosí,Norte,Online,PyME,Plan Plus,74000,V002,1
+L01586,12/04/2023,Chihuahua,Norte,Distribuidor,PyME,Plan Básico,23000,V021,1
+L02282,03/08/2023,Estado de México,Sur,Telemarketing,PyME,Plan Básico,31000,V201,No
+L03121,2023-12-20,Michoacán,Sur,Distribuidor,Corporativo,Plan Plus,222000,V030,1
+L02576,21/09/2023,Durango,Sur,Distribuidor,PyME,Plan Básico,23000,V027,1
+L02053,26/06/2023,Estado de México,Sur,Distribuidor,Corporativo,Plan Plus,336000,V038,Sí
+L01218,2023-02-11,Baja California,Norte,Online,PyME,Plan Básico,33500,V001,1
+L02216,24/07/2023,Sonora,Norte,Telemarketing,PyME,Plan Básico,37000,V203,0
+L02090,29/06/2023,Guerrero,Sur,Telemarketing,PyME,Plan Plus,45000,V202,1
+L01426,15/03/2023,Morelos,Sur,Telemarketing,PyME,Plan Básico,46000,V204,0
+L01337,02/03/2023,Coahuila,Norte,Distribuidor,PyME,Plan Plus,67500,V024,0
+L01534,03/04/2023,Estado de México,Sur,Distribuidor,Corporativo,Plan Plus,195000,V033,No
+L02970,28/11/2023,Querétaro,Norte,Online,Corporativo,Plan Premium,444000,V002,No
+L02447,28/08/2023,Durango,Sur,Distribuidor,Corporativo,Plan Básico,69500,V026,0
+L02373,15/08/2023,Nuevo León,Norte,Distribuidor,PyME,Plan Básico,50500,V023,0
+L01657,24/04/2023,Colima,Sur,Online,Corporativo,Plan Básico,137000,V015,1
+L02006,2023-06-19,Campeche,Sur,Online,PyME,Plan Básico,22000,V019,No
+L02443,28/08/2023,Baja California,Norte,Online,Corporativo,Plan Plus,197000,V007,Sí
+L01014,2023-01-06,Morelos,Sur,Telemarketing,PyME,Plan Básico,23500,V202,1
+L02057,26/06/2023,Tamaulipas,Norte,Distribuidor,Corporativo,Plan Premium,443000,V024,No
+L02438,2023-08-26,Chiapas,Norte,Telemarketing,PyME,Plan Plus,44500,V204,No
+L01963,12/06/2023,Chiapas,Norte,Distribuidor,Corporativo,Plan Plus,292500,V032,No
+L02836,2023-11-06,Aguascalientes,Norte,Telemarketing,Corporativo,Plan Premium,735500,V203,No
+L02213,2023-07-24,Baja California Sur,Norte,Online,Gobierno,Plan Plus,281000,V006,No
+L01546,2023-04-05,Hidalgo,Sur,Distribuidor,Corporativo,Plan Plus,193500,V036,1
+L02126,2023-07-06,Baja California,Norte,Telemarketing,Corporativo,Plan Plus,267500,V204,0
+L03037,2023-12-11,Puebla,Sur,Distribuidor,PyME,Plan Plus,23000,V035,No
+L02681,09/10/2023,Puebla,Sur,Telemarketing,PyME,Plan Plus,41500,V204,No
+L02365,14/08/2023,Baja California Sur,Norte,Online,Gobierno,Plan Básico,139500,V012,1
+L03082,14/12/2023,Estado de México,Sur,Online,Corporativo,Plan Premium,485500,V017,No
+L02162,14/07/2023,Puebla,Sur,Online,PyME,Plan Básico,33000,V016,0
+L01110,23/01/2023,Campeche,Sur,Telemarketing,PyME,Plan Plus,69000,V204,1
+L02686,2023-10-10,Zacatecas,Norte,Telemarketing,PyME,Plan Premium,124500,V201,Sí
+L02018,19/06/2023,Quintana Roo,Sur,Telemarketing,PyME,Plan Básico,38000,V202,0
+L02645,02/10/2023,Tlaxcala,Sur,Online,PyME,Plan Básico,36000,V014,No
+L01029,11/01/2023,Zacatecas,Norte,Online,PyME,Plan Básico,25000,V008,1
+L01378,2023-03-08,Sinaloa,Norte,Online,Gobierno,Plan Plus,282000,V004,Sí
+L02482,05/09/2023,Chihuahua,Norte,Online,Corporativo,Plan Plus,172500,V008,1
+L02448,28/08/2023,Campeche,Sur,Distribuidor,PyME,Plan Básico,18500,V033,Sí
+L01937,2023-06-07,Jalisco,Norte,Online,PyME,Plan Básico,61500,V001,1
+L01111,2023-01-23,Coahuila,Norte,Distribuidor,Corporativo,Plan Premium,486000,V021,0
+L02814,2023-11-01,Coahuila,Norte,Distribuidor,Gobierno,Plan Premium,469000,V024,1
+L02125,06/07/2023,Guerrero,Sur,Telemarketing,Corporativo,Plan Básico,174500,V202,0
+L01707,2023-05-02,Tlaxcala,Sur,Distribuidor,PyME,Plan Básico,32500,V031,Sí
+L02999,03/12/2023,Nayarit,Norte,Distribuidor,PyME,Plan Plus,59000,V022,Sí
+L03015,2023-12-05,Estado de México,Sur,Online,Corporativo,Plan Plus,190000,V016,0
+L02070,2023-06-28,Zacatecas,Norte,Telemarketing,PyME,Plan Premium,249000,V202,No
+L01039,12/01/2023,Chihuahua,Norte,Online,Corporativo,Plan Plus,201500,V002,0
+L02168,14/07/2023,Puebla,Sur,Distribuidor,Corporativo,Plan Plus,292500,V035,1
+L01716,03/05/2023,Estado de México,Sur,Distribuidor,Corporativo,Plan Básico,91000,V030,Sí
+L01318,2023-02-28,Puebla,Sur,Online,PyME,Plan Premium,120500,V014,0
+L01505,29/03/2023,Coahuila,Norte,Distribuidor,PyME,Plan Básico,46000,V024,Sí
+L01829,23/05/2023,Estado de México,Sur,Telemarketing,PyME,Plan Básico,12000,V204,No
+L01510,29/03/2023,Chihuahua,Norte,Online,Corporativo,Plan Plus,227000,V011,Sí
+L01803,19/05/2023,Zacatecas,Norte,Online,PyME,Plan Plus,61000,V007,1
+L01445,18/03/2023,Coahuila,Norte,Online,PyME,Plan Básico,44000,V009,1
+L01152,30/01/2023,Chiapas,Norte,Distribuidor,PyME,Plan Básico,25000,V035,0
+L01160,2023-02-01,Guanajuato,Norte,Telemarketing,PyME,Plan Plus,73500,V203,0
+L01850,2023-05-26,Guanajuato,Norte,Online,Corporativo,Plan Premium,353500,V009,No
+L02850,08/11/2023,Ciudad de México,Sur,Telemarketing,PyME,Plan Plus,60000,V202,0
+L01758,10/05/2023,Tamaulipas,Norte,Telemarketing,Corporativo,Plan Premium,930500,V202,1
+L01839,25/05/2023,Yucatán,Sur,Online,Corporativo,Plan Plus,232000,V013,0
+L02302,04/08/2023,Sinaloa,Norte,Online,PyME,Plan Básico,22500,V009,1
+L01067,16/01/2023,Sonora,Norte,Online,PyME,Plan Premium,210000,V006,0
+L02959,2023-11-25,Tlaxcala,Sur,Online,Gobierno,Plan Plus,517500,V014,No
+L01549,2023-04-05,Jalisco,Norte,Telemarketing,Corporativo,Plan Plus,238500,V203,0
+L02669,05/10/2023,Morelos,Sur,Online,PyME,Plan Básico,24500,V016,0
+L02389,2023-08-16,Tamaulipas,Norte,Telemarketing,PyME,Plan Básico,16000,V204,No
+L01153,2023-01-30,Durango,Sur,Distribuidor,PyME,Plan Básico,23000,V024,1
+L02795,2023-10-31,Nuevo León,Norte,Online,PyME,Plan Básico,52000,V009,1
+L01304,2023-02-27,Sinaloa,Norte,Distribuidor,Corporativo,Plan Premium,189500,V021,No
+L03032,2023-12-08,Zacatecas,Norte,Online,Corporativo,Plan Básico,98500,V001,1
+L02039,22/06/2023,Tabasco,Sur,Distribuidor,Corporativo,Plan Premium,317500,V037,No
+L02305,04/08/2023,Estado de México,Sur,Online,Corporativo,Plan Básico,63000,V014,1
+L01444,2023-03-18,Colima,Sur,Telemarketing,Corporativo,Plan Plus,191000,V202,0
+L01295,23/02/2023,Michoacán,Sur,Telemarketing,Gobierno,Plan Plus,563000,V201,No
+L02757,2023-10-24,Durango,Sur,Distribuidor,Corporativo,Plan Plus,84000,V024,No
+L01953,2023-06-09,Sinaloa,Norte,Online,Corporativo,Plan Premium,561000,V010,1
+L02731,17/10/2023,Colima,Sur,Telemarketing,PyME,Plan Plus,86500,V201,0
+L02568,20/09/2023,Colima,Sur,Telemarketing,Corporativo,Plan Premium,429000,V203,0
+L01577,10/04/2023,Aguascalientes,Norte,Online,Gobierno,Plan Premium,590000,V001,0
+L02069,2023-06-28,Tamaulipas,Norte,Distribuidor,PyME,Plan Básico,19000,V026,Sí
+L02618,28/09/2023,Tlaxcala,Sur,Online,Corporativo,Plan Plus,160500,V015,Sí
+L01263,2023-02-20,Sinaloa,Norte,Distribuidor,Corporativo,Plan Plus,153500,V027,Sí
+L01006,2023-01-04,Morelos,Sur,Distribuidor,Corporativo,Plan Básico,85000,V035,1
+L01518,30/03/2023,Baja California,Norte,Distribuidor,Gobierno,Plan Premium,680500,V026,1
+L02784,2023-10-27,Oaxaca,Sur,Telemarketing,PyME,Plan Básico,32500,V201,0
+L02317,2023-08-07,Tamaulipas,Norte,Telemarketing,PyME,Plan Plus,32500,V203,No
+L01278,2023-02-22,Morelos,Sur,Online,Corporativo,Plan Básico,167000,V014,Sí
+L01212,10/02/2023,Tlaxcala,Sur,Distribuidor,PyME,Plan Premium,82500,V038,Sí
+L02511,2023-09-12,Chiapas,Norte,Telemarketing,PyME,Plan Básico,35000,V202,0
+L02289,2023-08-03,Guanajuato,Norte,Online,PyME,Plan Plus,28000,V006,0
+L02565,20/09/2023,Hidalgo,Sur,Distribuidor,Gobierno,Plan Premium,633000,V030,0
+L02633,2023-09-29,Chihuahua,Norte,Distribuidor,PyME,Plan Plus,45000,V027,0
+L01225,13/02/2023,Jalisco,Norte,Telemarketing,Corporativo,Plan Plus,349500,V201,0
+L02932,22/11/2023,Jalisco,Norte,Distribuidor,PyME,Plan Básico,31000,V027,No
+L02023,20/06/2023,Chihuahua,Norte,Online,PyME,Plan Básico,63500,V009,1
+L02730,2023-10-17,Colima,Sur,Telemarketing,PyME,Plan Premium,97500,V204,No
+L02960,2023-11-27,Hidalgo,Sur,Online,Corporativo,Plan Plus,769500,V018,1
+L01170,2023-02-02,Guanajuato,Norte,Distribuidor,PyME,Plan Básico,28000,V022,Sí
+L02474,2023-09-04,Campeche,Sur,Online,,Plan Plus,61000,V016,Sí
+L02470,04/09/2023,Guanajuato,Norte,Distribuidor,PyME,Plan Básico,31500,V027,Sí
+L02154,12/07/2023,Estado de México,Sur,Telemarketing,PyME,Plan Básico,29000,V202,0
+L01968,2023-06-13,Puebla,Sur,Online,PyME,Plan Plus,51000,V016,1
+L02559,2023-09-19,Jalisco,Norte,Online,PyME,Plan Básico,32000,V005,No
+L01626,2023-04-19,Michoacán,Sur,Online,PyME,Plan Básico,35000,V018,No
+L02295,2023-08-04,Puebla,Sur,Distribuidor,PyME,Plan Plus,29500,V033,1
+L02687,11/10/2023,Durango,Sur,Online,PyME,Plan Premium,289500,V010,No
+L02241,2023-07-28,Ciudad de México,Sur,Distribuidor,PyME,Plan Básico,34000,V035,No
+L02043,23/06/2023,Puebla,Sur,Distribuidor,PyME,Plan Básico,26500,V029,0
+L02048,23/06/2023,Puebla,Sur,Telemarketing,Corporativo,Plan Plus,168000,V201,1
+L02232,2023-07-26,Coahuila,Norte,Online,Gobierno,Plan Plus,552000,V005,1
+L01655,24/04/2023,Guanajuato,Norte,Online,Corporativo,Plan Plus,164000,V008,1
+L01186,07/02/2023,Michoacán,Sur,Telemarketing,PyME,Plan Plus,46500,V203,0
+L02924,2023-11-20,Chihuahua,Norte,Distribuidor,PyME,Plan Básico,19000,V024,0
+L02073,2023-06-28,Nuevo León,Norte,Distribuidor,PyME,Plan Básico,24500,V026,Sí
+L01671,2023-04-26,Hidalgo,Sur,Distribuidor,Corporativo,Plan Premium,463500,V038,Sí
+L02257,31/07/2023,Nayarit,Norte,Online,Corporativo,Plan Básico,256000,V005,No
+L01670,25/04/2023,Michoacán,Sur,Online,Corporativo,Plan Plus,304500,V017,1
+L01467,2023-03-21,Tabasco,Sur,Distribuidor,Gobierno,Plan Plus,306500,V038,0
+L02570,2023-09-20,San Luis Potosí,Norte,Distribuidor,Corporativo,Plan Plus,341500,V021,0
+L02417,2023-08-21,Campeche,Sur,Distribuidor,Corporativo,Plan Premium,741500,V030,Sí
+L01011,2023-01-05,Estado de México,Sur,Online,PyME,Plan Básico,33000,V019,No
+L01605,14/04/2023,Jalisco,Norte,Online,PyME,Plan Básico,28500,V002,1
+L01342,2023-03-03,Quintana Roo,Sur,Online,PyME,Plan Plus,52500,V013,0
+L01301,2023-02-24,Zacatecas,Norte,Online,Corporativo,Plan Premium,385000,V008,0
+L02592,26/09/2023,Sinaloa,Norte,Distribuidor,PyME,Plan Plus,68000,V025,Sí
+L01642,21/04/2023,Tabasco,Sur,Online,Corporativo,Plan Básico,222500,V018,1
+L03080,14/12/2023,Chihuahua,Norte,Online,Corporativo,Plan Plus,353000,V003,Sí
+L01203,08/02/2023,Quintana Roo,Sur,Telemarketing,PyME,Plan Básico,38000,V202,1
+L01403,13/03/2023,Jalisco,Norte,Online,Gobierno,Plan Plus,442500,V010,1
+L03127,2023-12-20,Aguascalientes,Norte,Online,PyME,Plan Básico,27500,V011,1
+L01241,15/02/2023,Hidalgo,Sur,Telemarketing,Gobierno,Plan Premium,1423000,V204,0
+L01262,2023-02-20,Puebla,Sur,Telemarketing,PyME,Plan Básico,46500,V203,0
+L02221,25/07/2023,Guerrero,Sur,Distribuidor,Corporativo,Plan Premium,328000,V033,No
+L02860,10/11/2023,Durango,Sur,Distribuidor,PyME,Plan Básico,50000,V023,Sí
+L02666,05/10/2023,Tamaulipas,Norte,Telemarketing,Corporativo,Plan Plus,111000,V203,1
+L02728,2023-10-17,Chihuahua,Norte,Online,PyME,Plan Plus,67000,V008,No
+L03042,11/12/2023,Quintana Roo,Sur,Online,PyME,Plan Plus,55500,V019,Sí
+L03109,19/12/2023,Zacatecas,Norte,Telemarketing,PyME,Plan Básico,22000,V204,Sí
+L03061,2023-12-13,Puebla,Sur,Distribuidor,PyME,Plan Básico,34000,V033,0
+L01708,2023-05-02,Sonora,Norte,Distribuidor,PyME,Plan Básico,8000,V023,1
+L01090,2023-01-20,Oaxaca,Sur,Online,PyME,Plan Plus,106000,V018,0
+L01013,2023-01-06,Durango,Sur,Online,Gobierno,Plan Plus,417500,V001,0
+L02913,2023-11-20,Jalisco,Norte,Telemarketing,Corporativo,Plan Básico,186500,V204,No
+L01027,10/01/2023,Quintana Roo,Sur,Online,Gobierno,Plan Premium,925000,V016,1
+L02457,29/08/2023,Tabasco,Sur,Telemarketing,Gobierno,Plan Premium,1125500,V203,No
+L02802,31/10/2023,Yucatán,Sur,Distribuidor,Corporativo,Plan Premium,506000,V034,1
+L02912,20/11/2023,Coahuila,Norte,Distribuidor,Corporativo,Plan Premium,504000,V023,Sí
+L01615,17/04/2023,Quintana Roo,Sur,Online,Gobierno,Plan Premium,424000,V019,0
+L01386,09/03/2023,Tamaulipas,Norte,Online,PyME,Plan Básico,39000,V002,Sí
+L03053,12/12/2023,Guerrero,Sur,Distribuidor,Corporativo,Plan Premium,418500,V038,Sí
+L01324,2023-02-28,Nuevo León,Norte,Online,Corporativo,Plan Básico,62500,V003,Sí
+L02104,03/07/2023,Campeche,Sur,Telemarketing,PyME,Plan Básico,22000,V202,No
+L01904,2023-06-02,Guanajuato,Norte,Telemarketing,PyME,Plan Básico,132500,V204,0
+L02026,21/06/2023,Guanajuato,Norte,Distribuidor,Corporativo,Plan Premium,1015000,V025,0
+L02378,2023-08-15,Colima,Sur,Online,PyME,Plan Básico,22000,V020,1
+L02569,2023-09-20,Morelos,Sur,Telemarketing,Gobierno,Plan Plus,252000,V201,0
+L01612,2023-04-15,Jalisco,Norte,Online,Corporativo,Plan Plus,175500,V009,0
+L02396,2023-08-17,Nuevo León,Norte,Telemarketing,Corporativo,Plan Premium,633500,V201,1
+L02752,23/10/2023,Zacatecas,Norte,Distribuidor,PyME,Plan Básico,23000,V022,Sí
+L01214,10/02/2023,Michoacán,Sur,Telemarketing,PyME,Plan Básico,38000,V201,1
+L02491,06/09/2023,Chiapas,Norte,Online,PyME,Plan Básico,30500,V019,0
+L01722,04/05/2023,Durango,Sur,Online,PyME,Plan Básico,33500,V011,Sí
+L02380,15/08/2023,Tabasco,Sur,Distribuidor,Gobierno,Plan Plus,186000,V032,1
+L02726,2023-10-16,Baja California,Norte,Distribuidor,Corporativo,Plan Premium,561500,V027,No
+L01281,2023-02-22,Puebla,Sur,Telemarketing,PyME,Plan Plus,39000,V202,0
+L02412,2023-08-21,Nayarit,Norte,Online,Gobierno,Plan Premium,838500,V008,Sí
+L01146,30/01/2023,Estado de México,Sur,Online,PyME,Plan Plus,117500,V013,Sí
+L01182,06/02/2023,Sinaloa,Norte,Telemarketing,Corporativo,Plan Básico,167000,V204,0
+L02834,06/11/2023,Tamaulipas,Norte,Distribuidor,Gobierno,Plan Premium,1102000,V026,1
+L03078,2023-12-14,Nuevo León,Norte,Online,PyME,Plan Básico,25000,V011,0
+L01055,2023-01-13,Nayarit,Norte,Telemarketing,PyME,Plan Básico,24500,V202,No
+L02342,09/08/2023,Morelos,Sur,Online,Corporativo,Plan Básico,70000,V017,1
+L02748,20/10/2023,Campeche,Sur,Distribuidor,PyME,Plan Básico,28500,V036,Sí
+L02100,2023-07-03,Baja California,Norte,Telemarketing,Corporativo,Plan Plus,194500,V202,1
+L01984,14/06/2023,Oaxaca,Sur,Telemarketing,Gobierno,Plan Premium,724500,V201,0
+L01306,2023-02-27,Guanajuato,Norte,Distribuidor,PyME,Plan Básico,24500,V023,Sí
+L02334,2023-08-09,Sinaloa,Norte,Distribuidor,PyME,Plan Básico,65000,V027,0
+L01125,24/01/2023,Sinaloa,Norte,Distribuidor,PyME,Plan Plus,98000,V022,No
+L01714,03/05/2023,Guanajuato,Norte,Telemarketing,PyME,Plan Básico,46000,V203,0
+L01216,2023-02-10,Tabasco,Sur,Online,PyME,Plan Plus,71000,V017,1
+L01175,2023-02-03,Colima,Sur,Telemarketing,Corporativo,Plan Básico,108000,V202,Sí
+L02549,2023-09-15,Quintana Roo,Sur,Online,Gobierno,Plan Premium,841000,V020,1
+L01370,08/03/2023,Zacatecas,Norte,Online,PyME,Plan Plus,99000,V002,0
+L01808,2023-05-22,Chiapas,Norte,Distribuidor,Corporativo,Plan Básico,113000,V030,0
+L01316,2023-02-28,San Luis Potosí,Norte,Telemarketing,Corporativo,Plan Premium,534000,V203,1
+L03107,18/12/2023,Hidalgo,Sur,Distribuidor,PyME,Plan Básico,42000,V038,No
+L02517,12/09/2023,Quintana Roo,Sur,Online,PyME,Plan Básico,24000,V020,1
+L02092,30/06/2023,Sinaloa,Norte,Distribuidor,PyME,Plan Básico,27500,V027,No
+L02723,2023-10-16,Jalisco,Norte,Online,PyME,Plan Básico,48500,V011,0
+L01293,23/02/2023,San Luis Potosí,Norte,Online,Corporativo,Plan Plus,150000,V010,No
+L02825,02/11/2023,Jalisco,Norte,Telemarketing,PyME,Plan Premium,89500,V202,1
+L01513,29/03/2023,Campeche,Sur,Distribuidor,PyME,Plan Premium,184000,V035,No
+L01625,19/04/2023,Guanajuato,Norte,Online,Corporativo,Plan Básico,157000,V011,No
+L01635,20/04/2023,Estado de México,Sur,Online,Gobierno,Plan Plus,347000,V014,1
+L02193,2023-07-19,Jalisco,Norte,Distribuidor,Corporativo,Plan Plus,65000,V022,1
+L01089,20/01/2023,Estado de México,Sur,Telemarketing,Gobierno,Plan Premium,1195000,V204,No
+L01987,14/06/2023,Guerrero,Sur,Distribuidor,PyME,Plan Plus,92500,V034,0
+L02186,18/07/2023,Yucatán,Sur,Online,Gobierno,Plan Básico,106000,V020,1
+L01108,23/01/2023,Tlaxcala,Sur,Online,PyME,Plan Plus,138500,V018,0
+L02211,2023-07-21,Tamaulipas,Norte,Telemarketing,Corporativo,Plan Premium,264000,V204,No
+L02919,2023-11-20,Guanajuato,Norte,Telemarketing,Corporativo,Plan Plus,365500,V204,0
+L01496,27/03/2023,Zacatecas,Norte,Distribuidor,PyME,Plan Básico,41500,V025,1
+L01617,2023-04-18,Oaxaca,Sur,Online,Corporativo,Plan Premium,372500,V019,1
+L01567,2023-04-07,Guanajuato,Norte,Telemarketing,Gobierno,Plan Premium,341500,V202,No
+L02621,28/09/2023,Querétaro,Norte,Distribuidor,PyME,Plan Plus,81500,V023,0
+L01232,15/02/2023,Nuevo León,Norte,Distribuidor,Corporativo,Plan Premium,425500,V028,Sí
+L02343,2023-08-10,Nuevo León,Norte,Telemarketing,PyME,Plan Plus,59500,V202,1
+L01795,17/05/2023,Estado de México,Sur,Distribuidor,PyME,Plan Plus,89000,V033,1
+L01498,2023-03-28,Tlaxcala,Sur,Online,Corporativo,Plan Plus,225000,V014,1
+L01767,2023-05-12,Jalisco,Norte,Online,Corporativo,Plan Premium,329000,V005,No
+L02433,2023-08-24,Nuevo León,Norte,Distribuidor,Corporativo,Plan Plus,221000,V028,1
+L02086,2023-06-29,Baja California Sur,Norte,Telemarketing,PyME,Plan Básico,21500,V203,No
+L01783,16/05/2023,Coahuila,Norte,Telemarketing,PyME,Plan Básico,48500,V203,1
+L02702,2023-10-12,Guanajuato,Norte,Telemarketing,PyME,Plan Plus,75000,V204,1
+L02119,2023-07-05,Quintana Roo,Sur,Online,Corporativo,Plan Premium,508500,V016,Sí
+L01449,2023-03-20,Colima,Sur,Telemarketing,PyME,Plan Básico,18000,V201,0
+L02111,2023-07-04,Zacatecas,Norte,Online,PyME,Plan Básico,40000,V009,1
+L02179,2023-07-17,Querétaro,Norte,Online,PyME,Plan Plus,64500,V009,1
+L02498,07/09/2023,Tabasco,Sur,Online,Corporativo,Plan Plus,214500,V017,No
+L02322,2023-08-08,Tabasco,Sur,Online,PyME,Plan Básico,20500,V019,1
+L02619,28/09/2023,Colima,Sur,Distribuidor,PyME,Plan Básico,49000,V035,Sí
+L02987,2023-11-30,Chiapas,Norte,Telemarketing,PyME,Plan Básico,28000,V202,No
+L01763,2023-05-11,Tlaxcala,Sur,Online,PyME,Plan Premium,97500,V015,1
+L01428,2023-03-15,Chiapas,Norte,Telemarketing,PyME,Plan Plus,124500,V204,0
+L01702,01/05/2023,Querétaro,Norte,Online,PyME,Plan Básico,52500,V003,0
+L02176,2023-07-17,Tlaxcala,Sur,Telemarketing,Corporativo,Plan Plus,430000,V201,0
+L02212,2023-07-24,Querétaro,Norte,Distribuidor,PyME,Plan Básico,23500,V026,Sí
+L01689,2023-04-28,Puebla,Sur,Online,PyME,Plan Básico,40000,V015,1
+L02471,04/09/2023,Tamaulipas,Norte,Telemarketing,PyME,Plan Básico,27500,V201,1
+L01841,25/05/2023,Quintana Roo,Sur,Distribuidor,PyME,Plan Plus,39000,V029,1
+L01143,2023-01-27,Tamaulipas,Norte,Telemarketing,Corporativo,Plan Básico,182000,V201,0
+L01620,18/04/2023,Sinaloa,Norte,Telemarketing,Corporativo,Plan Básico,94000,V204,0
+L01066,16/01/2023,Quintana Roo,Sur,Online,Corporativo,Plan Plus,255000,V018,1
+L01455,20/03/2023,Jalisco,Norte,Online,Gobierno,Plan Premium,800000,V011,No
+L01181,2023-02-06,Hidalgo,Sur,Online,PyME,Plan Plus,61000,V020,1
+L01407,2023-03-13,Puebla,Sur,Online,Gobierno,Plan Premium,726000,V017,Sí
+L02337,2023-08-09,Quintana Roo,Sur,Distribuidor,Gobierno,Plan Plus,153500,V036,Sí
+L01797,17/05/2023,Tlaxcala,Sur,Online,PyME,Plan Plus,90500,V017,0
+L02738,19/10/2023,Puebla,Sur,Telemarketing,Corporativo,Plan Plus,239000,V203,Sí
+L01931,2023-06-06,Guerrero,Sur,Online,Corporativo,Plan Premium,309000,V015,No
+L02759,2023-10-24,Guanajuato,Norte,Online,PyME,Plan Básico,34500,V005,No
+L01596,2023-04-13,Quintana Roo,Sur,Distribuidor,Corporativo,Plan Premium,333500,V029,Sí
+L02672,2023-10-05,Tlaxcala,Sur,Distribuidor,PyME,Plan Premium,163000,V032,No
+L02495,2023-09-07,Chiapas,Norte,Distribuidor,Corporativo,Plan Plus,167000,V030,Sí
+L01644,2023-04-21,Hidalgo,Sur,Online,Corporativo,Plan Plus,173500,V019,0
+L01954,2023-06-09,Querétaro,Norte,Distribuidor,PyME,Plan Básico,54000,V027,No
+L01943,07/06/2023,Baja California,Norte,Online,PyME,Plan Básico,38500,V004,Sí
+L02156,13/07/2023,Morelos,Sur,Online,PyME,Plan Básico,62500,V019,0
+L02406,2023-08-19,Puebla,Sur,Online,Corporativo,Plan Premium,205000,V014,1
+L02771,2023-10-25,Morelos,Sur,Online,Corporativo,Plan Plus,106000,V020,No
+L02051,26/06/2023,Jalisco,Norte,Telemarketing,Gobierno,Plan Premium,1046500,V202,No
+L03132,21/12/2023,Hidalgo,Sur,Online,PyME,Plan Plus,85000,V013,No
+L01816,2023-05-22,Zacatecas,Norte,Online,Corporativo,Plan Premium,286500,V009,Sí
+L03126,20/12/2023,Coahuila,Norte,Distribuidor,Gobierno,Plan Plus,416000,V024,1
+L01086,2023-01-20,Coahuila,Norte,Online,PyME,Plan Básico,31500,V001,Sí
+L01711,2023-05-02,Puebla,Sur,Online,Corporativo,Plan Plus,108000,V016,1
+L01002,2023-01-03,Yucatán,Sur,Telemarketing,Corporativo,Plan Premium,391500,V203,No
+L01230,2023-02-14,Tlaxcala,Sur,Online,PyME,Plan Plus,37500,V013,0
+L01068,2023-01-16,Guerrero,Sur,Online,PyME,Plan Básico,11000,V013,Sí
+L03044,11/12/2023,Hidalgo,Sur,Telemarketing,Corporativo,Plan Básico,47500,V204,No
+L02528,2023-09-13,Colima,Sur,Telemarketing,PyME,Plan Básico,18000,V204,0
+L02758,24/10/2023,Jalisco,Norte,Telemarketing,PyME,Plan Plus,59500,V202,0
+L01964,12/06/2023,Veracruz,Sur,Online,PyME,Plan Básico,31500,V017,1
+L02474,2023-09-04,Campeche,Sur,Online,,Plan Plus,61000,V016,Sí
+L02608,27/09/2023,Estado de México,Sur,Online,Corporativo,Plan Plus,204500,V013,Sí
+L02840,06/11/2023,Quintana Roo,Sur,Distribuidor,Gobierno,Plan Premium,568000,V038,No
+L01392,2023-03-10,Nuevo León,Norte,Online,PyME,Plan Plus,89500,V009,Sí
+L02888,2023-11-15,Guanajuato,Norte,Online,PyME,Plan Plus,79500,V005,1
+L02310,07/08/2023,Guerrero,Sur,Telemarketing,Corporativo,Plan Básico,152500,V204,1
+L02740,2023-10-19,Jalisco,Norte,Online,Gobierno,Plan Premium,577000,V012,0
+L02879,14/11/2023,Nayarit,Norte,Distribuidor,PyME,Plan Básico,19000,V027,No
+L03054,13/12/2023,Chiapas,Norte,Distribuidor,Corporativo,Plan Plus,238000,V031,1
+L01315,2023-02-28,Durango,Sur,Telemarketing,Gobierno,Plan Premium,822000,V204,0
+L01802,18/05/2023,Hidalgo,Sur,Distribuidor,Corporativo,Plan Premium,927500,V037,No
+L03060,13/12/2023,Chiapas,Norte,Telemarketing,PyME,Plan Básico,43500,V203,0
+L02458,29/08/2023,Campeche,Sur,Distribuidor,PyME,Plan Básico,14500,V035,0
+L01559,06/04/2023,Chiapas,Norte,Telemarketing,PyME,Plan Básico,57500,V202,1
+L02002,2023-06-18,Jalisco,Norte,Online,PyME,Plan Plus,77000,V012,0
+L02501,2023-09-07,Puebla,Sur,Telemarketing,PyME,Plan Básico,25000,V204,0
+L01832,24/05/2023,Baja California Sur,Norte,Telemarketing,PyME,Plan Básico,36000,V202,No
+L01656,24/04/2023,Tabasco,Sur,Online,PyME,Plan Básico,43500,V015,0
+L02405,2023-08-18,Nuevo León,Norte,Distribuidor,PyME,Plan Premium,123500,V027,No
+L01369,2023-03-07,Durango,Sur,Distribuidor,PyME,Plan Plus,37000,V027,1
+L01734,2023-05-08,Ciudad de México,Sur,Distribuidor,Corporativo,Plan Plus,203500,V032,0
+L01535,03/04/2023,Campeche,Sur,Online,Gobierno,Plan Premium,627500,V020,No
+L02430,2023-08-24,Zacatecas,Norte,Distribuidor,PyME,Plan Básico,14500,V022,Sí
+L02067,2023-06-27,Guanajuato,Norte,Online,Corporativo,Plan Premium,308000,V010,0
+L03024,2023-12-07,Guanajuato,Norte,Distribuidor,PyME,Plan Plus,53000,V028,Sí
+L01099,23/01/2023,Chiapas,Norte,Distribuidor,Corporativo,Plan Básico,82000,V030,Sí
+L01432,2023-03-16,Puebla,Sur,Telemarketing,Gobierno,Plan Premium,528000,V204,0
+L02578,2023-09-21,Oaxaca,Sur,Telemarketing,Corporativo,Plan Plus,137500,V204,0
+L01345,2023-03-06,Nuevo León,Norte,Distribuidor,Corporativo,Plan Plus,215000,V025,1
+L01611,15/04/2023,Tabasco,Sur,Telemarketing,PyME,Plan Básico,39500,V202,No
+L01604,2023-04-14,Hidalgo,Sur,Telemarketing,PyME,Plan Básico,69000,V201,0
+L01715,2023-05-03,Nuevo León,Norte,Distribuidor,PyME,Plan Básico,21000,V022,1
+L02096,2023-07-01,Chiapas,Norte,Distribuidor,PyME,Plan Plus,50500,V029,Sí
+L02852,2023-11-08,Guanajuato,Norte,Telemarketing,,Plan Premium,304500,V201,0
+L02823,02/11/2023,Puebla,Sur,Online,Corporativo,Plan Plus,181000,V014,1
+L02461,2023-08-30,Quintana Roo,Sur,Online,PyME,Plan Plus,72500,V017,0
+L02390,2023-08-16,Estado de México,Sur,Online,Gobierno,Plan Plus,1144500,V020,1
+L02589,2023-09-25,Nuevo León,Norte,Distribuidor,PyME,Plan Básico,17500,V023,No
+L02313,2023-08-07,Aguascalientes,Norte,Online,Corporativo,Plan Plus,202000,V003,Sí
+L02990,2023-12-01,Chihuahua,Norte,Distribuidor,Corporativo,Plan Plus,172000,V026,1
+L02294,04/08/2023,Jalisco,Norte,Telemarketing,Corporativo,Plan Plus,178000,V201,No
+L01756,2023-05-10,Puebla,Sur,Online,PyME,Plan Plus,89500,V013,1
+L02197,20/07/2023,Coahuila,Norte,Distribuidor,PyME,Plan Básico,27000,V021,0
+L02159,2023-07-14,Tabasco,Sur,Telemarketing,Corporativo,Plan Premium,345500,V203,No
+L01140,26/01/2023,Puebla,Sur,Distribuidor,Corporativo,Plan Plus,186000,V038,0
+L01020,2023-01-09,Chihuahua,Norte,Telemarketing,PyME,Plan Básico,36000,V204,0
+L02353,2023-08-10,Chiapas,Norte,Distribuidor,Corporativo,Plan Básico,83000,V030,1
+L02685,10/10/2023,Jalisco,Norte,Online,Corporativo,Plan Plus,298000,V002,Sí
+L01344,2023-03-03,Veracruz,Sur,Distribuidor,PyME,Plan Plus,108500,V030,1
+L01560,06/04/2023,Tamaulipas,Norte,Distribuidor,Corporativo,Plan Plus,220000,V022,0
+L01454,20/03/2023,Chihuahua,Norte,Distribuidor,Corporativo,Plan Plus,136000,V024,0
+L02269,2023-08-01,Tabasco,Sur,Telemarketing,PyME,Plan Premium,224000,V204,Sí
+L02789,28/10/2023,Sonora,Norte,Online,PyME,Plan Básico,27500,V001,0
+L02512,2023-09-12,Puebla,Sur,Distribuidor,Corporativo,Plan Básico,121500,V029,1
+L02041,2023-06-22,Chiapas,Norte,Online,PyME,Plan Básico,12500,V019,1
+L02900,2023-11-17,Puebla,Sur,Distribuidor,Gobierno,Plan Premium,1476000,V032,No
+L01414,14/03/2023,Durango,Sur,Distribuidor,PyME,Plan Plus,88500,V023,1
+L02670,05/10/2023,Morelos,Sur,Distribuidor,Corporativo,Plan Premium,270500,V029,1
+L02416,21/08/2023,Coahuila,Norte,Telemarketing,PyME,Plan Básico,51500,V201,No
+L02657,2023-10-04,Querétaro,Norte,Online,PyME,Plan Básico,22500,V011,1
+L02860,10/11/2023,Durango,Sur,Distribuidor,PyME,Plan Básico,50000,V023,Sí
+L02251,2023-07-31,Sonora,Norte,Online,Corporativo,Plan Básico,293000,V009,Sí
+L03100,18/12/2023,Puebla,Sur,Online,Corporativo,Plan Plus,160500,V016,0
+L01360,07/03/2023,Guanajuato,Norte,Online,Corporativo,Plan Premium,376500,V004,1
+L02240,28/07/2023,Jalisco,Norte,Telemarketing,Corporativo,Plan Plus,247500,V203,1
+L02263,01/08/2023,Estado de México,Sur,Online,PyME,Plan Básico,53000,V017,No
+L02715,2023-10-16,Tlaxcala,Sur,Online,PyME,Plan Plus,28000,V014,No
+L03114,19/12/2023,Puebla,Sur,Telemarketing,PyME,Plan Plus,52000,V204,1
+L02435,2023-08-25,Nuevo León,Norte,Telemarketing,Corporativo,Plan Plus,212000,V204,0
+L01247,2023-02-16,Guanajuato,Norte,Distribuidor,PyME,Plan Plus,120000,V025,1
+L01737,2023-05-09,Tamaulipas,Norte,Online,Gobierno,Plan Premium,510500,V009,0
+L02849,2023-11-08,Jalisco,Norte,Distribuidor,PyME,Plan Básico,17000,V023,Sí
+L01556,06/04/2023,Baja California Sur,Norte,Telemarketing,PyME,Plan Plus,49500,V203,1
+L01822,2023-05-23,Durango,Sur,Telemarketing,Corporativo,Plan Premium,491000,V202,0
+L01961,2023-06-12,Durango,Sur,Online,Gobierno,Plan Plus,505500,V001,0
+L01448,20/03/2023,Sonora,Norte,Online,Corporativo,Plan Premium,479000,V002,1
+L01056,2023-01-13,Tamaulipas,Norte,Distribuidor,PyME,Plan Básico,34500,V027,1
+L01243,15/02/2023,Jalisco,Norte,Online,PyME,Plan Plus,38500,V010,Sí
+L01231,14/02/2023,Zacatecas,Norte,Telemarketing,Corporativo,Plan Básico,173000,V204,No
+L02845,2023-11-07,Tlaxcala,Sur,Distribuidor,PyME,Plan Básico,36000,V031,Sí
+L01504,28/03/2023,Durango,Sur,Online,PyME,Plan Básico,26000,V008,No
+L01352,06/03/2023,Puebla,Sur,Telemarketing,PyME,Plan Básico,25500,V203,0
+L01240,2023-02-15,Zacatecas,Norte,Distribuidor,Corporativo,Plan Premium,231500,V024,No
+L02827,2023-11-02,Quintana Roo,Sur,Online,Corporativo,Plan Premium,303500,V019,Sí
+L01008,04/01/2023,Zacatecas,Norte,Telemarketing,PyME,Plan Básico,45000,V203,0
+L01812,22/05/2023,Estado de México,Sur,Telemarketing,Gobierno,Plan Plus,364500,V202,0
+L03002,2023-12-04,Tabasco,Sur,Distribuidor,PyME,Plan Plus,99500,V037,1
+L01325,2023-03-01,Estado de México,Sur,Online,PyME,Plan Básico,34500,V014,1
+L01127,25/01/2023,Puebla,Sur,Telemarketing,PyME,Plan Básico,25000,V204,0
+L01356,06/03/2023,Guanajuato,Norte,Distribuidor,PyME,Plan Premium,85500,V027,1
+L01630,19/04/2023,Guanajuato,Norte,Distribuidor,PyME,Plan Básico,21000,V023,1
+L02979,29/11/2023,Sinaloa,Norte,Distribuidor,PyME,Plan Básico,21500,V025,0
+L01481,2023-03-24,Tlaxcala,Sur,Online,Corporativo,Plan Plus,146500,V016,0
+L01450,20/03/2023,Ciudad de México,Sur,Distribuidor,Corporativo,Plan Plus,207000,V037,1
+L01681,28/04/2023,Nayarit,Norte,Distribuidor,PyME,Plan Básico,21500,V025,1
+L02780,26/10/2023,Jalisco,Norte,Distribuidor,PyME,Plan Plus,57500,V025,0
+L02508,2023-09-09,Michoacán,Sur,Online,PyME,Plan Básico,19500,V018,0
+L01429,16/03/2023,Hidalgo,Sur,Online,PyME,Plan Básico,44500,V014,1
+L02174,2023-07-17,Puebla,Sur,Distribuidor,Corporativo,Plan Premium,479500,V030,Sí
+L02877,14/11/2023,Estado de México,Sur,Telemarketing,PyME,Plan Básico,24000,V201,0
+L02245,2023-07-28,Campeche,Sur,Distribuidor,Corporativo,Plan Plus,158500,V029,1
+L02948,2023-11-23,Querétaro,Norte,Distribuidor,Corporativo,Plan Básico,59500,V025,1
+L02774,25/10/2023,Durango,Sur,Distribuidor,PyME,Plan Plus,43000,V024,0
+L02194,19/07/2023,Quintana Roo,Sur,Telemarketing,Gobierno,Plan Premium,747500,V202,No
+L03012,2023-12-05,Oaxaca,Sur,Online,Corporativo,Plan Premium,242000,V013,0
+L02247,2023-07-28,Durango,Sur,Distribuidor,PyME,Plan Plus,44000,V022,1
+L02189,2023-07-19,Morelos,Sur,Online,PyME,Plan Plus,60000,V017,No
+L02830,2023-11-03,Estado de México,Sur,Telemarketing,PyME,Plan Básico,46000,V204,0
+L01117,2023-01-24,Querétaro,Norte,Online,Corporativo,Plan Básico,96500,V012,No
+L02182,2023-07-18,Puebla,Sur,Online,Corporativo,Plan Básico,280000,V017,No
+L01111,2023-01-23,Coahuila,Norte,Distribuidor,Corporativo,Plan Premium,486000,V021,0
+L02808,2023-11-01,Chihuahua,Norte,Distribuidor,Corporativo,Plan Plus,290000,V024,1
+L02056,26/06/2023,Puebla,Sur,Online,PyME,Plan Plus,42000,V016,Sí
+L02649,03/10/2023,Baja California,Norte,Telemarketing,PyME,Plan Básico,47500,V204,Sí
+L02198,20/07/2023,Durango,Sur,Telemarketing,Gobierno,Plan Plus,188000,V204,0
+L03028,2023-12-08,Puebla,Sur,Telemarketing,PyME,Plan Básico,36500,V201,No
+L01660,25/04/2023,Zacatecas,Norte,Distribuidor,PyME,Plan Plus,40000,V026,Sí
+L01483,2023-03-24,Coahuila,Norte,Online,Corporativo,Plan Premium,444500,V002,0
+L02309,07/08/2023,Guanajuato,Norte,Distribuidor,PyME,Plan Básico,54500,V023,No
+L01606,2023-04-14,Jalisco,Norte,Telemarketing,PyME,Plan Básico,30000,V202,Sí
+L02502,08/09/2023,Tamaulipas,Norte,Online,PyME,Plan Básico,41500,V008,0
+L01772,14/05/2023,Durango,Sur,Telemarketing,Corporativo,Plan Plus,125000,V204,Sí
+L02281,2023-08-03,Jalisco,Norte,Telemarketing,PyME,Plan Básico,29500,V202,0
+L02243,2023-07-28,Jalisco,Norte,Online,PyME,Plan Básico,24000,V010,0
+L01085,19/01/2023,Jalisco,Norte,Distribuidor,Corporativo,Plan Plus,117000,V022,1
+L01446,2023-03-19,Tlaxcala,Sur,Online,Gobierno,Plan Premium,441500,V020,Sí
+L02857,2023-11-09,Guanajuato,Norte,Distribuidor,PyME,Plan Plus,36000,V026,1
+L01789,17/05/2023,Tlaxcala,Sur,Telemarketing,PyME,Plan Básico,27500,V204,0
+L02460,2023-08-30,Nuevo León,Norte,Online,Corporativo,Plan Plus,125500,V003,1
+L01582,11/04/2023,Chiapas,Norte,Online,PyME,Plan Premium,72000,V013,1
+L01719,2023-05-04,Puebla,Sur,Online,PyME,Plan Plus,71500,V015,1
+L01915,05/06/2023,Durango,Sur,Online,PyME,Plan Básico,30500,V007,1
+L02340,09/08/2023,Tabasco,Sur,Distribuidor,Corporativo,Plan Premium,256500,V035,1
+L02905,20/11/2023,Tlaxcala,Sur,Distribuidor,Corporativo,Plan Plus,429000,V031,1
+L02290,03/08/2023,Tamaulipas,Norte,Online,PyME,Plan Premium,60500,V005,1
+L02118,2023-07-05,Guerrero,Sur,Telemarketing,Corporativo,Plan Plus,191500,V202,0
+L02135,2023-07-07,Jalisco,Norte,Distribuidor,Corporativo,Plan Básico,172500,V026,1
+L02115,05/07/2023,Chiapas,Norte,Online,Gobierno,Plan Básico,98000,V013,No
+L01621,18/04/2023,Puebla,Sur,Online,PyME,Plan Básico,26500,V019,1
+L02484,2023-09-05,Tlaxcala,Sur,Online,PyME,Plan Básico,33000,V019,0
+L01517,30/03/2023,Zacatecas,Norte,Telemarketing,PyME,Plan Básico,37500,V202,No
+L01900,2023-06-01,Puebla,Sur,Telemarketing,PyME,Plan Básico,30500,V203,0
+L01928,06/06/2023,Morelos,Sur,Online,PyME,Plan Básico,36500,V014,0
+L02020,2023-06-20,Baja California Sur,Norte,Online,PyME,Plan Básico,53000,V001,1
+L02476,04/09/2023,Veracruz,Sur,Telemarketing,PyME,Plan Plus,123500,V201,0
+L01109,2023-01-23,Baja California Sur,Norte,Online,PyME,Plan Plus,20500,V007,Sí
+L01096,2023-01-20,Durango,Sur,Distribuidor,PyME,Plan Premium,90500,V024,0
+L02246,28/07/2023,Sonora,Norte,Online,PyME,Plan Básico,45000,V008,0
+L02794,2023-10-31,Tlaxcala,Sur,Distribuidor,PyME,Plan Básico,8000,V031,1
+L02401,2023-08-18,Guanajuato,Norte,Online,Gobierno,Plan Premium,690500,V011,Sí
+L02141,10/07/2023,Baja California Sur,Norte,Telemarketing,PyME,Plan Básico,28000,V202,1
+L02714,2023-10-13,Chiapas,Norte,Distribuidor,Corporativo,Plan Plus,212000,V035,0
+L01280,22/02/2023,Nayarit,Norte,Telemarketing,Corporativo,Plan Plus,161500,V204,Sí
+L01608,2023-04-15,Aguascalientes,Norte,Distribuidor,Gobierno,Plan Premium,1342000,V025,No
+L02699,12/10/2023,Tlaxcala,Sur,Telemarketing,Corporativo,Plan Plus,555500,V201,No
+L02450,2023-08-28,Nayarit,Norte,Telemarketing,PyME,Plan Plus,58000,V203,0
+L01805,2023-05-19,Durango,Sur,Online,PyME,Plan Plus,48000,V004,0
+L01794,2023-05-17,Durango,Sur,Distribuidor,Gobierno,Plan Plus,224500,V024,Sí
+L02231,26/07/2023,Chihuahua,Norte,Distribuidor,Corporativo,Plan Premium,272000,V026,No
+L01163,01/02/2023,Jalisco,Norte,Online,Corporativo,Plan Plus,187000,V004,0
+L03123,2023-12-20,Chihuahua,Norte,Online,Gobierno,Plan Premium,1086000,V006,Sí
+L02515,2023-09-12,Puebla,Sur,Online,Corporativo,Plan Plus,102500,V014,Sí
+L02371,14/08/2023,Sinaloa,Norte,Online,Gobierno,Plan Plus,662000,V002,1
+L01680,27/04/2023,Tabasco,Sur,Online,PyME,Plan Básico,31500,V018,1
+L02427,23/08/2023,Chihuahua,Norte,Online,Corporativo,Plan Plus,315000,V012,Sí
+L02312,2023-08-07,Guanajuato,Norte,Online,PyME,Plan Básico,30500,V007,1
+L01924,05/06/2023,Coahuila,Norte,Online,PyME,Plan Básico,27500,V006,Sí
+L02429,2023-08-24,Durango,Sur,Telemarketing,PyME,Plan Plus,36500,V201,No
+L02377,2023-08-15,Coahuila,Norte,Online,Corporativo,Plan Plus,158000,V004,0
+L02690,2023-10-11,Jalisco,Norte,Online,Gobierno,Plan Premium,566000,V012,Sí
+L01424,2023-03-15,Aguascalientes,Norte,Online,PyME,Plan Básico,23000,V002,No
+L01195,2023-02-08,Puebla,Sur,Online,PyME,Plan Básico,29500,V016,No
+L02982,2023-11-29,Guanajuato,Norte,Distribuidor,PyME,Plan Plus,34000,V028,Sí
+L01076,2023-01-17,Tlaxcala,Sur,Telemarketing,PyME,Plan Básico,42500,V202,No
+L02597,2023-09-26,Tamaulipas,Norte,Telemarketing,PyME,Plan Básico,55500,V202,No
+L01389,2023-03-10,Colima,Sur,Online,PyME,Plan Básico,22500,V019,0
+L02385,16/08/2023,Tabasco,Sur,Distribuidor,PyME,Plan Plus,89000,V034,0
+L02593,2023-09-26,Puebla,Sur,Online,Corporativo,Plan Plus,196000,V013,Sí
+L01443,17/03/2023,Hidalgo,Sur,Online,PyME,Plan Básico,16500,V016,0
+L02453,2023-08-29,Oaxaca,Sur,Distribuidor,Corporativo,Plan Plus,184000,V033,Sí
+L02488,2023-09-06,Zacatecas,Norte,Online,Gobierno,Plan Premium,1907500,V006,0
+L01031,2023-01-11,Puebla,Sur,Distribuidor,PyME,Plan Plus,35500,V031,No
+L02958,24/11/2023,Guanajuato,Norte,Distribuidor,PyME,Plan Básico,62000,V027,Sí
+L02238,27/07/2023,Querétaro,Norte,Online,Gobierno,Plan Premium,413500,V001,Sí
+L01159,2023-02-01,Tamaulipas,Norte,Online,Corporativo,Plan Premium,324500,V003,Sí
+L02021,2023-06-20,Chihuahua,Norte,Online,PyME,Plan Básico,29000,V005,0
+L01529,2023-03-31,Sonora,Norte,Online,PyME,Plan Básico,26000,V003,0
+L02804,2023-10-31,Nuevo León,Norte,Online,Gobierno,Plan Premium,615000,V001,0
+L01771,13/05/2023,Yucatán,Sur,Online,Corporativo,Plan Plus,165000,V020,Sí
+L02465,2023-09-01,Chiapas,Norte,Online,PyME,Plan Plus,44000,V015,1
+L01965,2023-06-12,Michoacán,Sur,Online,PyME,Plan Básico,40000,V014,0
+L01317,2023-02-28,Hidalgo,Sur,Telemarketing,PyME,Plan Plus,107500,V203,No
+L01806,2023-05-20,Guanajuato,Norte,Online,,Plan Básico,18500,V004,1
+L01452,20/03/2023,Puebla,Sur,Distribuidor,PyME,Plan Plus,106500,V037,No
+L02409,21/08/2023,Nayarit,Norte,Online,PyME,Plan Básico,27000,V004,Sí
+L01888,31/05/2023,Quintana Roo,Sur,Online,Corporativo,Plan Premium,375500,V018,No
+L01236,2023-02-15,Zacatecas,Norte,Distribuidor,PyME,Plan Premium,88000,V021,0
+L01103,2023-01-23,Jalisco,Norte,Telemarketing,Corporativo,Plan Plus,184000,V202,0
+L01269,2023-02-21,Jalisco,Norte,Telemarketing,PyME,Plan Básico,32500,V203,0
+L02650,2023-10-03,Chiapas,Norte,Telemarketing,PyME,Plan Plus,33000,V203,Sí
+L01821,2023-05-23,Coahuila,Norte,Online,PyME,Plan Básico,25000,V012,Sí
+L03128,21/12/2023,Colima,Sur,Telemarketing,Gobierno,Plan Premium,777500,V203,1
+L01564,2023-04-06,Guerrero,Sur,Telemarketing,PyME,Plan Básico,18500,V202,0
+L02054,26/06/2023,Tlaxcala,Sur,Telemarketing,PyME,Plan Plus,54500,V202,0
+L01557,2023-04-06,Michoacán,Sur,Distribuidor,PyME,Plan Plus,44000,V033,0
+L03017,2023-12-05,Chiapas,Norte,Distribuidor,PyME,Plan Básico,45500,V030,No
+L01460,21/03/2023,Tlaxcala,Sur,Online,PyME,Plan Básico,41000,V014,1
+L02743,20/10/2023,Quintana Roo,Sur,Distribuidor,Corporativo,Plan Plus,84500,V034,1
+L01305,2023-02-27,Quintana Roo,Sur,Telemarketing,Gobierno,Plan Premium,420500,V201,1
+L01083,19/01/2023,Puebla,Sur,Telemarketing,PyME,Plan Plus,89000,V201,No
+L02164,14/07/2023,Hidalgo,Sur,Telemarketing,Corporativo,Plan Plus,194000,V202,1
+L01128,2023-01-25,Durango,Sur,Online,PyME,Plan Básico,22500,V005,Sí
+L01970,2023-06-13,Puebla,Sur,Online,PyME,Plan Plus,68500,V019,No
+L02486,05/09/2023,Chihuahua,Norte,Online,Corporativo,Plan Premium,690500,V012,0
+L03073,2023-12-13,Puebla,Sur,Telemarketing,Gobierno,Plan Plus,652500,V203,0
+L01971,13/06/2023,Guanajuato,Norte,Telemarketing,Corporativo,Plan Plus,97500,V202,No
+L01790,17/05/2023,Tamaulipas,Norte,Telemarketing,PyME,Plan Plus,36000,V203,0
+L02364,14/08/2023,Puebla,Sur,Distribuidor,PyME,Plan Básico,55000,V035,Sí
+L01456,2023-03-21,Jalisco,Norte,Online,Corporativo,Plan Premium,537500,V004,1
+L01134,26/01/2023,Guanajuato,Norte,Distribuidor,PyME,Plan Básico,33500,V022,Sí
+L01645,21/04/2023,Guanajuato,Norte,Distribuidor,Gobierno,Plan Plus,380500,V026,0
+L02372,15/08/2023,Quintana Roo,Sur,Online,Gobierno,Plan Plus,351500,V018,0
+L01077,18/01/2023,Jalisco,Norte,Telemarketing,PyME,Plan Básico,27000,V201,No
+L03076,2023-12-14,Puebla,Sur,Distribuidor,PyME,Plan Básico,29500,V037,No
+L01777,15/05/2023,Guerrero,Sur,Online,PyME,Plan Básico,24000,V019,0
+L02058,2023-06-27,Durango,Sur,Distribuidor,Corporativo,Plan Premium,782500,V028,No
+L02533,2023-09-13,Michoacán,Sur,Distribuidor,PyME,Plan Plus,50000,V037,0
+L02534,13/09/2023,Durango,Sur,Online,Gobierno,Plan Plus,143000,V006,1
+L01919,2023-06-05,Jalisco,Norte,Online,PyME,Plan Básico,41000,V005,1
+L02173,14/07/2023,Coahuila,Norte,Online,PyME,Plan Básico,44000,V005,Sí
+L01286,2023-02-22,Puebla,Sur,Online,PyME,Plan Plus,58000,V019,1
+L01165,02/02/2023,Chiapas,Norte,Distribuidor,PyME,Plan Básico,37000,V035,1
+L01544,2023-04-04,Baja California,Norte,Telemarketing,PyME,Plan Básico,27500,V202,0
+L02729,17/10/2023,Morelos,Sur,Online,Corporativo,Plan Plus,173000,V019,1
+L01866,29/05/2023,Baja California Sur,Norte,Telemarketing,PyME,Plan Plus,74500,V201,No
+L02201,21/07/2023,Tamaulipas,Norte,Online,PyME,Plan Básico,19000,V009,1
+L01425,2023-03-15,Tamaulipas,Norte,Telemarketing,PyME,Plan Plus,16000,V204,0
+L01366,07/03/2023,Chiapas,Norte,Distribuidor,PyME,Plan Básico,28500,V033,1
+L01848,2023-05-25,Jalisco,Norte,Online,PyME,Plan Básico,32000,V007,0
+L01107,23/01/2023,San Luis Potosí,Norte,Online,Gobierno,Plan Premium,1003500,V010,No
+L02964,2023-11-27,Chihuahua,Norte,Distribuidor,PyME,Plan Básico,58000,V028,1
+L01633,19/04/2023,Tabasco,Sur,Distribuidor,Corporativo,Plan Básico,141000,V032,1
+L03026,08/12/2023,Baja California Sur,Norte,Telemarketing,PyME,Plan Básico,17500,V201,No
+L02683,2023-10-10,Coahuila,Norte,Telemarketing,Gobierno,Plan Plus,347500,V203,No
+L02963,27/11/2023,Tamaulipas,Norte,Telemarketing,Corporativo,Plan Premium,575500,V202,1
+L02273,01/08/2023,Zacatecas,Norte,Online,Corporativo,Plan Plus,295500,V009,0
+L01351,06/03/2023,Nuevo León,Norte,Distribuidor,Corporativo,Plan Plus,154000,V022,Sí
+L01354,06/03/2023,Morelos,Sur,Online,Corporativo,Plan Plus,200000,V013,0
+L01350,06/03/2023,Chihuahua,Norte,Online,PyME,Plan Básico,71500,V003,0
+L01259,17/02/2023,Chiapas,Norte,Telemarketing,Corporativo,Plan Plus,210500,V203,0
+L01857,26/05/2023,Coahuila,Norte,Distribuidor,Corporativo,Plan Plus,356000,V023,1
+L01291,23/02/2023,Tabasco,Sur,Online,PyME,Plan Básico,20000,V019,Sí
+L02988,2023-11-30,Sinaloa,Norte,Online,PyME,Plan Básico,20000,V009,Sí
+L01349,2023-03-06,Zacatecas,Norte,Distribuidor,Gobierno,Plan Premium,878000,V022,1
+L02158,2023-07-13,Puebla,Sur,Online,PyME,Plan Plus,29500,V014,1
+L01887,2023-05-30,Yucatán,Sur,Online,PyME,Plan Plus,63500,V015,0
+L01191,2023-02-07,Querétaro,Norte,Online,PyME,Plan Básico,13000,V007,0
+L01312,27/02/2023,Quintana Roo,Sur,Online,Corporativo,Plan Básico,138500,V015,0
+L01798,2023-05-17,Morelos,Sur,Telemarketing,Corporativo,Plan Plus,200500,V202,No
+L01602,14/04/2023,Nayarit,Norte,Distribuidor,PyME,Plan Básico,34000,V028,No
+L03047,2023-12-12,Querétaro,Norte,Online,PyME,Plan Básico,24500,V012,1
+L02117,2023-07-05,Ciudad de México,Sur,Distribuidor,PyME,Plan Básico,48000,V035,1
+L01266,21/02/2023,Puebla,Sur,Online,Gobierno,Plan Premium,739000,V019,1
+L02091,29/06/2023,Guerrero,Sur,Online,Corporativo,Plan Plus,243500,V015,0
+L01332,2023-03-01,Jalisco,Norte,Online,PyME,Plan Premium,166500,V009,0
+L01769,2023-05-12,Chiapas,Norte,Online,PyME,Plan Plus,45000,V013,No
+L01213,10/02/2023,Querétaro,Norte,Distribuidor,Gobierno,Plan Premium,893500,V025,0
+L02024,21/06/2023,Michoacán,Sur,Distribuidor,PyME,Plan Plus,99500,V035,1
+L01618,18/04/2023,Michoacán,Sur,Telemarketing,PyME,Plan Plus,52500,V203,Sí
+L01578,10/04/2023,Jalisco,Norte,Online,PyME,Plan Plus,69000,V004,No
+L01219,2023-02-13,Puebla,Sur,Distribuidor,PyME,Plan Básico,61500,V030,No
+L01673,2023-04-26,Morelos,Sur,Telemarketing,PyME,Plan Básico,32500,V202,No
+L01431,2023-03-16,Nayarit,Norte,Distribuidor,PyME,Plan Básico,59000,V023,0
+L02677,2023-10-06,Chiapas,Norte,Distribuidor,PyME,Plan Plus,71000,V034,0
+L01775,15/05/2023,Michoacán,Sur,Distribuidor,Corporativo,Plan Plus,348500,V035,1
+L01982,2023-06-14,Nuevo León,Norte,Online,PyME,Plan Plus,32000,V007,0
+L02573,2023-09-21,San Luis Potosí,Norte,Distribuidor,PyME,Plan Plus,57500,V022,1
+L02045,23/06/2023,Coahuila,Norte,Online,Corporativo,Plan Plus,154000,V001,1
+L01601,14/04/2023,Coahuila,Norte,Online,PyME,Plan Premium,86000,V003,0
+L01999,2023-06-17,Morelos,Sur,Online,Gobierno,Plan Premium,1052000,V018,No
+L02359,2023-08-11,Aguascalientes,Norte,Telemarketing,PyME,Plan Básico,39500,V201,Sí
+L02904,19/11/2023,Guerrero,Sur,Distribuidor,Corporativo,Plan Plus,248000,V031,No
+L01545,05/04/2023,Chihuahua,Norte,Distribuidor,Corporativo,Plan Plus,284000,V025,1
+L02363,14/08/2023,Querétaro,Norte,Telemarketing,Gobierno,Plan Premium,741000,V204,No
+L02426,2023-08-23,Zacatecas,Norte,Distribuidor,Corporativo,Plan Básico,137000,V026,1
+L01725,05/05/2023,Jalisco,Norte,Distribuidor,PyME,Plan Plus,80500,V027,0
+L02394,2023-08-17,Yucatán,Sur,Telemarketing,PyME,Plan Plus,38500,V203,0
+L01958,10/06/2023,Puebla,Sur,Telemarketing,Gobierno,Plan Plus,353500,V201,0
+L02583,2023-09-22,Sonora,Norte,Distribuidor,PyME,Plan Básico,23500,V028,1
+L02078,2023-06-28,Tamaulipas,Norte,Distribuidor,Corporativo,Plan Plus,208500,V028,0
+L02413,2023-08-21,Quintana Roo,Sur,Distribuidor,PyME,Plan Básico,19000,V029,1
+L02127,2023-07-07,Colima,Sur,Distribuidor,Gobierno,Plan Plus,284000,V036,No
+L02760,2023-10-24,Durango,Sur,Telemarketing,Corporativo,Plan Plus,97000,V202,1
+L02350,10/08/2023,Jalisco,Norte,Online,PyME,Plan Básico,27500,V006,1
+L03122,2023-12-20,Guerrero,Sur,Distribuidor,,Plan Básico,109500,V029,1
+L01723,2023-05-05,Puebla,Sur,Telemarketing,PyME,Plan Básico,34500,V201,No
+L03108,18/12/2023,Baja California,Norte,Distribuidor,Corporativo,Plan Premium,170000,V028,1
+L01399,2023-03-10,Chiapas,Norte,Distribuidor,PyME,Plan Premium,123000,V035,1
+L02555,18/09/2023,Durango,Sur,Telemarketing,Corporativo,Plan Plus,151500,V201,1
+L01753,2023-05-10,Puebla,Sur,Online,Gobierno,Plan Premium,985500,V020,0
+L01292,23/02/2023,Querétaro,Norte,Telemarketing,PyME,Plan Básico,38000,V201,No
+L01528,2023-03-31,Tabasco,Sur,Telemarketing,PyME,Plan Básico,30500,V203,No
+L02260,01/08/2023,Sonora,Norte,Online,Corporativo,Plan Básico,114000,V007,1
+L01584,11/04/2023,Chihuahua,Norte,Distribuidor,PyME,Plan Plus,40000,V025,Sí
+L01469,21/03/2023,Campeche,Sur,Telemarketing,Corporativo,Plan Básico,67000,V204,1
+L02889,15/11/2023,Jalisco,Norte,Online,PyME,Plan Plus,26500,V006,No
+L02927,2023-11-21,Aguascalientes,Norte,Online,PyME,Plan Básico,22500,V003,1
+L01634,2023-04-19,Tabasco,Sur,Distribuidor,PyME,Plan Plus,120000,V034,1
+L01065,2023-01-16,Jalisco,Norte,Online,PyME,Plan Básico,39500,V005,0
+L01244,2023-02-16,Campeche,Sur,Distribuidor,Corporativo,Plan Premium,452000,V036,1
+L01197,2023-02-08,Hidalgo,Sur,Telemarketing,Corporativo,Plan Plus,215500,V204,Sí
+L01558,2023-04-06,Zacatecas,Norte,Distribuidor,PyME,Plan Básico,31000,V023,Sí
+L01641,21/04/2023,Chiapas,Norte,Online,Gobierno,Plan Plus,388500,V017,1
+L01409,2023-03-14,Tamaulipas,Norte,Online,PyME,Plan Básico,27000,V002,No
+L01024,2023-01-10,Estado de México,Sur,Online,PyME,Plan Básico,43500,V016,0
+L02870,2023-11-13,Nayarit,Norte,Online,PyME,Plan Básico,38000,V011,Sí
+L02151,11/07/2023,Puebla,Sur,Distribuidor,PyME,Plan Plus,99000,V030,No
+L02972,28/11/2023,Durango,Sur,Online,PyME,Plan Básico,45000,V004,0
+L01220,13/02/2023,Jalisco,Norte,Online,PyME,Plan Básico,34500,V010,1
+L01161,01/02/2023,Michoacán,Sur,Distribuidor,Corporativo,Plan Plus,95000,V030,Sí
+L01996,16/06/2023,Tlaxcala,Sur,Online,Corporativo,Plan Básico,221000,V013,1
+L01520,2023-03-30,Aguascalientes,Norte,Distribuidor,Corporativo,Plan Plus,356500,V024,No
+L03016,05/12/2023,Veracruz,Sur,Online,PyME,Plan Básico,27000,V018,Sí
+L01962,2023-06-12,Tlaxcala,Sur,Telemarketing,PyME,Plan Básico,13500,V203,Sí
+L02010,19/06/2023,Puebla,Sur,Distribuidor,Corporativo,Plan Premium,367000,V031,Sí
+L02893,15/11/2023,Tlaxcala,Sur,Telemarketing,Gobierno,Plan Plus,405000,V204,Sí
+L02694,11/10/2023,Chihuahua,Norte,Online,Gobierno,Plan Plus,244000,V003,No
+L01285,2023-02-22,Chiapas,Norte,Telemarketing,PyME,Plan Básico,28000,V201,No
+L01864,2023-05-27,Guanajuato,Norte,Telemarketing,Corporativo,Plan Básico,102500,V203,No
+L02931,21/11/2023,Nayarit,Norte,Online,Gobierno,Plan Plus,311000,V006,1
+L02469,01/09/2023,Zacatecas,Norte,Telemarketing,Gobierno,Plan Plus,201000,V204,No
+L01871,29/05/2023,Oaxaca,Sur,Telemarketing,Corporativo,Plan Plus,342000,V204,No
+L01782,16/05/2023,Quintana Roo,Sur,Online,PyME,Plan Plus,71500,V015,No
+L02145,2023-07-10,Colima,Sur,Telemarketing,Corporativo,Plan Básico,82000,V202,No
+L01019,2023-01-07,Durango,Sur,Distribuidor,PyME,Plan Básico,31000,V022,1
+L02089,29/06/2023,Hidalgo,Sur,Telemarketing,PyME,Plan Básico,51500,V203,No
+L02563,2023-09-20,Guerrero,Sur,Distribuidor,PyME,Plan Básico,19500,V038,0
+L02676,2023-10-05,Ciudad de México,Sur,Distribuidor,Corporativo,Plan Plus,257500,V029,Sí
+L01057,2023-01-13,San Luis Potosí,Norte,Telemarketing,Corporativo,Plan Básico,148500,V203,0
+L02540,15/09/2023,Sinaloa,Norte,Telemarketing,PyME,Plan Plus,56000,V204,0
+L02485,05/09/2023,Tamaulipas,Norte,Distribuidor,PyME,Plan Básico,34000,V024,No
+L01082,2023-01-19,Tabasco,Sur,Distribuidor,PyME,Plan Básico,28500,V030,Sí
+L02292,2023-08-03,Ciudad de México,Sur,Online,PyME,Plan Básico,56500,V020,1
+L01420,15/03/2023,Tlaxcala,Sur,Online,PyME,Plan Premium,150500,V013,No
+L02381,15/08/2023,Coahuila,Norte,Online,PyME,Plan Básico,33000,V007,Sí
+L02668,2023-10-05,Hidalgo,Sur,Distribuidor,PyME,Plan Básico,38000,V029,1
+L01381,08/03/2023,Zacatecas,Norte,Distribuidor,PyME,Plan Plus,83000,V023,0
+L02029,21/06/2023,Estado de México,Sur,Online,PyME,Plan Plus,67500,V019,No
+L02616,2023-09-27,Durango,Sur,Online,Corporativo,Plan Básico,326000,V012,No
+L01500,28/03/2023,Durango,Sur,Distribuidor,PyME,Plan Básico,51000,V028,0
+L02059,27/06/2023,Querétaro,Norte,Online,Corporativo,Plan Plus,316000,V007,1
+L01196,08/02/2023,Jalisco,Norte,Online,Corporativo,Plan Premium,312000,V001,0
+L01956,2023-06-09,Estado de México,Sur,Telemarketing,PyME,Plan Básico,39500,V201,No
+L02466,2023-09-01,Morelos,Sur,Telemarketing,Corporativo,Plan Premium,780000,V201,0
+L02066,2023-06-27,Tamaulipas,Norte,Distribuidor,Gobierno,Plan Premium,1105500,V022,No
+L01532,03/04/2023,Baja California Sur,Norte,Online,Corporativo,Plan Plus,233000,V011,Sí
+L01144,27/01/2023,Quintana Roo,Sur,Distribuidor,PyME,Plan Básico,29500,V030,1
+L01005,2023-01-03,Zacatecas,Norte,Distribuidor,Corporativo,Plan Plus,304000,V026,1
+L02052,2023-06-26,Zacatecas,Norte,Distribuidor,Gobierno,Plan Básico,109500,V021,1
+L01516,2023-03-30,Chiapas,Norte,Online,PyME,Plan Básico,43500,V016,1
+L01251,2023-02-17,Puebla,Sur,Distribuidor,Corporativo,Plan Premium,598500,V036,0
+L02574,2023-09-21,Yucatán,Sur,Distribuidor,Corporativo,Plan Plus,361500,V034,0
+L03004,2023-12-04,Aguascalientes,Norte,Distribuidor,PyME,Plan Básico,47500,V022,0
+L01036,11/01/2023,Guerrero,Sur,Distribuidor,PyME,Plan Básico,26000,V032,0
+L01078,18/01/2023,Quintana Roo,Sur,Distribuidor,Gobierno,Plan Plus,462000,V030,Sí
+L01289,22/02/2023,Yucatán,Sur,Distribuidor,Corporativo,Plan Plus,239500,V032,1
+L02505,2023-09-08,Coahuila,Norte,Distribuidor,PyME,Plan Plus,47000,V025,No
+L01400,13/03/2023,Tlaxcala,Sur,Distribuidor,PyME,Plan Básico,17000,V030,No
+L01849,2023-05-25,Puebla,Sur,Online,Corporativo,Plan Plus,280500,V016,Sí
+L02557,18/09/2023,Sonora,Norte,Online,Corporativo,Plan Plus,374500,V006,Sí
+L01698,2023-05-01,Chiapas,Norte,Online,PyME,Plan Básico,48000,V013,No
+L02157,2023-07-13,Oaxaca,Sur,Telemarketing,PyME,Plan Básico,58500,V201,No
+L01824,2023-05-23,Guanajuato,Norte,Distribuidor,PyME,Plan Plus,89500,V022,1
+L02682,2023-10-09,Jalisco,Norte,Online,PyME,Plan Básico,60000,V011,Sí
+L02741,19/10/2023,Puebla,Sur,Telemarketing,PyME,Plan Básico,23000,V203,0
+L01973,13/06/2023,Puebla,Sur,Distribuidor,Corporativo,Plan Plus,376000,V030,Sí
+L02513,2023-09-12,Baja California,Norte,Online,Corporativo,Plan Plus,322500,V002,No
+L01375,08/03/2023,Baja California,Norte,Telemarketing,PyME,Plan Básico,36000,V202,No
+L02636,2023-09-29,Jalisco,Norte,Distribuidor,PyME,Plan Plus,63000,V026,No
+L01951,2023-06-09,Coahuila,Norte,Distribuidor,PyME,Plan Plus,66500,V023,1
+L02629,28/09/2023,Tabasco,Sur,Distribuidor,Corporativo,Plan Premium,707000,V032,0
+L01129,25/01/2023,Morelos,Sur,Distribuidor,PyME,Plan Plus,93500,V033,No
+L01891,2023-05-31,Coahuila,Norte,Distribuidor,PyME,Plan Básico,52000,V026,1
+L01303,2023-02-27,Tamaulipas,Norte,Distribuidor,Corporativo,Plan Plus,462000,V025,1
+L01059,13/01/2023,Yucatán,Sur,Telemarketing,PyME,Plan Básico,34000,V203,No
+L02946,23/11/2023,Sonora,Norte,Online,PyME,Plan Básico,19500,V001,1
+L03073,2023-12-13,Puebla,Sur,Telemarketing,Gobierno,Plan Plus,652500,V203,0
+L02536,2023-09-14,Morelos,Sur,Online,PyME,Plan Básico,29000,V015,No
+L01916,05/06/2023,Colima,Sur,Distribuidor,PyME,Plan Plus,46000,V038,No
+L02560,2023-09-19,Guerrero,Sur,Distribuidor,PyME,Plan Básico,35000,V029,No
+L01692,2023-05-01,Jalisco,Norte,Distribuidor,PyME,Plan Plus,83500,V023,0
+L02594,2023-09-26,Coahuila,Norte,Online,PyME,Plan Básico,30500,V006,1
+L02068,27/06/2023,Estado de México,Sur,Distribuidor,PyME,Plan Premium,98500,V031,1
+L01627,2023-04-19,Coahuila,Norte,Telemarketing,PyME,Plan Plus,126500,V203,No
+L01859,2023-05-26,Tabasco,Sur,Online,Gobierno,Plan Premium,556000,V013,1
+L02763,24/10/2023,Tlaxcala,Sur,Online,PyME,Plan Premium,154000,V013,0
+L02445,2023-08-28,Quintana Roo,Sur,Telemarketing,PyME,Plan Básico,49500,V204,1
+L01653,23/04/2023,Tamaulipas,Norte,Telemarketing,Corporativo,Plan Premium,546000,V201,1
+L02679,06/10/2023,Chiapas,Norte,Telemarketing,PyME,Plan Básico,14500,V201,0
+L02217,24/07/2023,Puebla,Sur,Online,PyME,Plan Básico,51000,V015,0
+L02765,2023-10-24,Tamaulipas,Norte,Distribuidor,Corporativo,Plan Plus,528000,V023,1
+L01405,2023-03-13,Hidalgo,Sur,Distribuidor,PyME,Plan Básico,50000,V029,1
+L01929,06/06/2023,Tabasco,Sur,Online,PyME,Plan Básico,50000,V020,0
+L02642,02/10/2023,Chiapas,Norte,Online,PyME,Plan Básico,52000,V020,0
+L02166,14/07/2023,Puebla,Sur,Telemarketing,PyME,Plan Básico,24000,V202,1
+L01889,2023-05-31,Veracruz,Sur,Distribuidor,Gobierno,Plan Básico,553500,V038,Sí
+L01733,08/05/2023,Chiapas,Norte,Distribuidor,Corporativo,Plan Plus,240000,V030,1
+L01878,2023-05-30,Tamaulipas,Norte,Telemarketing,Corporativo,Plan Plus,282500,V204,1
+L02148,11/07/2023,Estado de México,Sur,Telemarketing,PyME,Plan Plus,49500,V203,0
+L02646,03/10/2023,Tlaxcala,Sur,Telemarketing,PyME,Plan Plus,42500,V201,0
+L02352,2023-08-10,Baja California,Norte,Distribuidor,PyME,Plan Básico,70000,V028,No
+L03083,14/12/2023,Baja California Sur,Norte,Telemarketing,PyME,Plan Básico,74500,V201,0
+L02848,2023-11-08,Estado de México,Sur,Distribuidor,PyME,Plan Básico,21000,V035,1
+L01778,2023-05-15,Sonora,Norte,Telemarketing,Corporativo,Plan Plus,333500,V204,Sí
+L01774,2023-05-15,Jalisco,Norte,Distribuidor,PyME,Plan Plus,131500,V026,0
+L02094,2023-06-30,Estado de México,Sur,Distribuidor,Corporativo,Plan Premium,276500,V037,1
+L02929,2023-11-21,Nayarit,Norte,Distribuidor,PyME,Plan Plus,30500,V023,1
+L01669,2023-04-25,Tlaxcala,Sur,Telemarketing,Corporativo,Plan Básico,74500,V202,0
+L01167,2023-02-02,Baja California Sur,Norte,Online,Corporativo,Plan Plus,209000,V002,0
+L02822,2023-11-02,Durango,Sur,Distribuidor,PyME,Plan Plus,52000,V026,0
+L02191,19/07/2023,Hidalgo,Sur,Telemarketing,Corporativo,Plan Básico,85500,V203,No
+L02506,2023-09-09,Tlaxcala,Sur,Online,PyME,Plan Básico,33500,V020,Sí
+L02817,2023-11-01,Sonora,Norte,Online,Corporativo,Plan Plus,157500,V005,0
+L02766,2023-10-24,Tabasco,Sur,Distribuidor,Corporativo,Plan Plus,185500,V029,No
+L01654,2023-04-24,Tamaulipas,Norte,Distribuidor,Corporativo,Plan Plus,294000,V027,1
+L03072,13/12/2023,Oaxaca,Sur,Distribuidor,Gobierno,Plan Plus,310000,V033,1
+L01359,2023-03-07,Colima,Sur,Distribuidor,PyME,Plan Básico,23500,V033,1
+L02150,11/07/2023,Querétaro,Norte,Distribuidor,PyME,Plan Básico,76000,V028,1
+L02172,14/07/2023,Chiapas,Norte,Online,PyME,Plan Básico,64500,V017,Sí
+L02081,2023-06-29,Guanajuato,Norte,Distribuidor,PyME,Plan Plus,100000,V026,1
+L01785,2023-05-16,Puebla,Sur,Online,Corporativo,Plan Plus,417000,V015,No
+L02114,2023-07-04,Guanajuato,Norte,Online,PyME,Plan Plus,72000,V007,1
+L02554,2023-09-18,Puebla,Sur,Online,PyME,Plan Premium,213000,V015,No
+L02234,27/07/2023,Zacatecas,Norte,Telemarketing,PyME,Plan Plus,44500,V204,0
+L02550,2023-09-15,Jalisco,Norte,Distribuidor,PyME,Plan Plus,68500,V023,1
+L02050,2023-06-26,Nayarit,Norte,Online,Corporativo,Plan Premium,373500,V002,1
+L03038,11/12/2023,Guanajuato,Norte,Online,PyME,Plan Básico,20500,V011,1
+L02591,25/09/2023,Coahuila,Norte,Distribuidor,PyME,Plan Básico,47000,V021,1
+L01139,2023-01-26,Chiapas,Norte,Distribuidor,Corporativo,Plan Plus,155500,V030,1
+L01939,07/06/2023,Sonora,Norte,Online,PyME,Plan Básico,40500,V008,1
+L01326,2023-03-01,Chiapas,Norte,Online,PyME,Plan Básico,40000,V019,0
+L01226,2023-02-13,Tlaxcala,Sur,Online,Corporativo,Plan Premium,346500,V013,No
+L01563,06/04/2023,Ciudad de México,Sur,Telemarketing,Gobierno,Plan Premium,799500,V202,0
+L02897,2023-11-16,Oaxaca,Sur,Online,PyME,Plan Básico,23500,V018,1
+L02571,2023-09-21,Estado de México,Sur,Online,Gobierno,Plan Premium,408000,V016,0
+L02720,16/10/2023,Puebla,Sur,Online,PyME,Plan Plus,43000,V017,1
+L02005,2023-06-19,Tlaxcala,Sur,Distribuidor,PyME,Plan Básico,26500,V037,No
+L02614,2023-09-27,Zacatecas,Norte,Distribuidor,Corporativo,Plan Plus,183000,V023,1
+L02478,2023-09-05,Chiapas,Norte,Distribuidor,Gobierno,Plan Básico,196000,V037,1
+L03019,06/12/2023,Chiapas,Norte,Telemarketing,PyME,Plan Básico,43000,V202,1
+L01959,2023-06-11,Puebla,Sur,Distribuidor,PyME,Plan Básico,47500,V032,1
+L01074,17/01/2023,Quintana Roo,Sur,Distribuidor,Corporativo,Plan Básico,281000,V029,0
+L02016,2023-06-19,Morelos,Sur,Online,PyME,Plan Plus,33000,V016,Sí
+L02976,29/11/2023,Zacatecas,Norte,Online,,Plan Plus,131000,V004,1
+L01073,17/01/2023,Campeche,Sur,Online,PyME,Plan Básico,52500,V016,No
+L02564,20/09/2023,Durango,Sur,Distribuidor,PyME,Plan Básico,29500,V021,Sí
+L01421,2023-03-15,Colima,Sur,Online,PyME,Plan Plus,99500,V018,1
+L01217,11/02/2023,Jalisco,Norte,Distribuidor,,Plan Plus,150000,V024,1
+L01927,2023-06-06,Hidalgo,Sur,Distribuidor,PyME,Plan Plus,93000,V033,No
+L02806,31/10/2023,Puebla,Sur,Online,Corporativo,Plan Plus,278500,V016,Sí
+L02518,2023-09-12,Nuevo León,Norte,Distribuidor,PyME,Plan Básico,44500,V023,1
+L02410,2023-08-21,Guanajuato,Norte,Distribuidor,,Plan Básico,67500,V023,1
+L02878,14/11/2023,Jalisco,Norte,Telemarketing,PyME,Plan Básico,26500,V203,No
+L01893,01/06/2023,Baja California,Norte,Telemarketing,Gobierno,Plan Plus,263000,V201,0
+L02620,2023-09-28,Zacatecas,Norte,Distribuidor,PyME,Plan Básico,36500,V026,0
+L02362,2023-08-14,Hidalgo,Sur,Distribuidor,PyME,Plan Básico,17000,V038,1
+L01004,03/01/2023,Guanajuato,Norte,Telemarketing,Corporativo,Plan Plus,377500,V203,Sí
+L01199,2023-02-08,Tlaxcala,Sur,Online,PyME,Plan Plus,55000,V018,0
+L01488,2023-03-27,Jalisco,Norte,Distribuidor,PyME,Plan Plus,72000,V024,0
+L02770,2023-10-25,Guerrero,Sur,Distribuidor,PyME,Plan Básico,27500,V030,1
+L01902,02/06/2023,Tamaulipas,Norte,Online,Corporativo,Plan Básico,139000,V004,1
+L01954,2023-06-09,Querétaro,Norte,Distribuidor,PyME,Plan Básico,54000,V027,No
+L02706,13/10/2023,Tlaxcala,Sur,Online,Corporativo,Plan Premium,429000,V015,1
+L02192,2023-07-19,Jalisco,Norte,Online,Corporativo,Plan Plus,182000,V010,1
+L03116,2023-12-19,Campeche,Sur,Distribuidor,Gobierno,Plan Premium,1382500,V029,1
+L01314,2023-02-27,Tlaxcala,Sur,Telemarketing,Corporativo,Plan Plus,285500,V204,0
+L01593,13/04/2023,Yucatán,Sur,Online,Corporativo,Plan Plus,345500,V020,1
+L01081,18/01/2023,San Luis Potosí,Norte,Online,PyME,Plan Plus,54000,V007,Sí
+L02818,2023-11-01,Durango,Sur,Distribuidor,Corporativo,Plan Plus,157500,V028,No
+L01007,04/01/2023,Sonora,Norte,Distribuidor,PyME,Plan Premium,171500,V026,0
+L02222,25/07/2023,Hidalgo,Sur,Online,PyME,Plan Plus,66500,V014,No
+L03001,04/12/2023,Puebla,Sur,Telemarketing,PyME,Plan Básico,29500,V201,Sí
+L02028,21/06/2023,Guanajuato,Norte,Distribuidor,Corporativo,Plan Premium,288500,V028,No
+L01479,23/03/2023,Zacatecas,Norte,Telemarketing,PyME,Plan Básico,65000,V201,No
+L01991,15/06/2023,Estado de México,Sur,Distribuidor,Corporativo,Plan Premium,725500,V032,1
+L03087,2023-12-15,Chiapas,Norte,Telemarketing,Corporativo,Plan Premium,286000,V203,No

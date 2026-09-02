@@ -1,0 +1,620 @@
+id_lead,fecha_contacto,estado,region,canal,segmento,producto_interes,monto_estimado,id_vendedor,convertido
+L90184,2024-04-22,Santander,Andina,Distribuidor,Corporativo,Plan Plus,46880000,V502,Sí
+L90803,2024-11-06,Antioquia,Andina,Online,Corporativo,Plan Plus,35840000,V505,No
+L90005,05/03/2024,Santander,Andina,Distribuidor,PyME,Plan Básico,10100000,V502,Sí
+L90029,12/03/2024,Valle del Cauca,Andina,Online,Corporativo,Plan Básico,17270000,V505,0
+L90341,2024-06-10,Atlántico,Caribe,Distribuidor,PyME,Plan Básico,4000000,V502,1
+L90288,2024-05-29,Antioquia,Andina,Distribuidor,Corporativo,Plan Plus,67210000,V501,1
+L90097,2024-03-28,Santander,Andina,Distribuidor,PyME,Plan Plus,19740000,V501,0
+L90153,2024-04-15,Cundinamarca,Andina,Distribuidor,PyME,Plan Plus,10100000,V506,No
+L90003,04/03/2024,Antioquia,Andina,Distribuidor,Corporativo,Plan Plus,45000000,V503,1
+L90710,2024-10-11,Santander,Andina,Online,PyME,Plan Básico,8220000,V506,0
+L90420,09/07/2024,Santander,Andina,Distribuidor,PyME,Plan Básico,8110000,V502,1
+L90638,19/09/2024,Cundinamarca,Andina,Distribuidor,Gobierno,Plan Plus,83070000,V503,No
+L90836,2024-11-13,Atlántico,Caribe,Distribuidor,PyME,Plan Básico,5880000,V503,Sí
+L90274,2024-05-22,Atlántico,Caribe,Online,PyME,Plan Básico,25030000,V503,Sí
+L90502,2024-08-14,Antioquia,Andina,Online,PyME,Plan Básico,3290000,V501,0
+L90190,24/04/2024,Valle del Cauca,Andina,Online,Corporativo,Plan Plus,36780000,V505,No
+L90415,2024-07-08,Antioquia,Andina,Distribuidor,PyME,Plan Plus,9990000,V505,Sí
+L90528,22/08/2024,Atlántico,Caribe,Online,PyME,Plan Plus,11980000,V506,0
+L90374,24/06/2024,Valle del Cauca,Andina,Online,PyME,Plan Básico,9990000,V503,1
+L90098,2024-03-28,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,11400000,V501,Sí
+L90599,2024-09-12,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,4110000,V506,1
+L90396,01/07/2024,Antioquia,Andina,Distribuidor,PyME,Plan Básico,11400000,V505,1
+L90701,08/10/2024,Bolívar,Caribe,Online,PyME,Plan Plus,9280000,V506,1
+L90095,27/03/2024,Santander,Andina,Online,PyME,Plan Básico,6230000,V502,0
+L90744,18/10/2024,Santander,Andina,Distribuidor,PyME,Plan Básico,7170000,V505,1
+L90662,27/09/2024,Atlántico,Caribe,Distribuidor,PyME,Plan Básico,9990000,V501,1
+L90106,01/04/2024,Antioquia,Andina,Distribuidor,PyME,Plan Básico,7640000,V503,Sí
+L90109,2024-04-02,Atlántico,Caribe,Online,PyME,Plan Plus,10460000,V505,No
+L90807,2024-11-07,Atlántico,Caribe,Online,Corporativo,Plan Premium,128780000,V505,Sí
+L90404,2024-07-03,Santander,Andina,Online,Corporativo,Plan Premium,167320000,V501,No
+L90248,10/05/2024,Valle del Cauca,Andina,Distribuidor,PyME,Plan Básico,5170000,V503,Sí
+L90344,11/06/2024,Antioquia,Andina,Online,PyME,Plan Plus,15280000,V503,0
+L90584,2024-09-11,Valle del Cauca,Andina,Online,PyME,Plan Plus,20920000,V505,Sí
+L90882,2024-11-26,Antioquia,Andina,Online,PyME,Plan Básico,6700000,V503,1
+L90383,27/06/2024,Valle del Cauca,Andina,Online,Corporativo,Plan Básico,25140000,V504,0
+L90328,04/06/2024,Santander,Andina,Online,PyME,Plan Plus,29840000,V503,Sí
+L90785,31/10/2024,Cundinamarca,Andina,Online,PyME,Plan Plus,11280000,V501,1
+L90191,2024-04-24,Cundinamarca,Andina,Online,PyME,Plan Básico,6110000,V502,1
+L90783,30/10/2024,Antioquia,Andina,Distribuidor,PyME,Plan Plus,18100000,V504,1
+L90407,04/07/2024,Valle del Cauca,Andina,Online,PyME,Plan Básico,5760000,V504,0
+L90101,2024-03-29,Antioquia,Andina,Distribuidor,PyME,Plan Básico,5050000,V505,1
+L90094,27/03/2024,Atlántico,Caribe,Online,Corporativo,Plan Premium,108340000,V501,0
+L90234,04/05/2024,Bolívar,Caribe,Distribuidor,PyME,Plan Básico,4350000,V502,1
+L90500,14/08/2024,Antioquia,Andina,Distribuidor,PyME,Plan Plus,13980000,V501,1
+L90119,2024-04-04,Bolívar,Caribe,Online,Corporativo,Plan Plus,54990000,V504,No
+L90276,23/05/2024,Cundinamarca,Andina,Online,PyME,Plan Básico,5170000,V502,1
+L90057,2024-03-18,Santander,Andina,Online,PyME,Plan Plus,18560000,V506,0
+L90256,2024-05-13,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Premium,163210000,V503,Sí
+L90873,2024-11-22,Antioquia,Andina,Online,PyME,Plan Básico,11160000,V501,0
+L90850,2024-11-15,Antioquia,Andina,Online,Corporativo,Plan Plus,58040000,V505,No
+L90799,2024-11-05,Cundinamarca,Andina,Online,PyME,Plan Plus,31610000,V501,1
+L90363,2024-06-19,Atlántico,Caribe,Distribuidor,Corporativo,Plan Plus,130660000,V505,0
+L90493,2024-08-09,Santander,Andina,Online,PyME,Plan Básico,4700000,V502,0
+L90541,2024-08-29,Antioquia,Andina,Online,PyME,Plan Básico,16920000,V501,0
+L90351,2024-06-13,Santander,Andina,Distribuidor,Gobierno,Plan Premium,229480000,V504,1
+L90400,2024-07-02,Cundinamarca,Andina,Online,PyME,Plan Básico,6340000,V506,0
+L90418,09/07/2024,Antioquia,Andina,Distribuidor,PyME,Plan Básico,5520000,V502,0
+L90654,25/09/2024,Valle del Cauca,Andina,Distribuidor,PyME,Plan Básico,21150000,V506,Sí
+L90483,2024-08-07,Santander,Andina,Online,,Plan Plus,34540000,V504,0
+L90672,30/09/2024,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Premium,133240000,V505,Sí
+L90349,12/06/2024,Valle del Cauca,Andina,Online,Gobierno,Plan Plus,196700000,V505,No
+L90077,2024-03-21,Atlántico,Caribe,Online,PyME,Plan Plus,4940000,V504,No
+L90416,08/07/2024,Atlántico,Caribe,Distribuidor,PyME,Plan Básico,5640000,V504,1
+L90728,2024-10-15,Atlántico,Caribe,Distribuidor,Corporativo,Plan Premium,108570000,V502,No
+L90801,2024-11-06,Cundinamarca,Andina,Distribuidor,PyME,Plan Plus,20210000,V503,Sí
+L90886,27/11/2024,Santander,Andina,Distribuidor,PyME,Plan Plus,17860000,V503,Sí
+L90834,12/11/2024,Antioquia,Andina,Online,PyME,Plan Plus,10100000,V501,1
+L90405,04/07/2024,Atlántico,Caribe,Distribuidor,PyME,Plan Básico,6580000,V504,1
+L90024,2024-03-12,Cundinamarca,Andina,Online,Gobierno,Plan Premium,162740000,V506,No
+L90837,13/11/2024,Cundinamarca,Andina,Online,PyME,Plan Premium,38540000,V504,No
+L90696,2024-10-08,Bolívar,Caribe,Online,Corporativo,Plan Plus,101520000,V501,No
+L90745,2024-10-19,Atlántico,Caribe,Online,Corporativo,Plan Premium,83420000,V504,Sí
+L90634,2024-09-18,Antioquia,Andina,Distribuidor,PyME,Plan Plus,10810000,V503,1
+L90332,2024-06-07,Cundinamarca,Andina,Online,Corporativo,Plan Premium,100820000,V504,1
+L90127,05/04/2024,Antioquia,Andina,Distribuidor,Corporativo,Plan Plus,30200000,V506,1
+L90397,01/07/2024,Valle del Cauca,Andina,Distribuidor,PyME,Plan Básico,8460000,V503,1
+L90084,2024-03-25,Santander,Andina,Online,PyME,Plan Básico,5400000,V506,No
+L90085,26/03/2024,Antioquia,Andina,Distribuidor,PyME,Plan Plus,8460000,V503,Sí
+L90697,08/10/2024,Valle del Cauca,Andina,Online,PyME,Plan Plus,17160000,V505,1
+L90484,2024-08-07,Santander,Andina,Distribuidor,PyME,Plan Básico,4350000,V506,Sí
+L90173,2024-04-17,Valle del Cauca,Andina,Distribuidor,Corporativo,Plan Plus,64390000,V504,1
+L90399,2024-07-02,Antioquia,Andina,Online,PyME,Plan Básico,8340000,V505,1
+L90306,03/06/2024,Santander,Andina,Online,Corporativo,Plan Plus,57100000,V505,1
+L90412,2024-07-06,Cundinamarca,Andina,Online,Corporativo,Plan Básico,45710000,V503,Sí
+L90111,2024-04-02,Antioquia,Andina,Online,Corporativo,Plan Plus,49120000,V501,0
+L90891,29/11/2024,Bolívar,Caribe,Distribuidor,PyME,Plan Básico,11520000,V505,1
+L90708,2024-10-10,Valle del Cauca,Andina,Distribuidor,PyME,Plan Básico,12570000,V506,0
+L90693,2024-10-07,Santander,Andina,Online,Corporativo,Plan Premium,61690000,V506,1
+L90428,15/07/2024,Antioquia,Andina,Distribuidor,Gobierno,Plan Premium,33960000,V505,1
+L90360,18/06/2024,Cundinamarca,Andina,Distribuidor,Gobierno,Plan Premium,125260000,V503,Sí
+L90393,2024-06-28,Valle del Cauca,Andina,Distribuidor,PyME,Plan Básico,7050000,V505,1
+L90716,2024-10-14,Antioquia,Andina,Online,PyME,Plan Premium,40770000,V501,1
+L90608,2024-09-13,Antioquia,Andina,Distribuidor,PyME,Plan Plus,28550000,V505,1
+L90198,2024-04-26,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Plus,69680000,V503,No
+L90230,2024-05-02,Bolívar,Caribe,Online,Corporativo,Plan Plus,86600000,V503,0
+L90567,2024-09-04,Cundinamarca,Andina,Online,Corporativo,Plan Plus,42770000,V502,0
+L90212,01/05/2024,Valle del Cauca,Andina,Online,PyME,Plan Básico,2820000,V503,Sí
+L90064,18/03/2024,Cundinamarca,Andina,Online,Corporativo,Plan Básico,39360000,V502,1
+L90269,20/05/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,6230000,V501,Sí
+L90474,2024-08-05,Antioquia,Andina,Online,Gobierno,Plan Premium,130660000,V505,0
+L90542,2024-08-30,Antioquia,Andina,Distribuidor,Gobierno,Plan Plus,74610000,V504,Sí
+L90871,22/11/2024,Antioquia,Andina,Online,Corporativo,Plan Premium,66740000,V505,0
+L90552,02/09/2024,Atlántico,Caribe,Online,Gobierno,Plan Plus,113740000,V502,0
+L90593,2024-09-12,Antioquia,Andina,Online,PyME,Plan Básico,2350000,V503,No
+L90370,2024-06-21,Valle del Cauca,Andina,Online,Corporativo,Plan Básico,43480000,V502,0
+L90538,2024-08-28,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,5520000,V503,0
+L90350,13/06/2024,Antioquia,Andina,Distribuidor,PyME,Plan Básico,9400000,V506,1
+L90801,2024-11-06,Cundinamarca,Andina,Distribuidor,PyME,Plan Plus,20210000,V503,Sí
+L90296,31/05/2024,Cundinamarca,Andina,Online,PyME,Plan Básico,7760000,V501,No
+L90824,2024-11-08,Antioquia,Andina,Online,PyME,Plan Básico,9400000,V501,No
+L90268,16/05/2024,Antioquia,Andina,Online,Corporativo,Plan Básico,15160000,V506,0
+L90716,2024-10-14,Antioquia,Andina,Online,PyME,Plan Premium,40770000,V501,1
+L90641,19/09/2024,Antioquia,Andina,Online,PyME,Plan Básico,4940000,V506,1
+L90767,2024-10-25,Cundinamarca,Andina,Online,PyME,Plan Básico,15510000,V502,0
+L90082,2024-03-22,Atlántico,Caribe,Distribuidor,PyME,Plan Premium,19040000,V504,Sí
+L90236,2024-05-06,Valle del Cauca,Andina,Distribuidor,Corporativo,Plan Básico,17620000,V503,1
+L90885,27/11/2024,Santander,Andina,Distribuidor,Corporativo,Plan Plus,50060000,V506,0
+L90435,17/07/2024,Bolívar,Caribe,Online,Gobierno,Plan Premium,84130000,V503,0
+L90676,2024-10-01,Antioquia,Andina,Online,PyME,Plan Plus,9870000,V502,1
+L90754,2024-10-22,Valle del Cauca,Andina,Online,PyME,Plan Básico,13160000,V505,1
+L90646,23/09/2024,Santander,Andina,Distribuidor,Gobierno,Plan Premium,202340000,V502,No
+L90595,12/09/2024,Antioquia,Andina,Online,PyME,Plan Básico,5170000,V503,0
+L90196,2024-04-25,Antioquia,Andina,Online,PyME,Plan Premium,33490000,V502,Sí
+L90007,2024-03-05,Cundinamarca,Andina,Online,PyME,Plan Básico,10690000,V502,No
+L90237,2024-05-06,Atlántico,Caribe,Online,Gobierno,Plan Premium,149930000,V501,No
+L90303,01/06/2024,Antioquia,Andina,Distribuidor,Corporativo,Plan Premium,75200000,V504,1
+L90778,2024-10-29,Cundinamarca,Andina,Online,PyME,Plan Básico,5400000,V504,No
+L90409,04/07/2024,Antioquia,Andina,Distribuidor,PyME,Plan Plus,10220000,V505,Sí
+L90742,17/10/2024,Cundinamarca,Andina,Online,Gobierno,Plan Plus,75670000,V506,No
+L90442,22/07/2024,Antioquia,Andina,Online,PyME,Plan Básico,5520000,V506,Sí
+L90514,2024-08-19,Atlántico,Caribe,Online,Gobierno,Plan Premium,88600000,V503,0
+L90572,06/09/2024,Santander,Andina,Online,Corporativo,Plan Plus,132780000,V506,0
+L90426,2024-07-15,Antioquia,Andina,Online,Gobierno,Plan Básico,38420000,V502,0
+L90076,20/03/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Plus,7520000,V503,Sí
+L90450,2024-07-24,Cundinamarca,Andina,Distribuidor,PyME,Plan Plus,16800000,V505,Sí
+L90709,11/10/2024,Valle del Cauca,Andina,Distribuidor,Corporativo,Plan Plus,43940000,V502,1
+L90703,08/10/2024,Antioquia,Andina,Online,PyME,Plan Básico,4820000,V505,No
+L90491,2024-08-09,Atlántico,Caribe,Online,PyME,Plan Básico,5170000,V503,No
+L90724,2024-10-14,Antioquia,Andina,Online,Corporativo,Plan Básico,34080000,V504,0
+L90616,16/09/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,10340000,V506,1
+L90398,02/07/2024,Antioquia,Andina,Distribuidor,Corporativo,Plan Plus,49350000,V505,1
+L90591,2024-09-11,Cundinamarca,Andina,Online,PyME,Plan Plus,10930000,V502,Sí
+L90192,25/04/2024,Santander,Andina,Distribuidor,Corporativo,Plan Plus,54520000,V503,No
+L90439,19/07/2024,Atlántico,Caribe,Distribuidor,PyME,Plan Básico,10580000,V502,No
+L90531,2024-08-26,Bolívar,Caribe,Distribuidor,,Plan Básico,5640000,V501,1
+L90454,29/07/2024,Valle del Cauca,Andina,Distribuidor,PyME,Plan Plus,24910000,V503,Sí
+L90124,05/04/2024,Valle del Cauca,Andina,Online,PyME,Plan Plus,15860000,V505,1
+L90606,13/09/2024,Valle del Cauca,Andina,Online,Gobierno,Plan Premium,139000000,V501,No
+L90188,23/04/2024,Cundinamarca,Andina,Online,PyME,Plan Premium,22210000,V505,1
+L90604,2024-09-13,Antioquia,Andina,Online,PyME,Plan Plus,5520000,V506,1
+L90017,2024-03-07,Antioquia,Andina,Distribuidor,PyME,Plan Básico,7760000,V502,No
+L90305,03/06/2024,Cundinamarca,Andina,Distribuidor,Gobierno,Plan Premium,168380000,V501,1
+L90888,28/11/2024,Atlántico,Caribe,Online,PyME,Plan Básico,3410000,V504,No
+L90762,2024-10-23,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,7990000,V505,Sí
+L90255,11/05/2024,Cundinamarca,Andina,Online,PyME,Plan Básico,10690000,V505,0
+L90129,08/04/2024,Antioquia,Andina,Distribuidor,Gobierno,Plan Plus,46300000,V505,0
+L90275,22/05/2024,Antioquia,Andina,Distribuidor,PyME,Plan Plus,10810000,V505,1
+L90823,2024-11-08,Cundinamarca,Andina,Distribuidor,Gobierno,Plan Premium,355790000,V506,0
+L90297,2024-05-31,Santander,Andina,Online,PyME,Plan Plus,19860000,V503,No
+L90033,2024-03-13,Antioquia,Andina,Distribuidor,Corporativo,Plan Plus,33960000,V502,1
+L90009,06/03/2024,Bolívar,Caribe,Distribuidor,PyME,Plan Básico,7050000,V504,No
+L90131,08/04/2024,Valle del Cauca,Andina,Online,Corporativo,Plan Premium,227950000,V501,0
+L90258,2024-05-13,Cundinamarca,Andina,Online,PyME,Plan Básico,4580000,V503,1
+L90792,04/11/2024,Cundinamarca,Andina,Online,Corporativo,Plan Plus,44420000,V504,No
+L90452,2024-07-25,Valle del Cauca,Andina,Online,Corporativo,Plan Premium,88480000,V503,0
+L90647,23/09/2024,Antioquia,Andina,Online,Gobierno,Plan Premium,191880000,V505,0
+L90037,14/03/2024,Santander,Andina,Online,PyME,Plan Básico,6230000,V501,No
+L90495,2024-08-12,Cundinamarca,Andina,Distribuidor,PyME,Plan Plus,26790000,V503,1
+L90456,30/07/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,15630000,V506,No
+L90356,2024-06-17,Atlántico,Caribe,Distribuidor,PyME,Plan Básico,5290000,V505,0
+L90197,2024-04-25,Cundinamarca,Andina,Online,PyME,Plan Básico,15390000,V502,Sí
+L90240,07/05/2024,Antioquia,Andina,Online,PyME,Plan Plus,12570000,V502,No
+L90548,2024-08-30,Cundinamarca,Andina,Online,PyME,Plan Plus,33370000,V503,1
+L90195,25/04/2024,Santander,Andina,Online,Corporativo,Plan Básico,31020000,V503,No
+L90432,17/07/2024,Valle del Cauca,Andina,Distribuidor,PyME,Plan Básico,9990000,V504,Sí
+L90592,11/09/2024,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Básico,43480000,V505,Sí
+L90691,04/10/2024,Cundinamarca,Andina,Online,PyME,Plan Básico,9280000,V505,No
+L90570,2024-09-06,Bolívar,Caribe,Distribuidor,PyME,Plan Básico,6700000,V501,No
+L90135,09/04/2024,Santander,Andina,Distribuidor,PyME,Plan Básico,8580000,V502,1
+L90677,02/10/2024,Valle del Cauca,Andina,Online,Corporativo,Plan Plus,43360000,V503,Sí
+L90180,2024-04-22,Antioquia,Andina,Distribuidor,Corporativo,Plan Premium,69320000,V501,Sí
+L90862,18/11/2024,Atlántico,Caribe,Distribuidor,PyME,Plan Básico,7640000,V505,Sí
+L90688,2024-10-03,Valle del Cauca,Andina,Online,Corporativo,Plan Premium,59460000,V506,0
+L90021,2024-03-11,Santander,Andina,Distribuidor,Corporativo,Plan Básico,21860000,V504,No
+L90213,2024-05-02,Antioquia,Andina,Distribuidor,PyME,Plan Plus,12690000,V502,0
+L90387,2024-06-27,Antioquia,Andina,Online,Gobierno,Plan Plus,107160000,V506,0
+L90083,23/03/2024,Antioquia,Andina,Online,PyME,Plan Básico,8700000,V504,0
+L90203,2024-04-29,Valle del Cauca,Andina,Online,Corporativo,Plan Básico,36660000,V503,Sí
+L90546,2024-08-30,Santander,Andina,Distribuidor,PyME,Plan Plus,11980000,V502,No
+L90422,2024-07-12,Valle del Cauca,Andina,Online,Corporativo,Plan Básico,16680000,V504,0
+L90121,04/04/2024,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Plus,67440000,V504,Sí
+L90034,14/03/2024,Antioquia,Andina,Online,PyME,Plan Básico,6930000,V503,0
+L90702,2024-10-08,Valle del Cauca,Andina,Online,PyME,Plan Básico,3290000,V503,0
+L90072,19/03/2024,Valle del Cauca,Andina,Distribuidor,Gobierno,Plan Básico,70740000,V502,No
+L90436,17/07/2024,Valle del Cauca,Andina,Distribuidor,Corporativo,Plan Premium,135950000,V506,1
+L90607,2024-09-13,Valle del Cauca,Andina,Online,Gobierno,Plan Premium,139470000,V501,0
+L90176,2024-04-18,Valle del Cauca,Andina,Online,PyME,Plan Plus,9520000,V506,1
+L90845,13/11/2024,Santander,Andina,Distribuidor,PyME,Plan Básico,5990000,V503,Sí
+L90504,15/08/2024,Antioquia,Andina,Online,Corporativo,Plan Básico,28080000,V505,1
+L90800,2024-11-06,Bolívar,Caribe,Distribuidor,Corporativo,Plan Premium,105040000,V506,No
+L90815,2024-11-07,Antioquia,Andina,Online,Gobierno,Plan Premium,318310000,V505,0
+L90615,2024-09-14,Antioquia,Andina,Online,Corporativo,Plan Plus,23380000,V504,0
+L90480,07/08/2024,Santander,Andina,Online,PyME,Plan Plus,23380000,V501,No
+L90560,2024-09-03,Valle del Cauca,Andina,Online,PyME,Plan Plus,16800000,V501,1
+L90640,19/09/2024,Bolívar,Caribe,Online,Gobierno,Plan Plus,48060000,V506,0
+L90668,2024-09-28,Valle del Cauca,Andina,Distribuidor,PyME,Plan Básico,8930000,V506,1
+L90822,08/11/2024,Bolívar,Caribe,Online,Corporativo,Plan Básico,35020000,V503,0
+L90367,2024-06-20,Valle del Cauca,Andina,Distribuidor,Corporativo,Plan Premium,79780000,V503,No
+L90556,2024-09-02,Cundinamarca,Andina,Online,Corporativo,Plan Premium,65210000,V505,Sí
+L90535,27/08/2024,Antioquia,Andina,Online,PyME,Plan Básico,5990000,V504,0
+L90566,2024-09-04,Cundinamarca,Andina,Online,PyME,Plan Plus,8810000,V504,0
+L90061,2024-03-18,Santander,Andina,Distribuidor,PyME,Plan Básico,10340000,V502,1
+L90368,2024-06-20,Antioquia,Andina,Distribuidor,Gobierno,Plan Plus,153340000,V502,Sí
+L90568,06/09/2024,Antioquia,Andina,Online,Corporativo,Plan Plus,69680000,V504,No
+L90806,06/11/2024,Valle del Cauca,Andina,Distribuidor,PyME,Plan Básico,7520000,V501,Sí
+L90713,11/10/2024,Antioquia,Andina,Distribuidor,PyME,Plan Premium,23970000,V502,1
+L90012,2024-03-06,Cundinamarca,Andina,Online,PyME,Plan Básico,5400000,V502,No
+L90648,2024-09-24,Antioquia,Andina,Online,PyME,Plan Básico,3760000,V505,0
+L90447,2024-07-23,Antioquia,Andina,Distribuidor,PyME,Plan Básico,6460000,V502,1
+L90513,2024-08-19,Santander,Andina,Distribuidor,Corporativo,Plan Premium,91180000,V502,No
+L90182,22/04/2024,Antioquia,Andina,Distribuidor,Gobierno,Plan Básico,68270000,V501,1
+L90279,25/05/2024,Antioquia,Andina,Distribuidor,PyME,Plan Plus,13280000,V502,Sí
+L90780,29/10/2024,Antioquia,Andina,Distribuidor,PyME,Plan Básico,9280000,V503,No
+L90571,06/09/2024,Santander,Andina,Online,PyME,Plan Básico,6820000,V502,No
+L90100,28/03/2024,Antioquia,Andina,Distribuidor,Corporativo,Plan Premium,129480000,V506,Sí
+L90431,16/07/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Premium,47940000,V506,Sí
+L90319,03/06/2024,Santander,Andina,Distribuidor,Gobierno,Plan Plus,59920000,V506,Sí
+L90150,12/04/2024,Cundinamarca,Andina,Online,Gobierno,Plan Premium,152040000,V502,0
+L90053,2024-03-16,Antioquia,Andina,Distribuidor,Corporativo,Plan Plus,72500000,V503,1
+L90373,22/06/2024,Santander,Andina,Online,PyME,Plan Básico,6110000,V505,No
+L90154,15/04/2024,Valle del Cauca,Andina,Distribuidor,PyME,Plan Plus,9160000,V501,0
+L90325,04/06/2024,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Plus,34310000,V505,0
+L90503,2024-08-14,Cundinamarca,Andina,Online,PyME,Plan Básico,6340000,V504,1
+L90794,2024-11-04,Santander,Andina,Online,PyME,Plan Plus,11400000,V505,0
+L90520,2024-08-20,Santander,Andina,Distribuidor,PyME,Plan Plus,17160000,V502,Sí
+L90059,18/03/2024,Bolívar,Caribe,Online,PyME,Plan Básico,15510000,V505,No
+L90555,2024-09-02,Antioquia,Andina,Distribuidor,Corporativo,Plan Premium,98110000,V502,1
+L90261,14/05/2024,Valle del Cauca,Andina,Online,Gobierno,Plan Plus,83660000,V506,0
+L90251,2024-05-10,Atlántico,Caribe,Distribuidor,Corporativo,Plan Premium,102810000,V501,1
+L90534,2024-08-27,Antioquia,Andina,Distribuidor,PyME,Plan Plus,11980000,V502,1
+L90791,02/11/2024,Cundinamarca,Andina,Online,PyME,Plan Básico,5990000,V502,0
+L90025,2024-03-12,Cundinamarca,Andina,Online,Corporativo,Plan Plus,33840000,V506,Sí
+L90359,18/06/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,9870000,V505,Sí
+L90765,23/10/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,7990000,V502,1
+L90700,2024-10-08,Antioquia,Andina,Distribuidor,PyME,Plan Plus,13280000,V501,Sí
+L90705,2024-10-09,Cundinamarca,Andina,Online,PyME,Plan Básico,7400000,V506,No
+L90433,17/07/2024,Valle del Cauca,Andina,Online,PyME,Plan Plus,9050000,V503,Sí
+L90788,01/11/2024,Cundinamarca,Andina,Online,PyME,Plan Básico,15980000,V503,1
+L90137,2024-04-09,Antioquia,Andina,Distribuidor,Corporativo,Plan Plus,26670000,V503,Sí
+L90205,30/04/2024,Santander,Andina,Distribuidor,PyME,Plan Básico,10810000,V504,1
+L90291,30/05/2024,Antioquia,Andina,Online,PyME,Plan Básico,12460000,V501,0
+L90849,14/11/2024,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Plus,79080000,V502,Sí
+L90378,2024-06-25,Antioquia,Andina,Online,PyME,Plan Plus,17270000,V503,No
+L90263,2024-05-15,Valle del Cauca,Andina,Online,Corporativo,Plan Básico,29140000,V505,Sí
+L90139,10/04/2024,Valle del Cauca,Andina,Distribuidor,Gobierno,Plan Plus,65330000,V506,1
+L90472,03/08/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,7760000,V505,1
+L90488,08/08/2024,Santander,Andina,Online,Corporativo,Plan Premium,100580000,V504,0
+L90081,21/03/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,5990000,V505,Sí
+L90826,11/11/2024,Atlántico,Caribe,Online,PyME,Plan Básico,5400000,V501,0
+L90222,2024-05-02,Antioquia,Andina,Distribuidor,Corporativo,Plan Premium,184590000,V504,0
+L90116,2024-04-03,Cundinamarca,Andina,Online,PyME,Plan Básico,9640000,V502,0
+L90623,17/09/2024,Valle del Cauca,Andina,Distribuidor,PyME,Plan Básico,10340000,V505,No
+L90278,2024-05-23,Antioquia,Andina,Online,Corporativo,Plan Plus,64040000,V502,0
+L90445,23/07/2024,Valle del Cauca,Andina,Distribuidor,Corporativo,Plan Plus,42300000,V501,1
+L90175,17/04/2024,Cundinamarca,Andina,Online,PyME,Plan Plus,8810000,V505,No
+L90782,2024-10-30,Cundinamarca,Andina,Online,Corporativo,Plan Premium,63920000,V504,Sí
+L90730,16/10/2024,Antioquia,Andina,Distribuidor,PyME,Plan Plus,14450000,V502,No
+L90523,21/08/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,8580000,V504,1
+L90645,2024-09-23,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,7170000,V505,Sí
+L90335,2024-06-10,Santander,Andina,Distribuidor,Corporativo,Plan Premium,76020000,V502,1
+L90421,2024-07-11,Valle del Cauca,Andina,Distribuidor,PyME,Plan Básico,9520000,V501,1
+L90022,2024-03-11,Bolívar,Caribe,Distribuidor,PyME,Plan Básico,9870000,V501,0
+L90429,16/07/2024,Antioquia,Andina,Online,PyME,Plan Plus,13160000,V504,0
+L90211,2024-05-01,Valle del Cauca,Andina,Online,PyME,Plan Plus,22210000,V506,0
+L90118,04/04/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Plus,19040000,V501,1
+L90078,2024-03-21,Antioquia,Andina,Distribuidor,Corporativo,Plan Premium,160980000,V504,0
+L90687,2024-10-03,Antioquia,Andina,Online,PyME,Plan Básico,6700000,V502,No
+L90178,19/04/2024,Santander,Andina,Online,Corporativo,Plan Plus,28550000,V504,Sí
+L90622,2024-09-16,Antioquia,Andina,Online,Corporativo,Plan Plus,62160000,V501,0
+L90624,18/09/2024,Cundinamarca,Andina,Online,PyME,Plan Básico,5990000,V504,0
+L90286,29/05/2024,Antioquia,Andina,Distribuidor,Corporativo,Plan Plus,56520000,V506,Sí
+L90386,27/06/2024,Cundinamarca,Andina,Distribuidor,Gobierno,Plan Plus,117260000,V506,No
+L90096,27/03/2024,Antioquia,Andina,Distribuidor,PyME,Plan Básico,6700000,V502,1
+L90120,04/04/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Plus,19390000,V501,1
+L90423,15/07/2024,Atlántico,Caribe,Distribuidor,Gobierno,Plan Premium,80720000,V504,1
+L90065,2024-03-19,Atlántico,Caribe,Online,Corporativo,Plan Plus,54520000,V503,0
+L90514,2024-08-19,Atlántico,Caribe,Online,Gobierno,Plan Premium,88600000,V503,0
+L90881,2024-11-26,Santander,Andina,Distribuidor,PyME,Plan Básico,12460000,V506,1
+L90161,16/04/2024,Antioquia,Andina,Distribuidor,PyME,Plan Plus,11980000,V501,Sí
+L90753,22/10/2024,Cundinamarca,Andina,Online,PyME,Plan Básico,5170000,V501,No
+L90115,2024-04-03,Antioquia,Andina,Online,Corporativo,Plan Básico,17860000,V503,No
+L90299,2024-05-31,Valle del Cauca,Andina,Distribuidor,PyME,Plan Básico,6930000,V501,1
+L90385,2024-06-27,Santander,Andina,Distribuidor,Corporativo,Plan Plus,44300000,V504,1
+L90352,2024-06-14,Cundinamarca,Andina,Online,PyME,Plan Plus,18560000,V505,No
+L90517,2024-08-20,Antioquia,Andina,Distribuidor,Corporativo,Plan Básico,11870000,V504,Sí
+L90863,2024-11-18,Antioquia,Andina,Distribuidor,PyME,Plan Básico,10340000,V505,0
+L90475,2024-08-05,Santander,Andina,Distribuidor,PyME,Plan Básico,3760000,V503,1
+L90866,2024-11-19,Valle del Cauca,Andina,Online,PyME,Plan Básico,5050000,V501,No
+L90775,28/10/2024,Valle del Cauca,Andina,Online,Corporativo,Plan Básico,40540000,V503,1
+L90582,11/09/2024,Cundinamarca,Andina,Online,Gobierno,Plan Básico,92590000,V501,0
+L90438,18/07/2024,Santander,Andina,Distribuidor,Corporativo,Plan Plus,87540000,V504,Sí
+L90075,20/03/2024,Cundinamarca,Andina,Online,PyME,Plan Básico,8340000,V503,No
+L90598,12/09/2024,Antioquia,Andina,Distribuidor,PyME,Plan Básico,16330000,V502,1
+L90149,2024-04-12,Antioquia,Andina,Online,Corporativo,Plan Premium,44060000,V506,0
+L90519,20/08/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,10460000,V501,0
+L90123,2024-04-05,Antioquia,Andina,Distribuidor,Corporativo,Plan Plus,75200000,V502,1
+L90138,2024-04-10,Antioquia,Andina,Distribuidor,Corporativo,Plan Plus,132660000,V506,Sí
+L90142,11/04/2024,Santander,Andina,Online,PyME,Plan Plus,17980000,V505,0
+L90277,2024-05-23,Antioquia,Andina,Online,PyME,Plan Básico,9050000,V502,1
+L90252,10/05/2024,Cundinamarca,Andina,Online,PyME,Plan Plus,10100000,V501,No
+L90366,2024-06-20,Antioquia,Andina,Online,PyME,Plan Básico,10340000,V502,No
+L90187,23/04/2024,Valle del Cauca,Andina,Online,PyME,Plan Básico,14220000,V505,1
+L90231,2024-05-02,Valle del Cauca,Andina,Online,PyME,Plan Plus,8580000,V502,Sí
+L90479,2024-08-07,Bolívar,Caribe,Distribuidor,Gobierno,Plan Plus,64270000,V505,1
+L90254,2024-05-10,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,11280000,V501,Sí
+L90110,2024-04-02,Santander,Andina,Online,PyME,Plan Básico,8220000,V501,0
+L90494,2024-08-12,Cundinamarca,Andina,Distribuidor,PyME,Plan Plus,15740000,V504,1
+L90449,2024-07-23,Atlántico,Caribe,Online,Corporativo,Plan Plus,56870000,V505,0
+L90270,2024-05-20,Antioquia,Andina,Online,Corporativo,Plan Plus,83070000,V505,0
+L90102,2024-03-29,Antioquia,Andina,Online,PyME,Plan Básico,6110000,V501,1
+L90678,02/10/2024,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Plus,47590000,V502,Sí
+L90883,27/11/2024,Valle del Cauca,Andina,Online,PyME,Plan Básico,4000000,V502,0
+L90829,11/11/2024,Antioquia,Andina,Online,Corporativo,Plan Básico,28080000,V501,0
+L90838,2024-11-13,Cundinamarca,Andina,Distribuidor,Gobierno,Plan Plus,79550000,V501,1
+L90458,30/07/2024,Santander,Andina,Online,Corporativo,Plan Plus,24320000,V502,0
+L90204,30/04/2024,Valle del Cauca,Andina,Distribuidor,Corporativo,Plan Básico,62040000,V506,0
+L90784,31/10/2024,Santander,Andina,Online,Corporativo,Plan Plus,58870000,V506,0
+L90086,26/03/2024,Antioquia,Andina,Online,Corporativo,Plan Básico,27960000,V504,1
+L90525,2024-08-21,Antioquia,Andina,Online,Corporativo,Plan Premium,72380000,V504,0
+L90679,2024-10-02,Cundinamarca,Andina,Online,PyME,Plan Plus,9870000,V506,0
+L90663,27/09/2024,Antioquia,Andina,Online,PyME,Plan Básico,15280000,V503,No
+L90402,2024-07-03,Antioquia,Andina,Distribuidor,PyME,Plan Básico,5170000,V501,Sí
+L90411,06/07/2024,Antioquia,Andina,Online,Corporativo,Plan Plus,37600000,V504,0
+L90241,2024-05-07,Santander,Andina,Online,Corporativo,Plan Plus,60400000,V503,Sí
+L90260,2024-05-13,Valle del Cauca,Andina,Distribuidor,PyME,Plan Plus,15740000,V502,1
+L90265,2024-05-15,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Plus,106570000,V502,Sí
+L90580,2024-09-10,Santander,Andina,Online,Gobierno,Plan Premium,72730000,V502,0
+L90846,2024-11-14,Antioquia,Andina,Distribuidor,Gobierno,Plan Premium,253100000,V502,No
+L90752,2024-10-22,Atlántico,Caribe,Distribuidor,PyME,Plan Básico,9160000,V505,Sí
+L90039,15/03/2024,Bolívar,Caribe,Online,Corporativo,Plan Premium,44060000,V504,0
+L90786,2024-10-31,Cundinamarca,Andina,Online,Corporativo,Plan Plus,49580000,V503,0
+L90090,2024-03-26,Cundinamarca,Andina,Online,PyME,Plan Básico,5520000,V501,0
+L90448,23/07/2024,Cundinamarca,Andina,Distribuidor,Gobierno,Plan Plus,101520000,V501,1
+L90695,07/10/2024,Cundinamarca,Andina,Online,PyME,Plan Premium,18210000,V504,0
+L90563,04/09/2024,Antioquia,Andina,Online,PyME,Plan Básico,6460000,V504,No
+L90594,2024-09-12,Valle del Cauca,Andina,Online,Corporativo,Plan Básico,29730000,V505,No
+L90206,30/04/2024,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Premium,99760000,V501,Sí
+L90357,2024-06-17,Antioquia,Andina,Online,PyME,Plan Plus,20210000,V503,0
+L90099,2024-03-28,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,8220000,V501,1
+L90245,2024-05-08,Antioquia,Andina,Online,PyME,Plan Básico,7050000,V502,1
+L90067,2024-03-19,Santander,Andina,Online,PyME,Plan Básico,10460000,V505,Sí
+L90292,30/05/2024,Valle del Cauca,Andina,Distribuidor,Corporativo,Plan Premium,158040000,V501,1
+L90878,25/11/2024,Antioquia,Andina,Online,PyME,Plan Plus,6110000,V506,0
+L90657,25/09/2024,Valle del Cauca,Andina,Online,PyME,Plan Básico,9640000,V501,1
+L90215,02/05/2024,Antioquia,Andina,Online,Corporativo,Plan Premium,126660000,V501,1
+L90551,30/08/2024,Antioquia,Andina,Distribuidor,Gobierno,Plan Premium,177780000,V506,No
+L90581,11/09/2024,Antioquia,Andina,Online,PyME,Plan Plus,10690000,V503,1
+L90473,05/08/2024,Valle del Cauca,Andina,Online,Gobierno,Plan Plus,68030000,V503,Sí
+L90521,21/08/2024,Atlántico,Caribe,Distribuidor,PyME,Plan Plus,18560000,V504,0
+L90536,2024-08-28,Santander,Andina,Distribuidor,Corporativo,Plan Premium,173430000,V501,1
+L90030,13/03/2024,Valle del Cauca,Andina,Distribuidor,PyME,Plan Plus,22210000,V506,Sí
+L90443,22/07/2024,Antioquia,Andina,Distribuidor,PyME,Plan Premium,32900000,V503,No
+L90308,2024-06-03,Antioquia,Andina,Distribuidor,Corporativo,Plan Premium,109510000,V504,1
+L90776,28/10/2024,Bolívar,Caribe,Online,PyME,Plan Básico,5760000,V504,1
+L90194,25/04/2024,Valle del Cauca,Andina,Distribuidor,Corporativo,Plan Plus,56280000,V505,1
+L90787,31/10/2024,Bolívar,Caribe,Online,PyME,Plan Plus,16570000,V504,No
+L90466,01/08/2024,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Premium,74020000,V502,1
+L90711,2024-10-11,Valle del Cauca,Andina,Online,PyME,Plan Plus,10100000,V505,No
+L90185,2024-04-22,Cundinamarca,Andina,Online,Corporativo,Plan Plus,35960000,V505,1
+L90772,2024-10-28,Valle del Cauca,Andina,Distribuidor,Corporativo,Plan Plus,80020000,V504,1
+L90104,2024-04-01,Cundinamarca,Andina,Online,Gobierno,Plan Premium,167440000,V501,No
+L90880,25/11/2024,Santander,Andina,Distribuidor,Gobierno,Plan Plus,25140000,V505,Sí
+L90361,19/06/2024,Antioquia,Andina,Distribuidor,Gobierno,Plan Premium,96820000,V503,0
+L90649,2024-09-25,Santander,Andina,Online,PyME,Plan Básico,9520000,V503,0
+L90375,2024-06-24,Cundinamarca,Andina,Distribuidor,PyME,Plan Plus,10690000,V501,No
+L90706,2024-10-10,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Básico,19150000,V503,0
+L90460,31/07/2024,Bolívar,Caribe,Distribuidor,PyME,Plan Premium,42770000,V502,Sí
+L90643,20/09/2024,Santander,Andina,Online,PyME,Plan Plus,15280000,V506,Sí
+L90853,2024-11-16,Valle del Cauca,Andina,Online,Corporativo,Plan Premium,141820000,V501,0
+L90734,17/10/2024,Atlántico,Caribe,Online,Corporativo,Plan Premium,81190000,V501,0
+L90151,2024-04-12,Cundinamarca,Andina,Online,PyME,Plan Básico,6460000,V502,0
+L90389,27/06/2024,Antioquia,Andina,Online,Corporativo,Plan Plus,49000000,V503,Sí
+L90889,2024-11-29,Cundinamarca,Andina,Online,Corporativo,Plan Plus,49350000,V506,No
+L90369,2024-06-21,Valle del Cauca,Andina,Online,Corporativo,Plan Premium,123380000,V503,Sí
+L90496,2024-08-12,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,5760000,V505,Sí
+L90769,2024-10-25,Cundinamarca,Andina,Online,Corporativo,Plan Plus,28200000,V501,No
+L90771,28/10/2024,Atlántico,Caribe,Distribuidor,PyME,Plan Plus,9160000,V501,1
+L90743,18/10/2024,Valle del Cauca,Andina,Distribuidor,PyME,Plan Plus,10580000,V504,1
+L90465,2024-08-01,Antioquia,Andina,Online,PyME,Plan Plus,13980000,V504,No
+L90832,2024-11-11,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Plus,35840000,V504,1
+L90673,2024-09-30,Antioquia,Andina,Online,Corporativo,Plan Básico,8700000,V501,0
+L90486,2024-08-08,Bolívar,Caribe,Distribuidor,Gobierno,Plan Premium,105040000,V504,1
+L90468,01/08/2024,Cundinamarca,Andina,Online,PyME,Plan Básico,4700000,V504,0
+L90364,20/06/2024,Santander,Andina,Distribuidor,Corporativo,Plan Premium,85070000,V502,0
+L90477,06/08/2024,Antioquia,Andina,Distribuidor,Corporativo,Plan Premium,82600000,V501,1
+L90207,30/04/2024,Bolívar,Caribe,Online,PyME,Plan Básico,9640000,V501,0
+L90427,15/07/2024,Santander,Andina,Distribuidor,Corporativo,Plan Premium,81430000,V505,1
+L90675,2024-10-01,Santander,Andina,Online,PyME,Plan Básico,10690000,V505,Sí
+L90763,23/10/2024,Antioquia,Andina,Distribuidor,Corporativo,Plan Premium,89420000,V501,Sí
+L90507,15/08/2024,Antioquia,Andina,Distribuidor,Gobierno,Plan Básico,49820000,V505,0
+L90527,22/08/2024,Antioquia,Andina,Distribuidor,Gobierno,Plan Plus,92710000,V502,0
+L90750,2024-10-21,Antioquia,Andina,Online,PyME,Plan Plus,24910000,V503,1
+L90162,2024-04-16,Atlántico,Caribe,Distribuidor,Corporativo,Plan Plus,44180000,V506,Sí
+L90723,14/10/2024,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Premium,98940000,V504,Sí
+L90331,06/06/2024,Santander,Andina,Distribuidor,Corporativo,Plan Básico,22910000,V505,1
+L90461,2024-07-31,Santander,Andina,Distribuidor,PyME,Plan Básico,8220000,V504,No
+L90010,06/03/2024,Antioquia,Andina,Online,PyME,Plan Básico,8930000,V503,0
+L90658,25/09/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,7870000,V501,1
+L90459,30/07/2024,Santander,Andina,Online,Corporativo,Plan Premium,77080000,V504,0
+L90152,13/04/2024,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Premium,73080000,V502,1
+L90864,18/11/2024,Cundinamarca,Andina,Online,Corporativo,Plan Básico,39720000,V504,0
+L90550,2024-08-30,Antioquia,Andina,Distribuidor,Gobierno,Plan Premium,125260000,V506,1
+L90300,31/05/2024,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Plus,38540000,V503,No
+L90471,03/08/2024,Santander,Andina,Distribuidor,PyME,Plan Básico,5400000,V503,No
+L90498,13/08/2024,Valle del Cauca,Andina,Distribuidor,Corporativo,Plan Premium,127370000,V501,1
+L90281,2024-05-27,Cundinamarca,Andina,Online,PyME,Plan Básico,2820000,V502,0
+L90890,29/11/2024,Antioquia,Andina,Distribuidor,Gobierno,Plan Premium,133130000,V504,Sí
+L90659,2024-09-26,Antioquia,Andina,Online,PyME,Plan Básico,3880000,V506,0
+L90089,26/03/2024,Valle del Cauca,Andina,Online,Corporativo,Plan Premium,88950000,V506,0
+L90524,21/08/2024,Atlántico,Caribe,Online,Corporativo,Plan Básico,47350000,V506,0
+L90324,04/06/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Plus,19270000,V503,No
+L90725,14/10/2024,Antioquia,Andina,Online,Corporativo,Plan Básico,28200000,V504,1
+L90430,16/07/2024,Atlántico,Caribe,Distribuidor,Corporativo,Plan Premium,172140000,V502,0
+L90827,2024-11-11,Antioquia,Andina,Online,PyME,Plan Básico,7870000,V501,No
+L90814,07/11/2024,Santander,Andina,Online,,Plan Plus,13280000,V501,No
+L90715,2024-10-14,Santander,Andina,Online,Corporativo,Plan Plus,29960000,V505,No
+L90006,05/03/2024,Valle del Cauca,Andina,Online,PyME,Plan Plus,16570000,V501,1
+L90755,23/10/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,12100000,V503,Sí
+L90564,2024-09-04,Valle del Cauca,Andina,Online,PyME,Plan Plus,24790000,V503,1
+L90704,2024-10-09,Antioquia,Andina,Online,PyME,Plan Básico,7280000,V502,0
+L90870,20/11/2024,Cundinamarca,Andina,Online,Corporativo,Plan Plus,44880000,V504,1
+L90287,29/05/2024,Antioquia,Andina,Distribuidor,Corporativo,Plan Premium,257560000,V502,1
+L90200,2024-04-29,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,3640000,V501,0
+L90330,2024-06-05,Antioquia,Andina,Distribuidor,PyME,Plan Básico,11160000,V503,1
+L90377,25/06/2024,Cundinamarca,Andina,Online,Gobierno,Plan Premium,84480000,V502,0
+L90540,29/08/2024,Cundinamarca,Andina,Online,Corporativo,Plan Plus,43480000,V503,0
+L90492,2024-08-09,Antioquia,Andina,Online,Corporativo,Plan Básico,35480000,V501,No
+L90092,27/03/2024,Valle del Cauca,Andina,Online,Gobierno,Plan Premium,118320000,V506,1
+L90770,2024-10-26,Cundinamarca,Andina,Online,Corporativo,Plan Premium,169320000,V505,1
+L90467,2024-08-01,Santander,Andina,Distribuidor,Corporativo,Plan Plus,31370000,V506,1
+L90509,2024-08-15,Valle del Cauca,Andina,Distribuidor,PyME,Plan Básico,24320000,V504,Sí
+L90419,2024-07-09,Antioquia,Andina,Distribuidor,Gobierno,Plan Premium,133360000,V506,Sí
+L90117,03/04/2024,Antioquia,Andina,Distribuidor,Corporativo,Plan Básico,37600000,V502,1
+L90166,2024-04-17,Cundinamarca,Andina,Online,Gobierno,Plan Básico,40180000,V504,1
+L90559,02/09/2024,Antioquia,Andina,Online,Gobierno,Plan Básico,78840000,V502,Sí
+L90001,04/03/2024,Antioquia,Andina,Online,PyME,Plan Básico,7760000,V504,Sí
+L90612,2024-09-13,Antioquia,Andina,Online,Gobierno,Plan Plus,96000000,V503,No
+L90189,2024-04-23,Valle del Cauca,Andina,Online,Corporativo,Plan Plus,114920000,V505,No
+L90066,19/03/2024,Cundinamarca,Andina,Online,PyME,Plan Básico,10220000,V506,No
+L90749,2024-10-21,Antioquia,Andina,Distribuidor,PyME,Plan Básico,10690000,V503,1
+L90497,2024-08-12,Atlántico,Caribe,Online,Corporativo,Plan Plus,26080000,V505,0
+L90469,02/08/2024,Cundinamarca,Andina,Distribuidor,Gobierno,Plan Premium,360260000,V501,Sí
+L90165,16/04/2024,Antioquia,Andina,Online,PyME,Plan Básico,7400000,V501,No
+L90714,14/10/2024,Antioquia,Andina,Distribuidor,Gobierno,Plan Plus,34310000,V504,Sí
+L90573,09/09/2024,Bolívar,Caribe,Online,PyME,Plan Básico,4940000,V506,0
+L90611,13/09/2024,Cundinamarca,Andina,Online,PyME,Plan Básico,11040000,V504,Sí
+L90257,2024-05-13,Bolívar,Caribe,Online,PyME,Plan Básico,8340000,V502,No
+L90134,2024-04-08,Valle del Cauca,Andina,Distribuidor,Gobierno,Plan Premium,189530000,V505,1
+L90577,09/09/2024,Valle del Cauca,Andina,Online,Gobierno,Plan Básico,43940000,V502,0
+L90071,2024-03-19,Antioquia,Andina,Distribuidor,PyME,Plan Básico,11630000,V505,1
+L90516,2024-08-20,Cundinamarca,Andina,Online,Corporativo,Plan Premium,148400000,V503,0
+L90694,07/10/2024,Bolívar,Caribe,Distribuidor,Gobierno,Plan Plus,53820000,V506,1
+L90732,2024-10-16,Cundinamarca,Andina,Online,PyME,Plan Básico,8810000,V502,0
+L90394,01/07/2024,Bolívar,Caribe,Distribuidor,PyME,Plan Básico,4700000,V503,Sí
+L90660,27/09/2024,Antioquia,Andina,Online,Corporativo,Plan Plus,40890000,V504,No
+L90339,2024-06-10,Atlántico,Caribe,Online,Corporativo,Plan Premium,101870000,V504,0
+L90232,03/05/2024,Cundinamarca,Andina,Online,PyME,Plan Básico,5990000,V504,Sí
+L90674,01/10/2024,Atlántico,Caribe,Distribuidor,Gobierno,Plan Premium,182240000,V502,Sí
+L90453,2024-07-26,Santander,Andina,Online,Corporativo,Plan Básico,17510000,V506,0
+L90434,2024-07-17,Antioquia,Andina,Online,Corporativo,Plan Básico,35480000,V501,0
+L90511,2024-08-15,Atlántico,Caribe,Distribuidor,PyME,Plan Básico,10100000,V502,0
+L90015,07/03/2024,Valle del Cauca,Andina,Distribuidor,PyME,Plan Básico,10220000,V506,1
+L90692,2024-10-07,Santander,Andina,Distribuidor,Corporativo,Plan Premium,90710000,V505,1
+L90028,12/03/2024,Antioquia,Andina,Distribuidor,PyME,Plan Básico,5760000,V506,No
+L90690,2024-10-04,Antioquia,Andina,Online,Gobierno,Plan Básico,74260000,V501,0
+L90283,2024-05-28,Antioquia,Andina,Online,Corporativo,Plan Plus,21740000,V503,Sí
+L90490,2024-08-08,Antioquia,Andina,Online,PyME,Plan Básico,3760000,V504,Sí
+L90669,30/09/2024,Santander,Andina,Online,PyME,Plan Básico,8810000,V505,1
+L90868,20/11/2024,Antioquia,Andina,Online,Corporativo,Plan Plus,72380000,V502,1
+L90602,12/09/2024,Cundinamarca,Andina,Online,PyME,Plan Básico,6580000,V505,1
+L90046,15/03/2024,Antioquia,Andina,Distribuidor,Corporativo,Plan Plus,68150000,V503,1
+L90835,13/11/2024,Atlántico,Caribe,Online,PyME,Plan Plus,11280000,V501,0
+L90653,25/09/2024,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Plus,40420000,V504,Sí
+L90382,26/06/2024,Santander,Andina,Online,PyME,Plan Básico,7760000,V503,No
+L90828,11/11/2024,Antioquia,Andina,Distribuidor,Gobierno,Plan Premium,159560000,V502,Sí
+L90614,2024-09-14,Antioquia,Andina,Distribuidor,Gobierno,Plan Plus,70500000,V504,1
+L90091,27/03/2024,Valle del Cauca,Andina,Distribuidor,PyME,Plan Plus,9520000,V502,0
+L90384,27/06/2024,Bolívar,Caribe,Distribuidor,Corporativo,Plan Plus,85890000,V504,1
+L90056,2024-03-18,Antioquia,Andina,Online,PyME,Plan Básico,3760000,V501,1
+L90798,2024-11-05,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Básico,36310000,V506,Sí
+L90457,2024-07-30,Antioquia,Andina,Distribuidor,PyME,Plan Premium,28440000,V505,Sí
+L90470,2024-08-02,Cundinamarca,Andina,Online,Corporativo,Plan Plus,26670000,V503,0
+L90797,2024-11-05,Antioquia,Andina,Online,Corporativo,Plan Básico,23150000,V505,0
+L90365,2024-06-20,Cundinamarca,Andina,Online,PyME,Plan Plus,19860000,V504,No
+L90644,2024-09-21,Antioquia,Andina,Online,PyME,Plan Básico,6110000,V501,0
+L90860,18/11/2024,Cundinamarca,Andina,Online,PyME,Plan Básico,11400000,V501,No
+L90825,09/11/2024,Antioquia,Andina,Distribuidor,PyME,Plan Plus,12220000,V503,1
+L90619,16/09/2024,Santander,Andina,Online,PyME,Plan Básico,8340000,V502,0
+L90543,30/08/2024,Antioquia,Andina,Online,Gobierno,Plan Premium,221140000,V501,No
+L90334,10/06/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,4700000,V506,Sí
+L90476,2024-08-05,Valle del Cauca,Andina,Online,PyME,Plan Básico,10220000,V503,No
+L90321,04/06/2024,Antioquia,Andina,Distribuidor,PyME,Plan Básico,9050000,V501,1
+L90741,17/10/2024,Bolívar,Caribe,Online,Corporativo,Plan Premium,67680000,V504,0
+L90305,03/06/2024,Cundinamarca,Andina,Distribuidor,Gobierno,Plan Premium,168380000,V501,1
+L90122,2024-04-04,Antioquia,Andina,Distribuidor,PyME,Plan Básico,7520000,V503,Sí
+L90004,05/03/2024,Cundinamarca,Andina,Distribuidor,Gobierno,Plan Plus,51460000,V506,Sí
+L90058,18/03/2024,Antioquia,Andina,Online,PyME,Plan Básico,9400000,V506,No
+L90174,2024-04-17,Atlántico,Caribe,Online,PyME,Plan Básico,4110000,V501,1
+L90348,2024-06-11,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Plus,35600000,V503,1
+L90272,2024-05-21,Antioquia,Andina,Online,PyME,Plan Básico,10340000,V505,0
+L90666,28/09/2024,Antioquia,Andina,Online,Gobierno,Plan Premium,291520000,V504,1
+L90661,27/09/2024,Antioquia,Andina,Online,Corporativo,Plan Básico,22440000,V504,0
+L90781,2024-10-30,Antioquia,Andina,Online,Corporativo,Plan Plus,40890000,V505,No
+L90680,02/10/2024,Antioquia,Andina,Distribuidor,Gobierno,Plan Plus,102810000,V501,No
+L90410,2024-07-04,Valle del Cauca,Andina,Distribuidor,PyME,Plan Plus,6580000,V504,1
+L90817,07/11/2024,Antioquia,Andina,Distribuidor,PyME,Plan Básico,11400000,V501,Sí
+L90379,26/06/2024,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Premium,38540000,V502,1
+L90392,28/06/2024,Antioquia,Andina,Distribuidor,PyME,Plan Premium,38070000,V502,No
+L90181,22/04/2024,Antioquia,Andina,Online,PyME,Plan Básico,7760000,V503,No
+L90298,31/05/2024,Cundinamarca,Andina,Online,Corporativo,Plan Plus,66270000,V505,0
+L90539,29/08/2024,Santander,Andina,Online,PyME,Plan Básico,8110000,V504,0
+L90105,01/04/2024,Antioquia,Andina,Online,PyME,Plan Plus,15740000,V501,1
+L90508,2024-08-15,Valle del Cauca,Andina,Online,PyME,Plan Básico,3880000,V504,0
+L90847,2024-11-14,Valle del Cauca,Andina,Distribuidor,Corporativo,Plan Premium,120670000,V502,1
+L90779,2024-10-29,Santander,Andina,Distribuidor,PyME,Plan Básico,6820000,V501,0
+L90515,2024-08-20,Bolívar,Caribe,Distribuidor,PyME,Plan Básico,4940000,V503,No
+L90354,2024-06-15,Valle del Cauca,Andina,Distribuidor,Corporativo,Plan Plus,52880000,V506,Sí
+L90032,13/03/2024,Valle del Cauca,Andina,Online,PyME,Plan Básico,5640000,V504,No
+L90877,25/11/2024,Atlántico,Caribe,Distribuidor,Gobierno,Plan Premium,76730000,V501,1
+L90731,16/10/2024,Cundinamarca,Andina,Online,Corporativo,Plan Plus,41950000,V505,Sí
+L90748,2024-10-21,Antioquia,Andina,Distribuidor,PyME,Plan Plus,13510000,V504,0
+L90487,2024-08-08,Valle del Cauca,Andina,Online,PyME,Plan Plus,11040000,V502,No
+L90414,2024-07-08,Valle del Cauca,Andina,Online,Corporativo,Plan Plus,64980000,V506,0
+L90746,21/10/2024,Antioquia,Andina,Online,PyME,Plan Básico,4820000,V505,0
+L90613,2024-09-13,Atlántico,Caribe,Online,Gobierno,Plan Premium,88600000,V506,0
+L90358,2024-06-17,Cundinamarca,Andina,Online,PyME,Plan Premium,22090000,V506,No
+L90140,11/04/2024,Antioquia,Andina,Distribuidor,Corporativo,Plan Plus,42540000,V503,Sí
+L90108,2024-04-01,Antioquia,Andina,Distribuidor,PyME,Plan Premium,28440000,V502,1
+L90372,2024-06-21,Valle del Cauca,Andina,Online,PyME,Plan Plus,13630000,V504,0
+L90625,2024-09-18,Cundinamarca,Andina,Online,Corporativo,Plan Plus,72620000,V503,1
+L90271,21/05/2024,Santander,Andina,Online,PyME,Plan Básico,18210000,V501,0
+L90401,2024-07-02,Atlántico,Caribe,Online,Corporativo,Plan Plus,24680000,V504,No
+L90031,2024-03-13,Antioquia,Andina,Distribuidor,PyME,Plan Básico,7170000,V506,1
+L90665,2024-09-27,Valle del Cauca,Andina,Online,Corporativo,Plan Plus,109630000,V502,No
+L90413,08/07/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,4700000,V501,Sí
+L90320,2024-06-03,Valle del Cauca,Andina,Online,PyME,Plan Plus,9520000,V503,No
+L90114,2024-04-03,Bolívar,Caribe,Distribuidor,PyME,Plan Básico,11280000,V503,1
+L90063,2024-03-18,Antioquia,Andina,Distribuidor,Gobierno,Plan Básico,53930000,V506,No
+L90019,2024-03-09,Santander,Andina,Distribuidor,Corporativo,Plan Básico,61800000,V501,1
+L90670,30/09/2024,Cundinamarca,Andina,Online,Corporativo,Plan Plus,27730000,V503,0
+L90621,2024-09-16,Valle del Cauca,Andina,Online,Corporativo,Plan Premium,153690000,V506,0
+L90103,2024-03-29,Antioquia,Andina,Distribuidor,PyME,Plan Plus,26910000,V501,1
+L90302,2024-06-01,Valle del Cauca,Andina,Online,Corporativo,Plan Premium,96940000,V505,0
+L90544,2024-08-30,Cundinamarca,Andina,Online,Corporativo,Plan Plus,86240000,V505,No
+L90726,15/10/2024,Atlántico,Caribe,Distribuidor,Corporativo,Plan Plus,86950000,V502,0
+L90395,01/07/2024,Valle del Cauca,Andina,Distribuidor,PyME,Plan Básico,9050000,V501,Sí
+L90549,2024-08-30,Antioquia,Andina,Distribuidor,PyME,Plan Básico,9160000,V505,1
+L90055,2024-03-17,Antioquia,Andina,Distribuidor,PyME,Plan Premium,55220000,V506,1
+L90766,24/10/2024,Valle del Cauca,Andina,Distribuidor,PyME,Plan Básico,6820000,V502,1
+L90247,2024-05-08,Antioquia,Andina,Distribuidor,PyME,Plan Básico,3410000,V501,No
+L90068,2024-03-19,Antioquia,Andina,Distribuidor,PyME,Plan Básico,8220000,V501,1
+L90362,19/06/2024,Antioquia,Andina,Online,PyME,Plan Premium,54170000,V506,0
+L90193,2024-04-25,Valle del Cauca,Andina,Online,Gobierno,Plan Básico,41710000,V503,Sí
+L90136,09/04/2024,Antioquia,Andina,Online,PyME,Plan Plus,8220000,V501,No
+L90183,2024-04-22,Antioquia,Andina,Distribuidor,Corporativo,Plan Plus,45470000,V502,1
+L90651,25/09/2024,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Básico,30900000,V503,No
+L90478,06/08/2024,Antioquia,Andina,Online,Corporativo,Plan Básico,25260000,V504,No
+L90440,2024-07-22,Cundinamarca,Andina,Online,Corporativo,Plan Premium,41240000,V505,0
+L90845,13/11/2024,Santander,Andina,Distribuidor,PyME,Plan Básico,5990000,V503,Sí
+L90618,16/09/2024,Santander,Andina,Online,Corporativo,Plan Premium,105280000,V502,1
+L90733,17/10/2024,Santander,Andina,Online,PyME,Plan Plus,18800000,V506,0
+L90547,30/08/2024,Cundinamarca,Andina,Online,Corporativo,Plan Plus,29020000,V505,0
+L90689,2024-10-04,Bolívar,Caribe,Online,PyME,Plan Plus,30550000,V503,0
+L90316,03/06/2024,Santander,Andina,Online,PyME,Plan Plus,12340000,V504,No
+L90333,2024-06-10,Bolívar,Caribe,Distribuidor,PyME,Plan Premium,31020000,V501,1
+L90338,2024-06-10,Cundinamarca,Andina,Distribuidor,Gobierno,Plan Premium,103750000,V504,No
+L90238,2024-05-07,Antioquia,Andina,Online,Corporativo,Plan Básico,25030000,V504,No
+L90179,20/04/2024,Bolívar,Caribe,Distribuidor,PyME,Plan Plus,11870000,V504,1
+L90879,25/11/2024,Cundinamarca,Andina,Online,Corporativo,Plan Básico,32900000,V501,1
+L90425,15/07/2024,Valle del Cauca,Andina,Distribuidor,Corporativo,Plan Premium,64510000,V504,1
+L90038,2024-03-14,Antioquia,Andina,Distribuidor,Gobierno,Plan Premium,104810000,V504,1
+L90343,11/06/2024,Antioquia,Andina,Online,PyME,Plan Básico,8810000,V506,0
+L90727,15/10/2024,Cundinamarca,Andina,Online,PyME,Plan Básico,4000000,V504,1
+L90403,03/07/2024,Cundinamarca,Andina,Online,PyME,Plan Plus,17390000,V502,0
+L90524,21/08/2024,Atlántico,Caribe,Online,Corporativo,Plan Básico,47350000,V506,0
+L90537,2024-08-28,Atlántico,Caribe,Online,PyME,Plan Básico,8460000,V506,1
+L90569,2024-09-06,Valle del Cauca,Andina,Online,PyME,Plan Plus,6230000,V503,1
+L90073,2024-03-19,Atlántico,Caribe,Distribuidor,PyME,Plan Plus,8930000,V503,1
+L90499,14/08/2024,Antioquia,Andina,Online,Corporativo,Plan Plus,77900000,V501,No
+L90074,20/03/2024,Valle del Cauca,Andina,Online,Gobierno,Plan Plus,33600000,V503,Sí
+L90462,31/07/2024,Santander,Andina,Online,PyME,Plan Plus,21380000,V506,0
+L90016,2024-03-07,Cundinamarca,Andina,Distribuidor,PyME,Plan Básico,13280000,V504,No
+L90639,2024-09-19,Antioquia,Andina,Distribuidor,,Plan Plus,13400000,V501,0
+L90819,2024-11-08,Valle del Cauca,Andina,Distribuidor,Corporativo,Plan Premium,114680000,V506,1
+L90346,2024-06-11,Valle del Cauca,Andina,Online,Corporativo,Plan Premium,382930000,V503,No
+L90262,2024-05-14,Antioquia,Andina,Online,PyME,Plan Básico,6230000,V504,1
+L90578,09/09/2024,Antioquia,Andina,Distribuidor,PyME,Plan Plus,16570000,V506,Sí
+L90307,03/06/2024,Atlántico,Caribe,Online,PyME,Plan Básico,7870000,V504,0
+L90229,02/05/2024,Atlántico,Caribe,Online,PyME,Plan Básico,8460000,V501,Sí
+L90632,2024-09-18,Antioquia,Andina,Distribuidor,PyME,Plan Plus,46530000,V504,1
+L90876,25/11/2024,Cundinamarca,Andina,Distribuidor,PyME,Plan Plus,16680000,V505,1
+L90329,05/06/2024,Santander,Andina,Distribuidor,Corporativo,Plan Premium,89060000,V501,No
+L90309,03/06/2024,Cundinamarca,Andina,Distribuidor,Corporativo,Plan Premium,100580000,V506,1
+L90130,2024-04-08,Valle del Cauca,Andina,Online,PyME,Plan Premium,22320000,V504,0
+L90008,06/03/2024,Santander,Andina,Distribuidor,Gobierno,Plan Plus,62160000,V504,1
+L90242,2024-05-08,Valle del Cauca,Andina,Distribuidor,PyME,Plan Plus,6930000,V501,1
+L90451,2024-07-25,Santander,Andina,Distribuidor,PyME,Plan Premium,21030000,V505,No
+L90381,26/06/2024,Santander,Andina,Distribuidor,PyME,Plan Básico,6700000,V506,1
+L90830,11/11/2024,Antioquia,Andina,Online,Gobierno,Plan Premium,129960000,V501,0
+L90233,2024-05-03,Antioquia,Andina,Online,PyME,Plan Básico,24560000,V501,0
+L90637,19/09/2024,Cundinamarca,Andina,Online,PyME,Plan Básico,3760000,V501,No
+L90576,2024-09-09,Antioquia,Andina,Online,PyME,Plan Premium,19270000,V506,0
+L90208,30/04/2024,Antioquia,Andina,Online,PyME,Plan Plus,7640000,V502,0
+L90463,31/07/2024,Valle del Cauca,Andina,Distribuidor,Gobierno,Plan Plus,85660000,V503,Sí
+L90264,2024-05-15,Santander,Andina,Distribuidor,PyME,Plan Básico,6110000,V506,1
+L90295,2024-05-31,Atlántico,Caribe,Online,Corporativo,Plan Plus,32310000,V502,0
+L90802,06/11/2024,Cundinamarca,Andina,Online,Gobierno,Plan Plus,149220000,V502,Sí
+L90633,18/09/2024,Bolívar,Caribe,Distribuidor,PyME,Plan Básico,5760000,V505,1
+L90018,08/03/2024,Santander,Andina,Online,PyME,Plan Básico,6110000,V503,0

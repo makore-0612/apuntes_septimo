@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<equipo_comercial version="2024.1" actualizado="2024-12-18" fuente="Sistema de Administración de Personal Comercial">
+  <descripcion>Estructura vigente del equipo comercial. La adscripción de un vendedor a una gerencia no restringe los prospectos que puede atender.</descripcion>
+  <gerencia nombre="Gerencia Digital Norte" canal="Online" region="Norte" vendedores="12">
+    <vendedor id="V001">
+      <nombre>Iván Vázquez Hernández</nombre>
+      <puesto>Ejecutivo de Cuenta</puesto>
+      <canal>Online</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2021-09-22</fecha_ingreso>
+      <cartera_objetivo>55</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V002">
+      <nombre>Jorge Iván Salazar Vega</nombre>
+      <puesto>Ejecutivo de Cuenta Senior</puesto>
+      <canal>Online</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2019-12-14</fecha_ingreso>
+      <cartera_objetivo>75</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V003">
+      <nombre>Fernando Ramírez Reyes</nombre>
+      <puesto>Ejecutivo de Cuenta</puesto>
+      <canal>Online</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2021-10-13</fecha_ingreso>
+      <cartera_objetivo>70</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V004">
+      <nombre>Héctor Gómez Reyes</nombre>
+      <puesto>Ejecutivo de Cuenta Senior</puesto>
+      <canal>Online</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2018-10-18</fecha_ingreso>
+      <cartera_objetivo>50</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V005">
+      <nombre>Luis Enrique Lara Escobar</nombre>
+      <puesto>Ejecutivo de Cuenta Senior</puesto>
+      <canal>Online</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2020-03-18</fecha_ingreso>
+      <cartera_objetivo>45</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V006">
+      <nombre>Emiliano Reyes Ruiz</nombre>
+      <puesto>Ejecutivo de Cuenta Senior</puesto>
+      <canal>Online</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2022-01-12</fecha_ingreso>
+      <cartera_objetivo>50</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V007">
+      <nombre>Sergio Jiménez Ruiz</nombre>
+      <puesto>Ejecutivo de Cuenta</puesto>
+      <canal>Online</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2018-09-28</fecha_ingreso>
+      <cartera_objetivo>75</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V008">
+      <nombre>Ernesto Álvarez Ramírez</nombre>
+      <puesto>Coordinador de Zona</puesto>
+      <canal>Online</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2019-10-15</fecha_ingreso>
+      <cartera_objetivo>60</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V009">
+      <nombre>Itzel Hernández Cabrera</nombre>
+      <puesto>Coordinador de Zona</puesto>
+      <canal>Online</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2021-02-22</fecha_ingreso>
+      <cartera_objetivo>75</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V010">
+      <nombre>Óscar Díaz Cortés</nombre>
+      <puesto>Coordinador de Zona</puesto>
+      <canal>Online</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2018-11-23</fecha_ingreso>
+      <cartera_objetivo>60</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V011">
+      <nombre>Joaquín Guerrero Fuentes</nombre>
+      <puesto>Ejecutivo de Cuenta</puesto>
+      <canal>Online</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2020-06-17</fecha_ingreso>
+      <cartera_objetivo>75</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V012">
+      <nombre>Tania Aguilar García</nombre>
+      <puesto>Ejecutivo de Cuenta Senior</puesto>
+      <canal>Online</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2022-04-19</fecha_ingreso>
+      <cartera_objetivo>65</cartera_objetivo>
+    </vendedor>
+  </gerencia>
+  <gerencia nombre="Gerencia Digital Sur" canal="Online" region="Sur" vendedores="8">
+    <vendedor id="V013">
+      <nombre>Raúl Cabrera Ortiz</nombre>
+      <puesto>Ejecutivo de Cuenta</puesto>
+      <canal>Online</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2022-06-30</fecha_ingreso>
+      <cartera_objetivo>75</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V014">
+      <nombre>Ricardo Díaz Castillo</nombre>
+      <puesto>Ejecutivo de Cuenta Senior</puesto>
+      <canal>Online</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2020-01-07</fecha_ingreso>
+      <cartera_objetivo>50</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V015">
+      <nombre>Nayeli Núñez Guerrero</nombre>
+      <puesto>Ejecutivo de Cuenta Senior</puesto>
+      <canal>Online</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2019-07-12</fecha_ingreso>
+      <cartera_objetivo>50</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V016">
+      <nombre>Adriana Álvarez Sánchez</nombre>
+      <puesto>Ejecutivo de Cuenta</puesto>
+      <canal>Online</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2020-11-04</fecha_ingreso>
+      <cartera_objetivo>45</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V017">
+      <nombre>José Luis Hernández Salazar</nombre>
+      <puesto>Coordinador de Zona</puesto>
+      <canal>Online</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2019-03-31</fecha_ingreso>
+      <cartera_objetivo>55</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V018">
+      <nombre>Verónica Morales Castillo</nombre>
+      <puesto>Ejecutivo de Cuenta</puesto>
+      <canal>Online</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2021-04-05</fecha_ingreso>
+      <cartera_objetivo>45</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V019">
+      <nombre>Claudia Salazar Ibarra</nombre>
+      <puesto>Ejecutivo de Cuenta</puesto>
+      <canal>Online</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2021-07-30</fecha_ingreso>
+      <cartera_objetivo>75</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V020">
+      <nombre>Arturo Fuentes Gómez</nombre>
+      <puesto>Ejecutivo de Cuenta Senior</puesto>
+      <canal>Online</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2021-04-30</fecha_ingreso>
+      <cartera_objetivo>65</cartera_objetivo>
+    </vendedor>
+  </gerencia>
+  <gerencia nombre="Gerencia de Canal Norte" canal="Distribuidor" region="Norte" vendedores="8">
+    <vendedor id="V021">
+      <nombre>Gerardo Torres Romero</nombre>
+      <puesto>Ejecutivo de Cuenta Senior</puesto>
+      <canal>Distribuidor</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2022-03-11</fecha_ingreso>
+      <cartera_objetivo>45</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V022">
+      <nombre>Sofía Ruiz Flores</nombre>
+      <puesto>Ejecutivo de Cuenta</puesto>
+      <canal>Distribuidor</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2022-08-29</fecha_ingreso>
+      <cartera_objetivo>50</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V023">
+      <nombre>Brenda Escobar Zamora</nombre>
+      <puesto>Ejecutivo de Cuenta</puesto>
+      <canal>Distribuidor</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2019-05-31</fecha_ingreso>
+      <cartera_objetivo>65</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V024">
+      <nombre>Gabriela Ibarra Reyes</nombre>
+      <puesto>Especialista de Canal</puesto>
+      <canal>Distribuidor</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2021-05-23</fecha_ingreso>
+      <cartera_objetivo>55</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V025">
+      <nombre>Diana Laura Hernández Medina</nombre>
+      <puesto>Ejecutivo de Cuenta Senior</puesto>
+      <canal>Distribuidor</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2022-09-28</fecha_ingreso>
+      <cartera_objetivo>50</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V026">
+      <nombre>Melissa Núñez Rojas</nombre>
+      <puesto>Ejecutivo de Cuenta</puesto>
+      <canal>Distribuidor</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2022-03-24</fecha_ingreso>
+      <cartera_objetivo>75</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V027">
+      <nombre>Rodrigo González Jiménez</nombre>
+      <puesto>Coordinador de Zona</puesto>
+      <canal>Distribuidor</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2019-08-11</fecha_ingreso>
+      <cartera_objetivo>60</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V028">
+      <nombre>Miguel Ángel Hernández García</nombre>
+      <puesto>Ejecutivo de Cuenta</puesto>
+      <canal>Distribuidor</canal>
+      <region>Norte</region>
+      <fecha_ingreso>2021-08-19</fecha_ingreso>
+      <cartera_objetivo>65</cartera_objetivo>
+    </vendedor>
+  </gerencia>
+  <gerencia nombre="Gerencia de Canal Sur" canal="Distribuidor" region="Sur" vendedores="12">
+    <vendedor id="V029">
+      <nombre>Lucía Vega Núñez</nombre>
+      <puesto>Ejecutivo de Cuenta Senior</puesto>
+      <canal>Distribuidor</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2018-09-18</fecha_ingreso>
+      <cartera_objetivo>70</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V030">
+      <nombre>Carlos Alberto Castillo Ibarra</nombre>
+      <puesto>Coordinador de Zona</puesto>
+      <canal>Distribuidor</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2019-10-19</fecha_ingreso>
+      <cartera_objetivo>50</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V031">
+      <nombre>Cecilia Ruiz Vargas</nombre>
+      <puesto>Especialista de Canal</puesto>
+      <canal>Distribuidor</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2022-08-27</fecha_ingreso>
+      <cartera_objetivo>55</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V032">
+      <nombre>Salvador Morales Castillo</nombre>
+      <puesto>Ejecutivo de Cuenta Senior</puesto>
+      <canal>Distribuidor</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2021-08-18</fecha_ingreso>
+      <cartera_objetivo>70</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V033">
+      <nombre>Pamela Lara Torres</nombre>
+      <puesto>Ejecutivo de Cuenta</puesto>
+      <canal>Distribuidor</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2019-07-19</fecha_ingreso>
+      <cartera_objetivo>65</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V034">
+      <nombre>Mariana Aguilar Lara</nombre>
+      <puesto>Ejecutivo de Cuenta</puesto>
+      <canal>Distribuidor</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2022-01-12</fecha_ingreso>
+      <cartera_objetivo>70</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V035">
+      <nombre>Rocío Fuentes Escobar</nombre>
+      <puesto>Coordinador de Zona</puesto>
+      <canal>Distribuidor</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2020-06-14</fecha_ingreso>
+      <cartera_objetivo>60</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V036">
+      <nombre>Ana Karen Mendoza Díaz</nombre>
+      <puesto>Ejecutivo de Cuenta Senior</puesto>
+      <canal>Distribuidor</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2019-12-25</fecha_ingreso>
+      <cartera_objetivo>50</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V037">
+      <nombre>María Fernanda Ruiz Fuentes</nombre>
+      <puesto>Ejecutivo de Cuenta</puesto>
+      <canal>Distribuidor</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2018-12-08</fecha_ingreso>
+      <cartera_objetivo>60</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V038">
+      <nombre>Alejandro Álvarez Núñez</nombre>
+      <puesto>Ejecutivo de Cuenta</puesto>
+      <canal>Distribuidor</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2019-11-09</fecha_ingreso>
+      <cartera_objetivo>60</cartera_objetivo>
+    </vendedor>
+    <vendedor id="V039">
+      <nombre>Paulina Torres Castillo</nombre>
+      <puesto>Coordinador de Zona</puesto>
+      <canal>Distribuidor</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2024-11-08</fecha_ingreso>
+      <cartera_objetivo>55</cartera_objetivo>
+      <estatus>En capacitación inicial</estatus>
+    </vendedor>
+    <vendedor id="V040">
+      <nombre>Ximena Morales Fuentes</nombre>
+      <puesto>Especialista de Canal</puesto>
+      <canal>Distribuidor</canal>
+      <region>Sur</region>
+      <fecha_ingreso>2024-11-08</fecha_ingreso>
+      <cartera_objetivo>60</cartera_objetivo>
+      <estatus>En capacitación inicial</estatus>
+    </vendedor>
+  </gerencia>
+</equipo_comercial>
