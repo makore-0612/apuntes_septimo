@@ -1,0 +1,443 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="relacion" attr.type="string"/>
+<key id="d2" for="node" attr.name="definicion" attr.type="string"/>
+<key id="d1" for="node" attr.name="etiqueta" attr.type="string"/>
+<key id="d0" for="node" attr.name="tipo" attr.type="string"/>
+<graph edgedefault="directed"><node id="linguistics">
+  <data key="d0">palabra</data>
+  <data key="d1">linguistics</data>
+</node>
+<node id="linguistics.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">linguistics
+(linguística)</data>
+  <data key="d2">the scientific study of language</data>
+</node>
+<node id="linguistics.n.02">
+  <data key="d0">synset</data>
+  <data key="d1">linguistics
+(filología)</data>
+  <data key="d2">the humanistic study of language and literature</data>
+</node>
+<node id="science.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">science
+(ciencia)</data>
+  <data key="d2">a particular branch of scientific knowledge</data>
+</node>
+<node id="structuralism.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">structuralism
+(estructuralismo)</data>
+  <data key="d2">linguistics defined as the analysis of formal structures in a text or discourse</data>
+</node>
+<node id="historical_linguistics.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">historical linguistics
+(diacronía)</data>
+  <data key="d2">the study of linguistic change</data>
+</node>
+<node id="synchronic_linguistics.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">synchronic linguistics</data>
+  <data key="d2">the study of a language without reference to its historical context</data>
+</node>
+<node id="dialect_geography.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">dialect geography
+(dialectología)</data>
+  <data key="d2">the study of the geographical distribution of linguistic features</data>
+</node>
+<node id="cognitive_science.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">cognitive science
+(ciencia cognitiva)</data>
+  <data key="d2">the field of science concerned with cognition; includes parts of cognitive psychology and linguistics and computer science and cognitive neuroscience and philosophy of mind</data>
+</node>
+<node id="linguistic.a.02">
+  <data key="d0">synset</data>
+  <data key="d1">linguistic
+(lingüística)</data>
+  <data key="d2">of or relating to the scientific study of language</data>
+</node>
+<node id="linguist.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">linguist
+(científico lingüista)</data>
+  <data key="d2">a specialist in linguistics</data>
+</node>
+<node id="lema:philology">
+  <data key="d0">lema</data>
+  <data key="d1">philology</data>
+</node>
+<node id="humanistic_discipline.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">humanistic discipline
+(artes)</data>
+  <data key="d2">studies intended to provide general knowledge and intellectual skills (rather than occupational or professional skills)</data>
+</node>
+<node id="dialectology.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">dialectology
+(dialectología)</data>
+  <data key="d2">the branch of philology that is devoted to the study of dialects</data>
+</node>
+<node id="lexicology.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">lexicology
+(lexicología)</data>
+  <data key="d2">the branch of linguistics that studies the lexical component of language</data>
+</node>
+<node id="linguistic.a.01">
+  <data key="d0">synset</data>
+  <data key="d1">linguistic
+(lingual)</data>
+  <data key="d2">consisting of or related to language</data>
+</node>
+<node id="philological.a.01">
+  <data key="d0">synset</data>
+  <data key="d1">philological
+(filológico)</data>
+  <data key="d2">of or relating to or dealing with philology</data>
+</node>
+<node id="philologist.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">philologist
+(filólogo)</data>
+  <data key="d2">a humanist specializing in classical scholarship</data>
+</node>
+<node id="lema:science">
+  <data key="d0">lema</data>
+  <data key="d1">science</data>
+</node>
+<node id="lema:scientific_discipline">
+  <data key="d0">lema</data>
+  <data key="d1">scientific discipline</data>
+</node>
+<node id="discipline.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">discipline
+(ámbito)</data>
+  <data key="d2">a branch of knowledge</data>
+</node>
+<node id="strategics.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">strategics
+(estrategia)</data>
+  <data key="d2">the science or art of strategy</data>
+</node>
+<node id="thanatology.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">thanatology
+(tanatología)</data>
+  <data key="d2">the branch of science that studies death (especially its social and psychological aspects)</data>
+</node>
+<node id="architectonics.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">architectonics</data>
+  <data key="d2">the science of architecture</data>
+</node>
+<node id="scientific_theory.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">scientific theory
+(teoría científica)</data>
+  <data key="d2">a theory that explains scientific observations</data>
+</node>
+<node id="scientific_knowledge.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">scientific knowledge
+(ciencia)</data>
+  <data key="d2">knowledge accumulated by systematic study and organized by general principles</data>
+</node>
+<node id="lema:structuralism">
+  <data key="d0">lema</data>
+  <data key="d1">structuralism</data>
+</node>
+<node id="lema:structural_linguistics">
+  <data key="d0">lema</data>
+  <data key="d1">structural linguistics</data>
+</node>
+<node id="lema:historical_linguistics">
+  <data key="d0">lema</data>
+  <data key="d1">historical linguistics</data>
+</node>
+<node id="lema:diachronic_linguistics">
+  <data key="d0">lema</data>
+  <data key="d1">diachronic linguistics</data>
+</node>
+<node id="lema:diachrony">
+  <data key="d0">lema</data>
+  <data key="d1">diachrony</data>
+</node>
+<node id="sound_law.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">sound law</data>
+  <data key="d2">a law describing sound changes in the history of a language</data>
+</node>
+<node id="lema:synchronic_linguistics">
+  <data key="d0">lema</data>
+  <data key="d1">synchronic linguistics</data>
+</node>
+<node id="lema:dialect_geography">
+  <data key="d0">lema</data>
+  <data key="d1">dialect geography</data>
+</node>
+<node id="lema:linguistic_geography">
+  <data key="d0">lema</data>
+  <data key="d1">linguistic geography</data>
+</node>
+<node id="lema:cognitive_science">
+  <data key="d0">lema</data>
+  <data key="d1">cognitive science</data>
+</node>
+<node id="cognitive_psychology.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">cognitive psychology
+(psicología cognitiva)</data>
+  <data key="d2">an approach to psychology that emphasizes internal mental processes</data>
+</node>
+<node id="cognitive_neuroscience.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">cognitive neuroscience</data>
+  <data key="d2">the branch of neuroscience that studies the biological foundations of mental phenomena</data>
+</node>
+<node id="lema:humanistic_discipline">
+  <data key="d0">lema</data>
+  <data key="d1">humanistic discipline</data>
+</node>
+<node id="lema:humanities">
+  <data key="d0">lema</data>
+  <data key="d1">humanities</data>
+</node>
+<node id="lema:liberal_arts">
+  <data key="d0">lema</data>
+  <data key="d1">liberal arts</data>
+</node>
+<node id="lema:arts">
+  <data key="d0">lema</data>
+  <data key="d1">arts</data>
+</node>
+<node id="literary_study.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">literary study
+(estudios literarios)</data>
+  <data key="d2">the humanistic study of literature</data>
+</node>
+<node id="neoclassicism.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">neoclassicism
+(neoclasicismo)</data>
+  <data key="d2">revival of a classical style (in art or literature or architecture or music) but from a new perspective or with a new motivation</data>
+</node>
+<node id="chronology.n.03">
+  <data key="d0">synset</data>
+  <data key="d1">chronology</data>
+  <data key="d2">the determination of the actual temporal sequence of past events</data>
+</node>
+<node id="sinology.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">Sinology
+(sinología)</data>
+  <data key="d2">the study of Chinese history and language and culture</data>
+</node>
+<node id="lema:dialectology">
+  <data key="d0">lema</data>
+  <data key="d1">dialectology</data>
+</node>
+<node id="lema:lexicology">
+  <data key="d0">lema</data>
+  <data key="d1">lexicology</data>
+</node>
+<node id="toponymy.n.02">
+  <data key="d0">synset</data>
+  <data key="d1">toponymy
+(toponimia)</data>
+  <data key="d2">the branch of lexicology that studies the place names of a region or a language</data>
+</node>
+<node id="onomastics.n.01">
+  <data key="d0">synset</data>
+  <data key="d1">onomastics
+(onomástica)</data>
+  <data key="d2">the branch of lexicology that studies the forms and origins of proper names</data>
+</node>
+<edge source="linguistics" target="linguistics.n.01" id="0">
+  <data key="d3">polisemia</data>
+</edge>
+<edge source="linguistics" target="linguistics.n.02" id="0">
+  <data key="d3">polisemia</data>
+</edge>
+<edge source="linguistics.n.01" target="science.n.01" id="0">
+  <data key="d3">hiperonimia</data>
+</edge>
+<edge source="linguistics.n.01" target="structuralism.n.01" id="0">
+  <data key="d3">hiponimia</data>
+</edge>
+<edge source="linguistics.n.01" target="historical_linguistics.n.01" id="0">
+  <data key="d3">hiponimia</data>
+</edge>
+<edge source="linguistics.n.01" target="synchronic_linguistics.n.01" id="0">
+  <data key="d3">hiponimia</data>
+</edge>
+<edge source="linguistics.n.01" target="dialect_geography.n.01" id="0">
+  <data key="d3">hiponimia</data>
+</edge>
+<edge source="linguistics.n.01" target="cognitive_science.n.01" id="0">
+  <data key="d3">holonimia (parte)</data>
+</edge>
+<edge source="linguistics.n.01" target="linguistic.a.02" id="0">
+  <data key="d3">derivación</data>
+</edge>
+<edge source="linguistics.n.01" target="linguist.n.01" id="0">
+  <data key="d3">derivación</data>
+</edge>
+<edge source="linguistics.n.02" target="lema:philology" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="linguistics.n.02" target="humanistic_discipline.n.01" id="0">
+  <data key="d3">hiperonimia</data>
+</edge>
+<edge source="linguistics.n.02" target="dialectology.n.01" id="0">
+  <data key="d3">hiponimia</data>
+</edge>
+<edge source="linguistics.n.02" target="lexicology.n.01" id="0">
+  <data key="d3">hiponimia</data>
+</edge>
+<edge source="linguistics.n.02" target="linguistic.a.01" id="0">
+  <data key="d3">derivación</data>
+</edge>
+<edge source="linguistics.n.02" target="linguist.n.01" id="0">
+  <data key="d3">derivación</data>
+</edge>
+<edge source="linguistics.n.02" target="philological.a.01" id="0">
+  <data key="d3">derivación</data>
+</edge>
+<edge source="linguistics.n.02" target="philologist.n.01" id="0">
+  <data key="d3">derivación</data>
+</edge>
+<edge source="science.n.01" target="lema:science" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="science.n.01" target="lema:scientific_discipline" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="science.n.01" target="discipline.n.01" id="0">
+  <data key="d3">hiperonimia</data>
+</edge>
+<edge source="science.n.01" target="strategics.n.01" id="0">
+  <data key="d3">hiponimia</data>
+</edge>
+<edge source="science.n.01" target="thanatology.n.01" id="0">
+  <data key="d3">hiponimia</data>
+</edge>
+<edge source="science.n.01" target="cognitive_science.n.01" id="0">
+  <data key="d3">hiponimia</data>
+</edge>
+<edge source="science.n.01" target="architectonics.n.01" id="0">
+  <data key="d3">hiponimia</data>
+</edge>
+<edge source="science.n.01" target="scientific_theory.n.01" id="0">
+  <data key="d3">meronimia (parte)</data>
+</edge>
+<edge source="science.n.01" target="scientific_knowledge.n.01" id="0">
+  <data key="d3">holonimia (parte)</data>
+</edge>
+<edge source="structuralism.n.01" target="lema:structuralism" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="structuralism.n.01" target="lema:structural_linguistics" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="structuralism.n.01" target="linguistics.n.01" id="0">
+  <data key="d3">hiperonimia</data>
+</edge>
+<edge source="historical_linguistics.n.01" target="lema:historical_linguistics" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="historical_linguistics.n.01" target="lema:diachronic_linguistics" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="historical_linguistics.n.01" target="lema:diachrony" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="historical_linguistics.n.01" target="linguistics.n.01" id="0">
+  <data key="d3">hiperonimia</data>
+</edge>
+<edge source="historical_linguistics.n.01" target="sound_law.n.01" id="0">
+  <data key="d3">meronimia (parte)</data>
+</edge>
+<edge source="synchronic_linguistics.n.01" target="lema:synchronic_linguistics" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="synchronic_linguistics.n.01" target="linguistics.n.01" id="0">
+  <data key="d3">hiperonimia</data>
+</edge>
+<edge source="dialect_geography.n.01" target="lema:dialect_geography" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="dialect_geography.n.01" target="lema:linguistic_geography" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="dialect_geography.n.01" target="linguistics.n.01" id="0">
+  <data key="d3">hiperonimia</data>
+</edge>
+<edge source="cognitive_science.n.01" target="lema:cognitive_science" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="cognitive_science.n.01" target="science.n.01" id="0">
+  <data key="d3">hiperonimia</data>
+</edge>
+<edge source="cognitive_science.n.01" target="cognitive_psychology.n.01" id="0">
+  <data key="d3">meronimia (parte)</data>
+</edge>
+<edge source="cognitive_science.n.01" target="linguistics.n.01" id="0">
+  <data key="d3">meronimia (parte)</data>
+</edge>
+<edge source="cognitive_science.n.01" target="cognitive_neuroscience.n.01" id="0">
+  <data key="d3">meronimia (parte)</data>
+</edge>
+<edge source="humanistic_discipline.n.01" target="lema:humanistic_discipline" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="humanistic_discipline.n.01" target="lema:humanities" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="humanistic_discipline.n.01" target="lema:liberal_arts" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="humanistic_discipline.n.01" target="lema:arts" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="humanistic_discipline.n.01" target="discipline.n.01" id="0">
+  <data key="d3">hiperonimia</data>
+</edge>
+<edge source="humanistic_discipline.n.01" target="literary_study.n.01" id="0">
+  <data key="d3">hiponimia</data>
+</edge>
+<edge source="humanistic_discipline.n.01" target="neoclassicism.n.01" id="0">
+  <data key="d3">hiponimia</data>
+</edge>
+<edge source="humanistic_discipline.n.01" target="chronology.n.03" id="0">
+  <data key="d3">hiponimia</data>
+</edge>
+<edge source="humanistic_discipline.n.01" target="sinology.n.01" id="0">
+  <data key="d3">hiponimia</data>
+</edge>
+<edge source="dialectology.n.01" target="lema:dialectology" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="dialectology.n.01" target="linguistics.n.02" id="0">
+  <data key="d3">hiperonimia</data>
+</edge>
+<edge source="lexicology.n.01" target="lema:lexicology" id="0">
+  <data key="d3">sinonimia</data>
+</edge>
+<edge source="lexicology.n.01" target="linguistics.n.02" id="0">
+  <data key="d3">hiperonimia</data>
+</edge>
+<edge source="lexicology.n.01" target="toponymy.n.02" id="0">
+  <data key="d3">hiponimia</data>
+</edge>
+<edge source="lexicology.n.01" target="onomastics.n.01" id="0">
+  <data key="d3">hiponimia</data>
+</edge>
+</graph></graphml>
