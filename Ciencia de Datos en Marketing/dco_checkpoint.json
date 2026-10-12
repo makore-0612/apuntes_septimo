@@ -1,0 +1,23 @@
+{
+  "Email": {
+    "prompt_hash": "05799bb3ab2e009f8b16c745a1a967a2af6c0de6540a4d4d6f971f7437a0dbab",
+    "timestamp": "2026-10-09T08:54:21",
+    "raw": "",
+    "error": "ClientError 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash\nPlease retry in 9h5m36.876363201s.",
+    "datos": null
+  },
+  "Instagram Feed": {
+    "prompt_hash": "a52480688f48763f9f65ac7f374653ef257a66085f8eff3195c17f34287432a6",
+    "timestamp": "2026-10-09T08:54:26",
+    "raw": "",
+    "error": "ClientError 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash\nPlease retry in 9h5m32.23919709s.",
+    "datos": null
+  },
+  "Push Notification": {
+    "prompt_hash": "5c9a25896a09c0cfa9491581e6d236861026139f60b67e23d15bcc7fbfd30c23",
+    "timestamp": "2026-10-09T08:54:31",
+    "raw": "",
+    "error": "ClientError 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash\nPlease retry in 9h5m27.615653441s.",
+    "datos": null
+  }
+}
