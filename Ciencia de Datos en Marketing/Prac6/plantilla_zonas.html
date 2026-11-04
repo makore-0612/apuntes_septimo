@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zonas de Batalla</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<style>
+/* ── tokens ──────────────────────────────────────────────────────────────── */
+:root {
+  --paper:    #F5F2ED;
+  --surface:  #FCFBF8;
+  --surface-2:#EDEAE3;
+  --ink:      #1A1F2E;
+  --ink-2:    #4A4F5C;
+  --muted:    #7A7D8A;
+  --rule:     #DDD9D0;
+  --accent:   #C0392B;
+  --bar-muted:#C9C5BC;
+
+  /* rampa ordinal del índice de amenaza (validada vs. fondo del mapa) */
+  --idx-0: #A9A7A0;
+  --idx-1: #EC8A76;
+  --idx-2: #D85C47;
+  --idx-3: #B83A2B;
+  --idx-4: #82211A;
+  --comp:  #2A78D6;
+  --ring:  #FFFFFF;
+
+  --q-defender: #FAE3DF;  --q-defender-ink: #9E2A20;
+  --q-reevaluar:#FBEBD0;  --q-reevaluar-ink:#8A5A00;
+  --q-mantener: #E9E7E1;  --q-mantener-ink: #4A4F5C;
+  --q-crecer:   #DDEEE5;  --q-crecer-ink:   #1A6B4A;
+
+  --ff-display: 'Playfair Display', Georgia, serif;
+  --ff-body:    'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ff-mono:    'IBM Plex Mono', ui-monospace, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper:    #10141C;
+    --surface:  #171C26;
+    --surface-2:#1F2532;
+    --ink:      #EDE9E1;
+    --ink-2:    #BDB9B1;
+    --muted:    #8A8E99;
+    --rule:     #2B3242;
+    --accent:   #EC6A55;
+    --bar-muted:#3A4254;
+    --idx-0: #8C8B85;
+    --idx-1: #8A3226;
+    --idx-2: #C24A3B;
+    --idx-3: #EC6A55;
+    --idx-4: #FFA08C;
+    --comp:  #5B9EF0;
+    --ring:  #1F1F1F;
+    --q-defender: #3A1915;  --q-defender-ink: #FFA08C;
+    --q-reevaluar:#36290F;  --q-reevaluar-ink:#F2C062;
+    --q-mantener: #232A37;  --q-mantener-ink: #BDB9B1;
+    --q-crecer:   #13291F;  --q-crecer-ink:   #6FCB9F;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper:    #10141C;
+  --surface:  #171C26;
+  --surface-2:#1F2532;
+  --ink:      #EDE9E1;
+  --ink-2:    #BDB9B1;
+  --muted:    #8A8E99;
+  --rule:     #2B3242;
+  --accent:   #EC6A55;
+  --bar-muted:#3A4254;
+  --idx-0: #8C8B85;
+  --idx-1: #8A3226;
+  --idx-2: #C24A3B;
+  --idx-3: #EC6A55;
+  --idx-4: #FFA08C;
+  --comp:  #5B9EF0;
+  --ring:  #1F1F1F;
+  --q-defender: #3A1915;  --q-defender-ink: #FFA08C;
+  --q-reevaluar:#36290F;  --q-reevaluar-ink:#F2C062;
+  --q-mantener: #232A37;  --q-mantener-ink: #BDB9B1;
+  --q-crecer:   #13291F;  --q-crecer-ink:   #6FCB9F;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--paper); }
+body {
+  color: var(--ink);
+  font-family: var(--ff-body);
+  font-size: 14px;
+  line-height: 1.5;
+  padding: 0 max(16px, env(safe-area-inset-left, 0px)) 32px;
+  max-width: 1360px;
+  margin: 0 auto;
+}
+
+/* ── header ─────────────────────────────────────────────────────────────── */
+.page-header {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px 24px;
+  padding: 22px 0 14px;
+  border-bottom: 2px solid var(--ink);
+}
+.eyebrow {
+  font-family: var(--ff-mono); font-size: 11px; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--muted);
+}
+h1 {
+  font-family: var(--ff-display); font-weight: 700;
+  font-size: clamp(26px, 4.5vw, 40px); line-height: 1.05; letter-spacing: -.5px;
+  margin-top: 4px;
+}
+.question { font-style: italic; color: var(--ink-2); margin-top: 4px; }
+.header-meta { font-family: var(--ff-mono); font-size: 11px; color: var(--muted); text-align: right; }
+
+/* ── filtros ────────────────────────────────────────────────────────────── */
+.filters {
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  padding: 14px 0;
+}
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; }
+.seg button {
+  font: 500 13px var(--ff-body); color: var(--ink-2);
+  background: var(--surface); border: 0; padding: 7px 14px; cursor: pointer;
+  border-right: 1px solid var(--rule);
+}
+.seg button:last-child { border-right: 0; }
+.seg button:hover { color: var(--ink); background: var(--surface-2); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.chip {
+  display: none; align-items: center; gap: 6px;
+  font: 500 12px var(--ff-body); padding: 5px 10px; border-radius: 999px;
+  background: var(--surface-2); color: var(--ink); border: 1px solid var(--rule); cursor: pointer;
+}
+.chip.on { display: inline-flex; }
+
+/* ── KPIs ───────────────────────────────────────────────────────────────── */
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.kpi {
+  background: var(--surface); border: 1px solid var(--rule); border-radius: 4px;
+  padding: 14px 16px;
+}
+.kpi .lbl { font-size: 12px; color: var(--ink-2); font-weight: 500; }
+.kpi .val { font-size: 32px; font-weight: 600; line-height: 1.1; margin-top: 4px; letter-spacing: -.5px; }
+.kpi .val.hot { color: var(--accent); }
+.kpi .sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+@media (max-width: 900px) { .kpis { grid-template-columns: repeat(2, 1fr); } }
+
+/* ── layout principal ───────────────────────────────────────────────────── */
+.main { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 16px; margin-top: 16px; }
+.bottom { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 16px; }
+@media (max-width: 1000px) {
+  .main, .bottom { grid-template-columns: minmax(0, 1fr); }
+}
+.card {
+  background: var(--surface); border: 1px solid var(--rule); border-radius: 4px;
+  padding: 16px;
+}
+.card h2 {
+  font-size: 13px; font-weight: 600; letter-spacing: .02em; margin-bottom: 2px;
+}
+.card .hint { font-size: 12px; color: var(--muted); margin-bottom: 12px; }
+
+/* ── mapa ───────────────────────────────────────────────────────────────── */
+.map-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.map-head { padding: 12px 16px 10px; border-bottom: 1px solid var(--rule); }
+#map { flex: 1; min-height: 600px; width: 100%; background: var(--surface-2); }
+@media (max-width: 1000px) { #map { min-height: 440px; } }
+.lectura { font-size: 13px; color: var(--ink-2); }
+.lectura strong { color: var(--ink); }
+
+.leaflet-container { font-family: var(--ff-body); }
+.map-legend {
+  background: var(--surface); color: var(--ink); border: 1px solid var(--rule);
+  border-radius: 4px; padding: 10px 12px; font-size: 11px; line-height: 1.4;
+  box-shadow: 0 1px 4px rgba(0,0,0,.12);
+}
+.map-legend .t { font-weight: 600; margin-bottom: 4px; }
+.map-legend .row { display: flex; align-items: center; gap: 6px; margin-top: 3px; }
+.map-legend .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.map-legend .ringdot { width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid var(--comp); flex: none; }
+.map-legend .sq { width: 10px; height: 10px; border-radius: 2px; flex: none; }
+.map-legend .note { color: var(--muted); margin-top: 6px; }
+@media (max-width: 600px) {
+  .map-legend { font-size: 10px; padding: 6px 8px; }
+  .map-legend .note { display: none; }
+  .header-meta { text-align: left; }
+  .kpi .val { font-size: 26px; }
+}
+.leaflet-popup-content-wrapper, .leaflet-popup-tip, .leaflet-tooltip {
+  background: var(--surface); color: var(--ink); border-color: var(--rule);
+}
+.leaflet-tooltip { font-size: 12px; box-shadow: 0 1px 4px rgba(0,0,0,.15); }
+.leaflet-tooltip.reg-label { font-size: 11px; line-height: 1.3; padding: 5px 8px; color: var(--ink-2); }
+.reg-label strong { display: block; color: var(--ink); font-size: 12px; }
+.reg-label span { font-weight: 600; color: var(--ink); }
+.reg-label span.hot { color: var(--accent); }
+.leaflet-tooltip-right.reg-label:before { border-right-color: var(--surface); }
+.leaflet-tooltip-top:before { border-top-color: var(--surface); }
+.leaflet-popup-content { margin: 12px 14px; font-size: 12px; }
+.pop-t { font-weight: 600; font-size: 13px; margin-bottom: 6px; }
+.pop-g { display: grid; grid-template-columns: auto auto; gap: 2px 12px; }
+.pop-g span:nth-child(odd) { color: var(--muted); }
+.pop-g span:nth-child(even) { text-align: right; font-variant-numeric: tabular-nums; }
+.leaflet-bar a { background: var(--surface); color: var(--ink); border-color: var(--rule); }
+.leaflet-bar a:hover { background: var(--surface-2); }
+.leaflet-control-attribution { background: color-mix(in srgb, var(--surface) 80%, transparent) !important; color: var(--muted); }
+.leaflet-control-attribution a { color: var(--ink-2); }
+
+/* ── top 10 ─────────────────────────────────────────────────────────────── */
+.side { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.rank { list-style: none; }
+.rank li {
+  display: grid; grid-template-columns: 22px minmax(0, 1fr) 52px; gap: 8px; align-items: center;
+  padding: 7px 6px; border-bottom: 1px solid var(--rule); cursor: pointer; border-radius: 3px;
+}
+.rank li:last-child { border-bottom: 0; }
+.rank li:hover, .rank li.sel { background: var(--surface-2); }
+.rank .n { font-family: var(--ff-mono); font-size: 11px; color: var(--muted); text-align: right; }
+.rank .id { font: 500 12px var(--ff-mono); }
+.rank .meta { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rank .track { height: 4px; background: var(--rule); border-radius: 0 2px 2px 0; margin-top: 4px; }
+.rank .fill { height: 100%; border-radius: 0 2px 2px 0; }
+.rank .v { font: 600 13px var(--ff-body); text-align: right; font-variant-numeric: tabular-nums; }
+.q-tag {
+  display: inline-block; font-size: 10px; font-weight: 600; padding: 0 5px; border-radius: 2px;
+  margin-left: 4px; vertical-align: 1px;
+}
+
+/* ── matriz amenaza × volumen ───────────────────────────────────────────── */
+.matrix { display: grid; grid-template-columns: 74px 1fr 1fr; grid-template-rows: auto 1fr 1fr; gap: 4px; }
+.matrix .ax { font-size: 11px; color: var(--muted); display: flex; align-items: center; justify-content: center; text-align: center; line-height: 1.25; }
+.matrix .ax.row { justify-content: flex-start; text-align: left; }
+.cell {
+  border-radius: 4px; padding: 10px; cursor: pointer; border: 2px solid transparent;
+  display: flex; flex-direction: column; gap: 1px; min-height: 78px;
+  transition: border-color .12s;
+}
+.cell:hover { border-color: var(--ink-2); }
+.cell.active { border-color: var(--ink); }
+.cell .qn { font-size: 12px; font-weight: 600; }
+.cell .qc { font-size: 22px; font-weight: 600; line-height: 1.1; }
+.cell .qv { font-size: 11px; opacity: .85; }
+.q-defender  { background: var(--q-defender);  color: var(--q-defender-ink); }
+.q-reevaluar { background: var(--q-reevaluar); color: var(--q-reevaluar-ink); }
+.q-mantener  { background: var(--q-mantener);  color: var(--q-mantener-ink); }
+.q-crecer    { background: var(--q-crecer);    color: var(--q-crecer-ink); }
+
+/* ── comparativo regional ───────────────────────────────────────────────── */
+.mini-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+@media (max-width: 560px) { .mini-wrap { grid-template-columns: 1fr; } }
+.mini h3 { font-size: 12px; font-weight: 600; color: var(--ink-2); margin-bottom: 8px; }
+.bar-row { display: grid; grid-template-columns: 74px 1fr; gap: 8px; align-items: center; height: 30px; }
+.bar-row .rl { font-size: 12px; color: var(--ink-2); }
+.bar-row .rl.sel { color: var(--ink); font-weight: 600; }
+.bar-area { position: relative; height: 100%; display: flex; align-items: center; }
+.bar {
+  height: 12px; border-radius: 0 4px 4px 0; background: var(--bar-muted);
+  transition: width .35s ease, background .2s;
+}
+.bar.sel { background: var(--accent); }
+.bar-val {
+  position: relative; z-index: 1; font-size: 12px; font-weight: 500; margin-left: 4px; padding: 0 3px;
+  background: var(--surface); border-radius: 2px; font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.bar-hit { position: absolute; inset: 0; z-index: 2; cursor: default; }
+.ref-line { position: absolute; top: 2px; bottom: 2px; width: 1px; background: var(--muted); z-index: 0; }
+.ref-lbl { font-size: 10px; color: var(--muted); margin-top: 4px; padding-left: 82px; }
+.baseline { border-left: 1px solid var(--rule); }
+
+/* ── recomendación ──────────────────────────────────────────────────────── */
+.reco { border-left: 3px solid var(--accent); }
+.reco h2 { font-family: var(--ff-display); font-size: 22px; letter-spacing: -.2px; line-height: 1.2; margin-bottom: 10px; }
+.reco ol { list-style: none; display: flex; flex-direction: column; gap: 10px; counter-reset: r; }
+.reco li { counter-increment: r; display: grid; grid-template-columns: 22px 1fr; gap: 6px; font-size: 13px; color: var(--ink-2); }
+.reco li::before { content: counter(r, decimal-leading-zero); font: 600 12px var(--ff-mono); color: var(--accent); padding-top: 1px; }
+.reco strong { color: var(--ink); }
+
+.method { margin-top: 16px; font-size: 11px; color: var(--muted); line-height: 1.6; }
+.method strong { color: var(--ink-2); font-weight: 500; }
+
+/* ── tooltip compartido ─────────────────────────────────────────────────── */
+.tt {
+  position: fixed; pointer-events: none; z-index: 2000; opacity: 0;
+  background: var(--surface); color: var(--ink); border: 1px solid var(--rule);
+  border-radius: 4px; padding: 6px 9px; font-size: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.18);
+  transition: opacity .1s; max-width: 240px;
+}
+.tt.on { opacity: 1; }
+</style>
+</head>
+<body>
+
+<header class="page-header">
+  <div>
+    <div class="eyebrow">Unidad 5 · Lab 2 · Equipo A</div>
+    <h1>Zonas de batalla</h1>
+    <p class="question">¿En qué territorios competimos cuerpo a cuerpo con la competencia?</p>
+  </div>
+  <div class="header-meta" id="headerMeta"></div>
+</header>
+
+<div class="filters">
+  <div class="seg" role="group" aria-label="Región" id="regionSeg"></div>
+  <button class="chip" id="quadChip" title="Quitar filtro de cuadrante"></button>
+</div>
+
+<section class="kpis" id="kpis"></section>
+
+<section class="main">
+  <div class="card map-card">
+    <div class="map-head"><p class="lectura" id="lectura"></p></div>
+    <div id="map" role="region" aria-label="Mapa de zonas de traslape"></div>
+  </div>
+  <aside class="side">
+    <div class="card">
+      <h2>Top 10 · tiendas más amenazadas</h2>
+      <p class="hint">Índice = área de traslape ÷ área del buffer. Empates: más rivales, luego más volumen. Clic para ubicar.</p>
+      <ol class="rank" id="rank"></ol>
+    </div>
+    <div class="card">
+      <h2>Amenaza × volumen</h2>
+      <p class="hint" id="matrixHint"></p>
+      <div class="matrix" id="matrix"></div>
+    </div>
+  </aside>
+</section>
+
+<section class="bottom">
+  <div class="card">
+    <h2>Comparativo por región</h2>
+    <p class="hint">La región seleccionada se resalta; la línea vertical marca el promedio nacional.</p>
+    <div class="mini-wrap" id="mini"></div>
+  </div>
+  <div class="card reco">
+    <div class="eyebrow" style="margin-bottom:4px">Recomendación estratégica</div>
+    <h2>Blindar Monterrey; crecer donde no hay pelea</h2>
+    <ol id="reco"></ol>
+  </div>
+</section>
+
+<p class="method" id="method"></p>
+<div class="tt" id="tt"></div>
+
+<script>
+const DATA = __DATOS__;
+
+// ════════════════════════════════════════════════════════════════════════════
+// DATOS
+// ════════════════════════════════════════════════════════════════════════════
+const rows = (campos, data) => data.map(r => Object.fromEntries(campos.map((k, i) => [k, r[i]])));
+const P = rows(DATA.campos_propias, DATA.propias);
+const C = rows(DATA.campos_competencia, DATA.competencia);
+const byId = new Map(P.map(p => [p.ID, p]));
+const M = DATA.meta, R = DATA.resumen;
+
+const REGIONES = ['NACIONAL', 'NOROESTE', 'NORESTE', 'SURESTE'];
+const NOMBRE = { NACIONAL: 'Nacional', NOROESTE: 'Noroeste', NORESTE: 'Noreste', SURESTE: 'Sureste' };
+const QUADS = ['Defender', 'Reevaluar', 'Mantener', 'Crecer'];
+const QDESC = {
+  Defender:  'Alta amenaza · volumen alto',
+  Reevaluar: 'Alta amenaza · volumen bajo',
+  Mantener:  'Baja amenaza · volumen alto',
+  Crecer:    'Baja amenaza · volumen bajo',
+};
+
+const nf = new Intl.NumberFormat('es-MX');
+const fmtN = x => nf.format(Math.round(x));
+const fmtP = (x, d = 1) => (x * 100).toFixed(d) + '%';
+const fmtK = x => x >= 1000 ? (x / 1000).toFixed(1) + 'k' : x.toFixed(0);
+const fmtI = x => x.toFixed(2);
+const inRegion = (p, reg) => reg === 'NACIONAL' || p.Region === reg;
+
+const state = { region: 'NACIONAL', quad: null, selected: null };
+
+// ════════════════════════════════════════════════════════════════════════════
+// TEMA
+// ════════════════════════════════════════════════════════════════════════════
+const isDark = () => {
+  const t = document.documentElement.dataset.theme;
+  if (t) return t === 'dark';
+  return matchMedia('(prefers-color-scheme: dark)').matches;
+};
+const cssVar = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+const bin = i => i <= 0 ? 0 : i <= .25 ? 1 : i <= .5 ? 2 : i <= .75 ? 3 : 4;
+const idxColor = i => cssVar('--idx-' + bin(i));
+
+// ════════════════════════════════════════════════════════════════════════════
+// MAPA
+// ════════════════════════════════════════════════════════════════════════════
+const MX_BOUNDS = L.latLngBounds(P.map(p => [p.lat, p.lon])).pad(0.04);
+const map = L.map('map', { preferCanvas: true, zoomSnap: 0.5, minZoom: 4 }).fitBounds(MX_BOUNDS);
+
+const pane = (name, z) => { map.createPane(name).style.zIndex = z; return L.canvas({ pane: name, padding: 0.4 }); };
+const rCompBuf = pane('compBuf', 402);
+const rTras    = pane('traslapes', 404);
+const rComp    = pane('comp', 420);
+const rOwn     = pane('own', 430);
+const rSel     = pane('sel', 440);
+
+let tiles;
+function setTiles() {
+  if (tiles) map.removeLayer(tiles);
+  // Esri Canvas: no requiere API key y funciona al abrir el archivo localmente
+  const base = isDark() ? 'World_Dark_Gray_Base' : 'World_Light_Gray_Base';
+  tiles = L.tileLayer(`https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/${base}/MapServer/tile/{z}/{y}/{x}`, {
+    maxZoom: 16,
+    attribution: 'Mapa base &copy; Esri, HERE, Garmin, &copy; OpenStreetMap',
+  }).addTo(map);
+}
+
+const radiusFor = (p, z) => {
+  const base = p.indice > 0 ? 3.6 : 2.4;
+  return base * (z >= 13 ? 2 : z >= 10 ? 1.4 : z >= 7 ? 1.1 : 1);
+};
+
+function popupHTML(p) {
+  return `<div class="pop-t">Tienda ${p.ID}</div>
+    <div class="pop-g">
+      <span>Región</span><span>${NOMBRE[p.Region]}</span>
+      <span>CP</span><span>${p.CP}</span>
+      <span>Volumen</span><span>${p.Volumen.toFixed(1)}</span>
+      <span>Índice de amenaza</span><span><strong>${fmtI(p.indice)}</strong></span>
+      <span>Rivales a ≤ 2 km</span><span>${p.n_competidores}</span>
+      <span>Cuadrante</span><span>${p.cuadrante}</span>
+      <span>Ranking nacional</span><span>#${fmtN(p.rank)} de ${fmtN(P.length)}</span>
+    </div>`;
+}
+
+// Competencia: anillo hueco (forma distinta a las propias, no solo color)
+const compLayer = L.layerGroup(C.map(c =>
+  L.circleMarker([c.lat, c.lon], { renderer: rComp, radius: 2.6, weight: 1, opacity: .6, fill: false, color: cssVar('--comp') })
+    .bindTooltip(`Competidor ${c.ID}`, { direction: 'top' })
+)).addTo(map);
+
+// Buffers de la competencia: solo a zoom cercano
+const compBufLayer = L.layerGroup(C.map(c =>
+  L.circle([c.lat, c.lon], { renderer: rCompBuf, radius: M.radio_m, weight: .8, color: cssVar('--comp'), opacity: .5, fillOpacity: .04, interactive: false })
+));
+
+// Tiendas propias: se dibujan de menor a mayor índice para que las más amenazadas queden encima
+const ownLayer = L.layerGroup().addTo(map);
+[...P].sort((a, b) => a.indice - b.indice).forEach(p => {
+  p.marker = L.circleMarker([p.lat, p.lon], {
+    renderer: rOwn, radius: radiusFor(p, map.getZoom()),
+    color: cssVar('--ring'), weight: 1, fillColor: idxColor(p.indice), fillOpacity: p.indice > 0 ? .95 : .7,
+  })
+    .bindTooltip(`${p.ID} · índice ${fmtI(p.indice)}`, { direction: 'top' })
+    .bindPopup(() => popupHTML(p))
+    .on('click', () => select(p, false));
+});
+
+// Polígonos de traslape (zona de batalla real): visibles desde zoom 10
+const trasFeatures = DATA.traslapes.features;
+const trasLayer = L.geoJSON(null, {
+  renderer: rTras, interactive: false,
+  // Opacidad baja: los traslapes de tiendas vecinas se apilan y la saturación indica densidad
+  style: () => ({ stroke: true, weight: .5, opacity: .35, color: cssVar('--idx-4'), fillColor: cssVar('--idx-3'), fillOpacity: .16 }),
+});
+
+const selLayer = L.layerGroup().addTo(map);
+
+const legend = L.control({ position: 'bottomleft' });
+legend.onAdd = () => {
+  const d = L.DomUtil.create('div', 'map-legend');
+  d.innerHTML = `
+    <div class="t">Índice de amenaza</div>
+    ${[[4, '0.75 – 1.00'], [3, '0.50 – 0.75'], [2, '0.25 – 0.50'], [1, '0.01 – 0.25'], [0, 'Sin traslape']]
+      .map(([b, l]) => `<div class="row"><span class="dot" style="background:var(--idx-${b})"></span>${l}</div>`).join('')}
+    <div class="row" style="margin-top:7px"><span class="ringdot"></span>Tienda competidora</div>
+    <div class="row"><span class="sq" style="background:var(--idx-3);opacity:.6"></span>Zona de traslape (zoom ≥ 10)</div>
+    <div class="note">Buffer ${M.radio_m / 1000} km · EPSG ${M.epsg}</div>`;
+  L.DomEvent.disableClickPropagation(d);
+  return d;
+};
+legend.addTo(map);
+
+// Etiquetas de región en vista nacional, ancladas en el centroide del volumen en riesgo
+const regLabels = L.layerGroup(['NOROESTE', 'NORESTE', 'SURESTE'].map(reg => {
+  const ps = P.filter(p => p.Region === reg && p.indice > 0);
+  const w = ps.reduce((a, p) => a + p.Volumen * p.indice, 0);
+  const lat = ps.reduce((a, p) => a + p.lat * p.Volumen * p.indice, 0) / w;
+  const lon = ps.reduce((a, p) => a + p.lon * p.Volumen * p.indice, 0) / w;
+  const k = R[reg];
+  return L.tooltip({ permanent: true, direction: 'right', offset: [6, 0], className: 'reg-label', interactive: false })
+    .setLatLng([lat, lon])
+    .setContent(`<strong>${NOMBRE[reg]}</strong><span class="${k.pct_volumen_riesgo > .25 ? 'hot' : ''}">${fmtP(k.pct_volumen_riesgo, 0)}</span> del volumen en riesgo`);
+}));
+
+function onZoom() {
+  const z = map.getZoom();
+  P.forEach(p => p.marker.setRadius(radiusFor(p, z)));
+  if (z < 7 && state.region === 'NACIONAL') regLabels.addTo(map); else map.removeLayer(regLabels);
+  if (z >= 10) trasLayer.addTo(map); else map.removeLayer(trasLayer);
+  if (z >= 12) compBufLayer.addTo(map); else map.removeLayer(compBufLayer);
+}
+map.on('zoomend', onZoom);
+
+function restyleMap() {
+  setTiles();
+  P.forEach(p => p.marker.setStyle({ color: cssVar('--ring'), fillColor: idxColor(p.indice) }));
+  compLayer.eachLayer(l => l.setStyle({ color: cssVar('--comp') }));
+  compBufLayer.eachLayer(l => l.setStyle({ color: cssVar('--comp') }));
+  trasLayer.setStyle(() => ({ color: cssVar('--idx-4'), fillColor: cssVar('--idx-3') }));
+  if (state.selected) drawSelection(state.selected);
+}
+
+function drawSelection(p) {
+  selLayer.clearLayers();
+  L.circle([p.lat, p.lon], { renderer: rSel, radius: M.radio_m, weight: 2, color: cssVar('--ink'), fill: false, interactive: false }).addTo(selLayer);
+}
+
+function select(p, fly = true) {
+  if (state.quad && p.cuadrante !== state.quad) setQuad(state.quad);
+  state.selected = p;
+  drawSelection(p);
+  document.querySelectorAll('#rank li').forEach(li => li.classList.toggle('sel', li.dataset.id === p.ID));
+  if (fly) {
+    map.flyTo([p.lat, p.lon], 14, { duration: .8 });
+    map.once('moveend', () => p.marker.openPopup());
+  }
+}
+
+// ════════════════════════════════════════════════════════════════════════════
+// FILTROS
+// ════════════════════════════════════════════════════════════════════════════
+function applyMapFilter(fit) {
+  const visible = P.filter(p => inRegion(p, state.region) && (!state.quad || p.cuadrante === state.quad));
+  ownLayer.clearLayers();
+  visible.forEach(p => ownLayer.addLayer(p.marker));
+
+  trasLayer.clearLayers();
+  trasLayer.addData(trasFeatures.filter(f => {
+    const p = byId.get(f.properties.ID);
+    return p && inRegion(p, state.region) && (!state.quad || p.cuadrante === state.quad);
+  }));
+
+  if (fit) {
+    if (state.region === 'NACIONAL') map.flyToBounds(MX_BOUNDS, { duration: .6 });
+    else map.flyToBounds(robustBounds(P.filter(p => p.Region === state.region)), { padding: [20, 20], duration: .6 });
+  }
+}
+
+// Encuadre por percentiles 2–98 para que tiendas aisladas no encojan el foco
+function robustBounds(ps) {
+  const q = (arr, t) => { const s = [...arr].sort((a, b) => a - b); return s[Math.floor(t * (s.length - 1))]; };
+  const lats = ps.map(p => p.lat), lons = ps.map(p => p.lon);
+  return L.latLngBounds([q(lats, .02), q(lons, .02)], [q(lats, .98), q(lons, .98)]);
+}
+
+function setRegion(reg) {
+  state.region = reg;
+  state.quad = null;
+  state.selected = null;
+  selLayer.clearLayers();
+  map.closePopup();
+  document.querySelectorAll('#regionSeg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.r === reg));
+  renderAll();
+  applyMapFilter(true);
+}
+
+function setQuad(q) {
+  state.quad = state.quad === q ? null : q;
+  const chip = document.getElementById('quadChip');
+  chip.classList.toggle('on', !!state.quad);
+  chip.textContent = state.quad ? `Mostrando solo: ${state.quad} ✕` : '';
+  renderMatrix();
+  applyMapFilter(false);
+}
+document.getElementById('quadChip').onclick = () => setQuad(state.quad);
+
+// ════════════════════════════════════════════════════════════════════════════
+// PANELES
+// ════════════════════════════════════════════════════════════════════════════
+function renderKPIs() {
+  const k = R[state.region];
+  const tiles = [
+    { lbl: 'Tiendas en zona de batalla', val: fmtP(k.pct_en_batalla), sub: `${fmtN(k.n_en_batalla)} de ${fmtN(k.n_tiendas)} tiendas con traslape`, hot: true },
+    { lbl: 'Alta amenaza (índice > 0.5)', val: fmtN(k.n_alta_amenaza), sub: `${fmtN(k.n_indice_1)} con su zona cubierta al 100%` },
+    { lbl: 'Volumen en riesgo', val: fmtP(k.pct_volumen_riesgo), sub: `${fmtK(k.volumen_riesgo)} de ${fmtK(k.volumen_total)} (volumen × índice)`, hot: true },
+    { lbl: 'Tiendas a defender', val: fmtN(k.cuadrantes.Defender), sub: `Alta amenaza y volumen ≥ ${M.mediana_volumen}` },
+  ];
+  document.getElementById('kpis').innerHTML = tiles.map(t => `
+    <div class="kpi"><div class="lbl">${t.lbl}</div>
+    <div class="val${t.hot ? ' hot' : ''}">${t.val}</div><div class="sub">${t.sub}</div></div>`).join('');
+}
+
+function renderLectura() {
+  const reg = state.region, k = R[reg];
+  // CP de 3 dígitos con más volumen en riesgo dentro del filtro
+  const porCP = {};
+  P.filter(p => inRegion(p, reg) && p.indice > 0).forEach(p => {
+    const cp = String(p.CP).padStart(5, '0').slice(0, 3);
+    porCP[cp] = (porCP[cp] || 0) + p.Volumen * p.indice;
+  });
+  const focos = Object.entries(porCP).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([cp]) => cp + 'xx');
+  const donde = reg === 'NACIONAL' ? 'del país' : `del ${NOMBRE[reg]}`;
+  document.getElementById('lectura').innerHTML =
+    `<strong>${fmtP(k.pct_en_batalla, 0)}</strong> de las tiendas ${donde} comparten territorio con la competencia y ` +
+    `<strong>${fmtP(k.pct_volumen_riesgo, 0)}</strong> de su volumen está en disputa. ` +
+    (focos.length ? `Focos principales (CP): <strong>${focos.join(', ')}</strong>.` : '');
+}
+
+function renderRank() {
+  const ids = R[state.region].top10;
+  document.getElementById('rank').innerHTML = ids.map((id, i) => {
+    const p = byId.get(id);
+    return `<li data-id="${id}" tabindex="0">
+      <span class="n">${i + 1}</span>
+      <div>
+        <div class="id">${id}<span class="q-tag q-${p.cuadrante.toLowerCase()}">${p.cuadrante}</span></div>
+        <div class="meta">${NOMBRE[p.Region]} · CP ${p.CP} · ${p.n_competidores} rivales · vol ${p.Volumen.toFixed(0)}</div>
+        <div class="track"><div class="fill" style="width:${p.indice * 100}%;background:var(--idx-${bin(p.indice)})"></div></div>
+      </div>
+      <span class="v">${fmtI(p.indice)}</span>
+    </li>`;
+  }).join('');
+  document.querySelectorAll('#rank li').forEach(li => {
+    const go = () => select(byId.get(li.dataset.id));
+    li.onclick = go;
+    li.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } };
+  });
+}
+
+function renderMatrix() {
+  const reg = state.region;
+  const vol = Object.fromEntries(QUADS.map(q => [q, 0]));
+  P.filter(p => inRegion(p, reg)).forEach(p => { vol[p.cuadrante] += p.Volumen; });
+  const cnt = R[reg].cuadrantes;
+  const cell = q => `<div class="cell q-${q.toLowerCase()}${state.quad === q ? ' active' : ''}" data-q="${q}" role="button" tabindex="0"
+      aria-pressed="${state.quad === q}" data-tip="${QDESC[q]}<br>${fmtN(cnt[q])} tiendas · volumen ${fmtK(vol[q])}<br><em>Clic para filtrar el mapa</em>">
+      <span class="qn">${q}</span><span class="qc">${fmtN(cnt[q])}</span><span class="qv">vol ${fmtK(vol[q])}</span></div>`;
+  document.getElementById('matrix').innerHTML = `
+    <span></span><span class="ax">Volumen alto<br>(≥ ${M.mediana_volumen})</span><span class="ax">Volumen bajo</span>
+    <span class="ax row">Amenaza alta<br>(&gt; ${M.umbral_amenaza})</span>${cell('Defender')}${cell('Reevaluar')}
+    <span class="ax row">Amenaza baja</span>${cell('Mantener')}${cell('Crecer')}`;
+  document.getElementById('matrixHint').textContent =
+    'Corte de volumen en la mediana nacional. Clic en un cuadrante para filtrar el mapa.';
+  document.querySelectorAll('#matrix .cell').forEach(c => {
+    c.onclick = () => setQuad(c.dataset.q);
+    c.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setQuad(c.dataset.q); } };
+    bindTip(c);
+  });
+}
+
+function renderMini() {
+  const regs = ['NOROESTE', 'NORESTE', 'SURESTE'];
+  const charts = [
+    { t: 'Tiendas en zona de batalla', key: 'pct_en_batalla', tip: r => `${fmtN(R[r].n_en_batalla)} de ${fmtN(R[r].n_tiendas)} tiendas` },
+    { t: 'Volumen en riesgo', key: 'pct_volumen_riesgo', tip: r => `${fmtK(R[r].volumen_riesgo)} de ${fmtK(R[r].volumen_total)} de volumen` },
+  ];
+  const max = Math.max(...charts.flatMap(c => regs.map(r => R[r][c.key])));
+  const scale = Math.max(max * 1.35, .05);  // deja espacio a la etiqueta de valor
+  document.getElementById('mini').innerHTML = charts.map(c => {
+    const nat = R.NACIONAL[c.key];
+    return `<div class="mini"><h3>${c.t}</h3>
+      ${regs.map(r => `
+        <div class="bar-row">
+          <span class="rl${state.region === r ? ' sel' : ''}">${NOMBRE[r]}</span>
+          <div class="bar-area baseline">
+            <div class="bar${state.region === r ? ' sel' : ''}" style="width:${R[r][c.key] / scale * 100}%"></div>
+            <span class="bar-val">${fmtP(R[r][c.key])}</span>
+            <div class="ref-line" style="left:${nat / scale * 100}%"></div>
+            <div class="bar-hit" data-tip="<strong>${NOMBRE[r]}</strong> · ${c.t.toLowerCase()}<br>${fmtP(R[r][c.key])} — ${c.tip(r)}"></div>
+          </div>
+        </div>`).join('')}
+      <div class="ref-lbl">│ Nacional: ${fmtP(nat)}</div>
+    </div>`;
+  }).join('');
+  document.querySelectorAll('#mini .bar-hit').forEach(bindTip);
+}
+
+function renderReco() {
+  const ne = R.NORESTE, no = R.NOROESTE, se = R.SURESTE, nat = R.NACIONAL;
+  const volQ = (reg, q) => P.filter(p => p.Region === reg && p.cuadrante === q).reduce((a, p) => a + p.Volumen, 0);
+  const shareNE = ne.volumen_riesgo / nat.volumen_riesgo;
+  const top = P.filter(p => p.cuadrante === 'Defender').sort((a, b) => b.Volumen - a.Volumen)[0];
+  document.getElementById('reco').innerHTML = `
+    <li><span><strong>Concentrar la defensa en el Noreste (Monterrey metropolitano).</strong>
+      ${fmtP(ne.pct_en_batalla, 0)} de sus tiendas comparten territorio con la competencia y ${fmtP(ne.pct_volumen_riesgo, 0)}
+      de su volumen está en disputa; la región aporta ${fmtP(shareNE, 0)} de todo el volumen en riesgo del país.
+      Priorizar retención (lealtad, precio local, servicio) en sus <strong>${fmtN(ne.cuadrantes.Defender)} tiendas "Defender"</strong>
+      (${fmtK(volQ('NORESTE', 'Defender'))} de volumen).</span></li>
+    <li><span><strong>Reevaluar antes de invertir.</strong> ${fmtN(ne.cuadrantes.Reevaluar)} tiendas del Noreste tienen alta amenaza y
+      volumen bajo: candidatas a consolidación, cambio de formato o reubicación, en lugar de una guerra de precios tienda por tienda.</span></li>
+    <li><span><strong>Crecer donde no hay pelea.</strong> El Noroeste concentra ${fmtP(no.volumen_total / nat.volumen_total, 0)}
+      del volumen nacional con solo ${fmtP(no.pct_volumen_riesgo, 0)} expuesto; es la región para expandir.
+      En el Sureste (${fmtP(se.pct_volumen_riesgo, 0)} expuesto), vigilar Mérida (CP 973xx) y Cancún (CP 977xx) y proteger la tienda
+      <strong>${top.ID}</strong>, la de mayor volumen bajo amenaza (vol ${top.Volumen.toFixed(0)}, índice ${fmtI(top.indice)}).</span></li>`;
+}
+
+function renderMeta() {
+  const o = M.registros_originales, d = M.descartes;
+  const sum = x => Object.values(x).reduce((a, b) => a + b, 0);
+  const desc = x => Object.entries(x).map(([k, v]) => `${v} ${k}`).join(', ');
+  document.getElementById('headerMeta').innerHTML =
+    `${fmtN(P.length)} tiendas propias · ${fmtN(C.length)} competidoras<br>3 regiones · buffer ${M.radio_m / 1000} km`;
+  document.getElementById('method').innerHTML =
+    `<strong>Método.</strong> Coordenadas reproyectadas a EPSG ${M.epsg} (metros). Buffer de ${fmtN(M.radio_m)} m por tienda; ` +
+    `los buffers de la competencia se unen antes de intersectar para no contar dos veces el mismo territorio, así que el índice ` +
+    `(área de traslape ÷ área del buffer propio) va de 0 a 1. "Alta amenaza" = índice &gt; ${M.umbral_amenaza}; ` +
+    `volumen alto = ≥ mediana nacional (${M.mediana_volumen}). Volumen en riesgo = Σ volumen × índice. ` +
+    `<strong>Limpieza.</strong> Se descartaron ${sum(d.propias)} de ${fmtN(o.propias)} tiendas propias (${desc(d.propias)}) y ` +
+    `${sum(d.competencia)} de ${fmtN(o.competencia)} competidoras (${desc(d.competencia)}).`;
+}
+
+function renderAll() {
+  renderKPIs(); renderLectura(); renderRank(); renderMatrix(); renderMini();
+}
+
+// ── tooltip compartido ────────────────────────────────────────────────────
+const tt = document.getElementById('tt');
+function bindTip(el) {
+  el.addEventListener('mouseenter', () => { tt.innerHTML = el.dataset.tip; tt.classList.add('on'); });
+  el.addEventListener('mousemove', e => {
+    const x = Math.min(e.clientX + 14, innerWidth - tt.offsetWidth - 8);
+    tt.style.left = x + 'px'; tt.style.top = (e.clientY + 14) + 'px';
+  });
+  el.addEventListener('mouseleave', () => tt.classList.remove('on'));
+}
+
+// ── init ──────────────────────────────────────────────────────────────────
+document.getElementById('regionSeg').innerHTML = REGIONES.map(r =>
+  `<button data-r="${r}" aria-pressed="${r === state.region}">${NOMBRE[r]}</button>`).join('');
+document.querySelectorAll('#regionSeg button').forEach(b => b.onclick = () => setRegion(b.dataset.r));
+
+// El contenedor del mapa crece con la columna lateral: recalcular tamaño al cambiar
+let fitted = false;
+new ResizeObserver(() => {
+  map.invalidateSize();
+  if (!fitted && state.region === 'NACIONAL') map.fitBounds(MX_BOUNDS);
+}).observe(document.getElementById('map'));
+addEventListener('load', () => { fitted = true; });
+
+setTiles();
+renderMeta();
+renderReco();
+renderAll();
+applyMapFilter(false);
+onZoom();
+
+// Enlaces directos: #NORESTE (región) o #tienda=301490734 (tienda)
+const hash = decodeURIComponent(location.hash.slice(1));
+if (REGIONES.includes(hash.toUpperCase())) setRegion(hash.toUpperCase());
+else if (hash.startsWith('tienda=') && byId.has(hash.slice(7))) {
+  const p = byId.get(hash.slice(7));
+  fitted = true;
+  map.setView([p.lat, p.lon], 14);
+  select(p, false);
+  p.marker.openPopup();
+}
+
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', restyleMap);
+new MutationObserver(restyleMap).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+</script>
+</body>
+</html>
